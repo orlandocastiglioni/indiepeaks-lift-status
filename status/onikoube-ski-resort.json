@@ -1,22 +1,30 @@
 {
-  "fetchedAt": "2026-11-17T22:00:47Z",
+  "fetchedAt": "2026-11-28T23:30:19Z",
   "href": "https://www.onikoube.com/snow/lift/",
   "id": "onikoube-ski-resort",
   "lifts": {
-    "reportedAt": "2026-03-21T23:00:00.000Z",
+    "reportedAt": "2026-11-28T23:00:00.000Z",
     "stats": {
-      "closed": 0,
+      "closed": 7,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "\u30c6\u30ec\u30ad\u30e3\u30d3\u30f3": "closed",
+      "\u5c0f\u67f4\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
+      "\u7b2c1\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
+      "\u7b2c2\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
+      "\u7b2c3\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
+      "\u7b2c5\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
+      "\u7b2c6\u30da\u30a2\u30ea\u30d5\u30c8": "closed"
+    }
   },
   "ll": [
     140.63959801906,
@@ -24,17 +32,26 @@
   ],
   "name": "Onikoube Ski Resort",
   "timestamp": {
-    "lifts": 1794952228386,
-    "opening": 1794952033874,
-    "trails": 1794952228360,
+    "lifts": 1795907753524,
+    "opening": 1795905921235,
+    "trails": 1795907754348,
     "weather": 0,
-    "webcams": 1794952074497
+    "webcams": 1795907743271
   },
   "trails": {
-    "list": {},
-    "reportedAt": "2026-03-21T23:00:00.000Z",
+    "list": {
+      "1.\u30d5\u30a9\u30ec\u30b9\u30c8\u30ed\u30fc\u30c9": "closed",
+      "2.\u30b9\u30cd\u30fc\u30af\u30ed\u30fc\u30c9": "closed",
+      "3.\u30e9\u30d3\u30c3\u30c8\u30ed\u30fc\u30c9": "closed",
+      "4.\u30ed\u30de\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9": "closed",
+      "5.\u30ed\u30c7\u30a3\u30aa\u30d5\u30a3\u30fc\u30eb\u30c9": "closed",
+      "6.\u30d1\u30b9\u30c1\u30e3\u30fc\u30d5\u30a3\u30fc\u30eb\u30c9": "closed",
+      "7.\u30e1\u30ed\u30a6\u30d5\u30a3\u30fc\u30eb\u30c9": "closed",
+      "8.\u30aa\u30fc\u30eb\u30c7\u30a3\u30d5\u30a3\u30fc\u30eb\u30c9": "closed"
+    },
+    "reportedAt": "2026-11-28T23:00:00.000Z",
     "stats": {
-      "closed": 0,
+      "closed": 8,
       "hold": 0,
       "open": 0,
       "scheduled": 0
