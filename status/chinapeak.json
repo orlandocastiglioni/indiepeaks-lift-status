@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-11-27T11:00:32Z",
+  "fetchedAt": "2026-11-29T23:45:03Z",
   "href": "https://www.skichinapeak.com/conditions",
   "id": "chinapeak",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 9,
       "hold": 0,
-      "open": 5,
+      "open": 0,
       "percentage": {
-        "closed": 44.4,
+        "closed": 100,
         "hold": 0,
-        "open": 55.5,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Boulder Carpet": "open",
-      "Chair 1": "open",
-      "Chair 2": "open",
-      "Chair 4": "open",
+      "Boulder Carpet": "closed",
+      "Chair 1": "closed",
+      "Chair 2": "closed",
+      "Chair 4": "closed",
       "Chair 5": "closed",
-      "Chair 6": "open",
+      "Chair 6": "closed",
       "Chair 7": "closed",
       "Juniper Carpet": "closed",
       "Kids Carpet": "closed"
@@ -33,11 +33,11 @@
   ],
   "name": "China Peak",
   "timestamp": {
-    "lifts": 1795776344633,
-    "opening": 1795774510149,
-    "trails": 1795776344633,
-    "weather": 1795770061921,
-    "webcams": 1795776341063
+    "lifts": 1795995070404,
+    "opening": 1795995062659,
+    "trails": 1795995070404,
+    "weather": 1795993267070,
+    "webcams": 1795995062659
   },
   "trails": {
     "list": [
@@ -320,11 +320,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-11-27",
+    "conditions": "Light Snow",
+    "date": "2026-11-29",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.228348&lon=-119.161705",
@@ -333,8 +333,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 40
+      "max": 47
     },
-    "text": "Mostly cloudy, with a low around 40. East wind around 5 mph."
+    "text": "Snow between 4pm and 5pm, then rain and snow. Mostly cloudy. High near 47, with temperatures falling to around 39 in the afternoon. South wind around 5 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
   }
 }
