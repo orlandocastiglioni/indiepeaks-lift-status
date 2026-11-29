@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-11-28T14:30:12Z",
+  "fetchedAt": "2026-11-29T20:30:31Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
-      "closed": 8,
+      "closed": 10,
       "hold": 0,
-      "open": 4,
+      "open": 2,
       "percentage": {
-        "closed": 66.6,
+        "closed": 83.3,
         "hold": 0,
-        "open": 33.3,
+        "open": 16.6,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Cloudsplitter Gondola": "open",
-      "Cloudsplitter Gondola Ride | Winter": "open",
+      "Cloudsplitter Gondola": "closed",
+      "Cloudsplitter Gondola Ride | Winter": "closed",
       "Coyote Carpet": "closed",
       "Cub Carpet": "closed",
       "Face Lift": "open",
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1795875567299,
-    "opening": 1795872654260,
-    "trails": 1795875567299,
-    "weather": 1795869017228,
-    "webcams": 1795875326645
+    "lifts": 1795983558003,
+    "opening": 1795983330356,
+    "trails": 1795983558003,
+    "weather": 1795978861204,
+    "webcams": 1795983330356
   },
   "trails": {
     "list": [
@@ -553,11 +553,11 @@
     }
   },
   "weather": {
-    "conditions": "Cloudy then Chance Rain Showers",
-    "date": "2026-11-28",
+    "conditions": "Cloudy",
+    "date": "2026-11-29",
     "icon": [
-      "basecloud",
-      "icon-showers icon-sunny"
+      "basenone",
+      "icon-cloud"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.356506&lon=-73.870613",
@@ -566,8 +566,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 39
+      "max": 43
     },
-    "text": "A chance of rain showers after noon. Cloudy, with a high near 39. West wind around 9 mph, with gusts as high as 21 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "Cloudy, with a high near 43. Southwest wind 5 to 9 mph."
   }
 }
