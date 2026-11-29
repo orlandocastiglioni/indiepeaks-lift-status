@@ -1,23 +1,25 @@
 {
-  "fetchedAt": "2026-11-27T19:15:52Z",
+  "fetchedAt": "2026-11-29T19:15:49Z",
   "href": "https://baldyresort.com/baldy-weather-cams/",
   "id": "baldy-mountain-resort",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 66.6,
+        "hold": 0,
+        "open": 33.3,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {},
-    "suppressed": "stale",
-    "suppressedDate": "2026-04-16T23:09:16.000Z"
+    "status": {
+      "Eagle Chair": "open",
+      "Magic Carpet": "closed",
+      "Sugarlump Quad": "closed"
+    }
   },
   "ll": [
     -119.23944,
@@ -25,21 +27,195 @@
   ],
   "name": "Baldy Mountain Resort",
   "timestamp": {
-    "lifts": 1795806949697,
-    "opening": 1795806934687,
-    "trails": 1795806949697,
+    "lifts": 1795978867825,
+    "opening": 1795978855157,
+    "trails": 1795978867824,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1795978855157
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Baldy Trail",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Stemwinder",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Jolly Jack",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Dividend",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Powder Keg",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Shaft",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Southwinds",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Cabin Trail",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Burn Baby Burn",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Chix Dig It",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "J.J. Shortcut",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Ponderosa",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Shaft (Upper)",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Honky Tonk",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Maverick",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Rock Star",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "South Ridge",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "C.D.",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Terrain Park",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Fairweather",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "NK\u2019Mip",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Jolly Jack Access",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Cascade",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Beaver Trail",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Haruna\u2019s Way",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "F.W. Prospector",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Hulton\u2019s Hollow",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "The Wizard",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "MacLeod\u2019s",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Jones",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Tenning\u2019s Trail",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Smith\u2019s Slide",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Borderline",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Dash",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Big Easy",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 34,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "scheduled": 0
-    },
-    "suppressed": "stale",
-    "suppressedDate": "2026-04-16T23:09:16.000Z"
+    }
   }
 }
