@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-11-28T21:30:32Z",
+  "fetchedAt": "2026-11-29T13:00:43Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 8,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 100,
+        "closed": 88.8,
         "hold": 0,
-        "open": 0,
+        "open": 11.1,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Aerial Tram": "closed",
       "Bonaventure Quad": "closed",
       "Flyer Quad": "closed",
-      "Jet Triple": "closed",
+      "Jet Triple": "open",
       "Metro Quad": "closed",
       "Stateside Carpet": "closed",
       "Taxi Quad": "closed",
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1795900543580,
-    "opening": 1795897832903,
-    "trails": 1795900543579,
-    "weather": 1795898751713,
-    "webcams": 1795900535765
+    "lifts": 1795956359368,
+    "opening": 1795953639835,
+    "trails": 1795956359368,
+    "weather": 1795953646839,
+    "webcams": 1795956352318
   },
   "trails": {
     "list": [
@@ -329,12 +329,12 @@
       {
         "level": "black",
         "name": "The Jet",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "The Jet Lower",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -518,18 +518,18 @@
       }
     ],
     "stats": {
-      "closed": 95,
+      "closed": 93,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Rain And Snow Showers Likely",
-    "date": "2026-11-28",
+    "conditions": "Partly Sunny",
+    "date": "2026-11-29",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 36
+      "max": 41
     },
-    "text": "Rain and snow showers likely. Cloudy, with a high near 36. West wind around 13 mph. Chance of precipitation is 70%. Little or no snow accumulation expected."
+    "text": "Partly sunny, with a high near 41. Southwest wind 3 to 7 mph."
   }
 }
