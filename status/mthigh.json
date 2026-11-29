@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-11-29T06:15:12Z",
+  "fetchedAt": "2026-11-29T17:30:32Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 9,
       "hold": 1,
-      "open": 0,
+      "open": 3,
       "percentage": {
         "closed": 64.2,
         "hold": 7.1,
-        "open": 0,
-        "scheduled": 28.5
+        "open": 21.4,
+        "scheduled": 7.1
       },
-      "scheduled": 4
+      "scheduled": 1
     },
     "status": {
-      "Blue Ridge Express": "scheduled",
+      "Blue Ridge Express": "open",
       "Competition": "closed",
       "Conquest": "closed",
-      "Coyote": "scheduled",
+      "Coyote": "open",
       "Discovery": "closed",
       "Easy Rider": "closed",
       "Exhibition": "closed",
@@ -29,7 +29,7 @@
       "Moving Carpet West Short": "closed",
       "On Standby": "scheduled",
       "Roadrunner": "hold",
-      "Snowflake": "scheduled"
+      "Snowflake": "open"
     }
   },
   "ll": [
@@ -38,11 +38,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1795932064157,
-    "opening": 1795929324910,
-    "trails": 1795932064156,
-    "weather": 1795930252974,
-    "webcams": 1795932058027
+    "lifts": 1795972543276,
+    "opening": 1795970747739,
+    "trails": 1795972543276,
+    "weather": 1795970755449,
+    "webcams": 1795972538546
   },
   "trails": {
     "list": [
@@ -305,11 +305,11 @@
     }
   },
   "weather": {
-    "conditions": "Partly Cloudy",
+    "conditions": "Mostly Sunny",
     "date": "2026-11-29",
     "icon": [
       "icon-cloud",
-      "icon-night"
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -318,8 +318,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 49
+      "max": 56
     },
-    "text": "Partly cloudy, with a low around 49. Southwest wind around 10 mph, with gusts as high as 20 mph."
+    "text": "Mostly sunny, with a high near 56. Southwest wind around 15 mph, with gusts as high as 25 mph."
   }
 }
