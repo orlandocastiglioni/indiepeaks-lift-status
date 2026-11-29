@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T13:30:32Z",
+  "fetchedAt": "2026-11-29T13:30:24Z",
   "href": "https://www.brianhead.com/weather-conditions-webcams/",
   "id": "brianhead",
   "lifts": {
@@ -32,11 +32,11 @@
   ],
   "name": "Brian Head",
   "timestamp": {
-    "lifts": 1795871757438,
-    "opening": 1795869010670,
-    "trails": 1795871757438,
-    "weather": 1795869016677,
-    "webcams": 1795871743745
+    "lifts": 1795958151027,
+    "opening": 1795957252824,
+    "trails": 1795958151027,
+    "weather": 1795953646001,
+    "webcams": 1795958133655
   },
   "trails": {
     "list": [
@@ -148,12 +148,12 @@
       {
         "level": "blue",
         "name": "Race Course",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Shotgun",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -178,7 +178,7 @@
       {
         "level": "blue",
         "name": "No Way Out",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -407,18 +407,18 @@
       }
     ],
     "stats": {
-      "closed": 16,
+      "closed": 13,
       "hold": 0,
-      "open": 57,
+      "open": 60,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-11-28",
+    "conditions": "Partly Cloudy",
+    "date": "2026-11-29",
     "icon": [
       "icon-cloud",
-      "icon-windy icon-night"
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.692753&lon=-112.848129",
@@ -427,8 +427,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 32
+      "max": 23
     },
-    "text": "Mostly cloudy. Low around 32, with temperatures rising to around 35 overnight. West northwest wind around 23 mph, with gusts as high as 36 mph."
+    "text": "Partly cloudy. Low around 23, with temperatures rising to around 25 overnight. South wind around 7 mph."
   }
 }
