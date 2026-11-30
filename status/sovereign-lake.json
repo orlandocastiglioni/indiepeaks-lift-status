@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T04:00:57Z",
+  "fetchedAt": "2026-11-30T05:00:14Z",
   "href": "https://sovereignlake.com/",
   "id": "sovereign-lake",
   "ll": [
@@ -9,17 +9,20 @@
   "name": "Sovereign Lake Nordic Club",
   "timestamp": {
     "lifts": 0,
-    "opening": 1796010338763,
-    "trails": 1796010370244,
+    "opening": 1796013951742,
+    "trails": 1796013983552,
     "weather": 0,
-    "webcams": 1796010338763
+    "webcams": 1796013951742
   },
   "trails": {
     "hazards": {
       "Lars Taylor Way": true,
       "Passmore": true,
       "Saddle": true,
-      "Stadium": true
+      "Stadium": true,
+      "VSA Ganzaveld Early Season": true,
+      "VSA Meadow": true,
+      "VSA Repeater Road": true
     },
     "list": [
       {
@@ -250,17 +253,17 @@
       {
         "level": "black",
         "name": "VSA Ganzaveld Early Season",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
         "name": "VSA Meadow",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "VSA Repeater Road",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "doubleBlack",
@@ -360,8 +363,8 @@
     ],
     "reportedAt": "2026-11-29T17:44:59.000Z",
     "stats": {
-      "closed": 59,
-      "hold": 4,
+      "closed": 56,
+      "hold": 7,
       "open": 4,
       "scheduled": 0
     }
