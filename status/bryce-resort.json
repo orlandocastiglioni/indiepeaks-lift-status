@@ -1,23 +1,27 @@
 {
-  "fetchedAt": "2026-11-27T19:15:52Z",
+  "fetchedAt": "2026-11-30T22:00:19Z",
   "href": "https://bryceresort.com/mountain-info/conditions",
   "id": "bryce-resort",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 5,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {},
-    "suppressed": "stale",
-    "suppressedDate": "2026-04-18T04:00:00.000Z"
+    "status": {
+      "Bunny Slope Carpet": "closed",
+      "Lift 3": "closed",
+      "Lift One": "closed",
+      "Lift Two": "closed",
+      "Little Nip Carpet": "closed"
+    }
   },
   "ll": [
     -78.76583,
@@ -25,21 +29,80 @@
   ],
   "name": "Bryce Resort",
   "timestamp": {
-    "lifts": 1795806947903,
-    "opening": 1795806934688,
-    "trails": 1795806947903,
+    "lifts": 1796075121887,
+    "opening": 1796072419766,
+    "trails": 1796075121887,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1796075111715
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Bunny Slope",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Little Nip",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Red Eye",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Speak Easy",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Locher Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Bootlegger",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Revenuer's Run",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "White Lightning",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Prost",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "80 Proof",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Hangover",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Randy's Remedy",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 12,
       "hold": 0,
       "open": 0,
       "scheduled": 0
-    },
-    "suppressed": "stale",
-    "suppressedDate": "2026-04-18T04:00:00.000Z"
+    }
   }
 }
