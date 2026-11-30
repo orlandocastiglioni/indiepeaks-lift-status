@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T15:30:27Z",
+  "fetchedAt": "2026-11-30T15:45:30Z",
   "href": "https://sovereignlake.com/",
   "id": "sovereign-lake",
   "ll": [
@@ -10,17 +10,13 @@
   "timestamp": {
     "lifts": 0,
     "opening": 1796051749122,
-    "trails": 1796051780356,
+    "trails": 1796052657366,
     "weather": 0,
-    "webcams": 1796051749122
+    "webcams": 1796052629788
   },
   "trails": {
     "hazards": {
-      "Abermore": true,
       "Lars Taylor Way": true,
-      "Passmore": true,
-      "Saddle": true,
-      "Stadium": true,
       "Wylie's Loop": true
     },
     "list": [
@@ -77,12 +73,12 @@
       {
         "level": "green",
         "name": "Passmore",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Stadium",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "green",
@@ -187,7 +183,7 @@
       {
         "level": "blue",
         "name": "Saddle",
-        "status": "hold"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -207,7 +203,7 @@
       {
         "level": "green",
         "name": "Stadium Bridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -237,7 +233,7 @@
       {
         "level": "blue",
         "name": "Abermore",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "black",
@@ -282,7 +278,7 @@
       {
         "level": "black",
         "name": "Passmore Connector",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -297,7 +293,7 @@
       {
         "level": "black",
         "name": "Aberdeen Early Season",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -345,11 +341,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-11-30T15:09:19.000Z",
+    "reportedAt": "2026-11-30T15:21:53.000Z",
     "stats": {
       "closed": 53,
-      "hold": 6,
-      "open": 5,
+      "hold": 2,
+      "open": 9,
       "scheduled": 0
     }
   }
