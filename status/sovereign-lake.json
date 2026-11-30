@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T15:00:57Z",
+  "fetchedAt": "2026-11-30T15:15:45Z",
   "href": "https://sovereignlake.com/",
   "id": "sovereign-lake",
   "ll": [
@@ -10,9 +10,9 @@
   "timestamp": {
     "lifts": 0,
     "opening": 1796048135223,
-    "trails": 1796049989178,
+    "trails": 1796050895169,
     "weather": 0,
-    "webcams": 1796049056464
+    "webcams": 1796050868146
   },
   "trails": {
     "hazards": {
@@ -20,7 +20,8 @@
       "Lars Taylor Way": true,
       "Passmore": true,
       "Saddle": true,
-      "Stadium": true
+      "Stadium": true,
+      "Wylie's Loop": true
     },
     "list": [
       {
@@ -41,7 +42,7 @@
       {
         "level": "green",
         "name": "Wylie's Loop",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -166,7 +167,7 @@
       {
         "level": "black",
         "name": "The Whole",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -246,21 +247,6 @@
       {
         "level": "black",
         "name": "World Cup 2.5KM",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "VSA Ganzaveld Early Season",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "VSA Meadow",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "VSA Repeater Road",
         "status": "closed"
       },
       {
@@ -359,11 +345,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-11-30T14:45:45.000Z",
+    "reportedAt": "2026-11-30T15:00:03.000Z",
     "stats": {
-      "closed": 58,
-      "hold": 5,
-      "open": 4,
+      "closed": 53,
+      "hold": 6,
+      "open": 5,
       "scheduled": 0
     }
   }
