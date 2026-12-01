@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T19:15:50Z",
+  "fetchedAt": "2026-12-01T19:30:24Z",
   "href": "https://www.bearvalley.com/lift-and-trail-status",
   "id": "bear-valley",
   "lifts": {
@@ -33,54 +33,14 @@
   ],
   "name": "Bear Valley",
   "timestamp": {
-    "lifts": 1796151642139,
+    "lifts": 1796152565294,
     "opening": 1796150734086,
-    "trails": 1796151650716,
+    "trails": 1796152574692,
     "weather": 0,
-    "webcams": 1796151635602
+    "webcams": 1796152556419
   },
   "trails": {
     "list": [
-      {
-        "level": "black",
-        "name": "Oopla",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Pacesetter",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Pipeline",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Satisfaction",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Shady Grove",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Spy Glass",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Tigger's",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "West World",
-        "status": "open"
-      },
       {
         "level": "blue",
         "name": "Bear Boogie",
@@ -122,54 +82,44 @@
         "status": "closed"
       },
       {
-        "level": "green",
-        "name": "Mikey's Meadow",
-        "status": "open"
-      },
-      {
         "level": "black",
-        "name": "Mokelumne",
-        "status": "open"
+        "name": "Oopla",
+        "status": "closed"
       },
       {
         "level": "blue",
-        "name": "Mokelumne West",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Monte Wolfe",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "National",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Porridge Bowl",
-        "status": "open"
-      },
-      {
-        "level": "green",
-        "name": "Rodeo",
-        "status": "open"
+        "name": "Pacesetter",
+        "status": "closed"
       },
       {
         "level": "blue",
-        "name": "Spring Gap",
-        "status": "open"
+        "name": "Pipeline",
+        "status": "closed"
       },
       {
-        "level": "green",
-        "name": "Triangle",
-        "status": "open"
+        "level": "blue",
+        "name": "Satisfaction",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Shady Grove",
+        "status": "closed"
       },
       {
         "level": "black",
-        "name": "Yellow Submarine",
-        "status": "open"
+        "name": "Spy Glass",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Tigger's",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "West World",
+        "status": "closed"
       },
       {
         "level": "black",
@@ -217,24 +167,54 @@
         "status": "closed"
       },
       {
-        "level": "blue",
-        "name": "NASTAR",
-        "status": "open"
+        "level": "green",
+        "name": "Mikey's Meadow",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Mokelumne",
+        "status": "closed"
       },
       {
         "level": "blue",
-        "name": "Sugar",
-        "status": "open"
+        "name": "Mokelumne West",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Monte Wolfe",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "National",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Porridge Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Rodeo",
+        "status": "closed"
       },
       {
         "level": "blue",
-        "name": "Tuck's Traverse",
-        "status": "open"
+        "name": "Spring Gap",
+        "status": "closed"
       },
       {
-        "level": "blue",
-        "name": "Water Tank",
-        "status": "open"
+        "level": "green",
+        "name": "Triangle",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Yellow Submarine",
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -277,13 +257,33 @@
         "status": "closed"
       },
       {
-        "level": "black",
-        "name": "Anticipation",
-        "status": "open"
+        "level": "blue",
+        "name": "NASTAR",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Sugar",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Tuck's Traverse",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Water Tank",
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Airplane Hanger",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Anticipation",
         "status": "closed"
       },
       {
@@ -558,9 +558,9 @@
       }
     ],
     "stats": {
-      "closed": 80,
+      "closed": 103,
       "hold": 0,
-      "open": 23,
+      "open": 0,
       "scheduled": 0
     }
   }
