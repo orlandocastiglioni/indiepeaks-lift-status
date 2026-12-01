@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-01T17:15:58Z",
+  "fetchedAt": "2026-12-01T19:15:50Z",
   "href": "https://www.bearvalley.com/lift-and-trail-status",
   "id": "bear-valley",
   "lifts": {
     "stats": {
-      "closed": 3,
+      "closed": 9,
       "hold": 0,
-      "open": 6,
+      "open": 0,
       "percentage": {
-        "closed": 33.3,
+        "closed": 100,
         "hold": 0,
-        "open": 66.6,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "CUB": "open",
+      "CUB": "closed",
       "GRIZZLY": "closed",
       "KOALA": "closed",
-      "LIFT - LITTLE CUB CARPET": "open",
-      "MOKELUMNE EXPRESS": "open",
-      "PANDA": "open",
-      "POLAR EXPRESS": "open",
+      "LIFT - LITTLE CUB CARPET": "closed",
+      "MOKELUMNE EXPRESS": "closed",
+      "PANDA": "closed",
+      "POLAR EXPRESS": "closed",
       "POOH CHAIR": "closed",
-      "SUPER CUB": "open"
+      "SUPER CUB": "closed"
     }
   },
   "ll": [
@@ -33,54 +33,14 @@
   ],
   "name": "Bear Valley",
   "timestamp": {
-    "lifts": 1796144465090,
-    "opening": 1796142656620,
-    "trails": 1796144474264,
+    "lifts": 1796151642139,
+    "opening": 1796150734086,
+    "trails": 1796151650716,
     "weather": 0,
-    "webcams": 1796144458422
+    "webcams": 1796151635602
   },
   "trails": {
     "list": [
-      {
-        "level": "blue",
-        "name": "Bear Boogie",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Big John",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Blue Jay Way",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Burgess Bridge",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Corral Ridge",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Goldilocks",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Grouse Connection",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Kohoutek Gulley",
-        "status": "open"
-      },
       {
         "level": "black",
         "name": "Oopla",
@@ -122,49 +82,44 @@
         "status": "open"
       },
       {
-        "level": "black",
-        "name": "Australia Street",
-        "status": "open"
+        "level": "blue",
+        "name": "Bear Boogie",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Big John",
+        "status": "closed"
       },
       {
         "level": "black",
-        "name": "Cliff Run",
-        "status": "open"
+        "name": "Blue Jay Way",
+        "status": "closed"
       },
       {
-        "level": "green",
-        "name": "Cub Meadow",
-        "status": "open"
-      },
-      {
-        "level": "green",
-        "name": "Ego Alley",
-        "status": "open"
-      },
-      {
-        "level": "green",
-        "name": "Enchanted Forest",
-        "status": "open"
+        "level": "blue",
+        "name": "Burgess Bridge",
+        "status": "closed"
       },
       {
         "level": "black",
-        "name": "Groovy Gully",
-        "status": "open"
+        "name": "Corral Ridge",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Goldilocks",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Grouse Connection",
+        "status": "closed"
       },
       {
         "level": "black",
-        "name": "Lift Line - Mokelumne Express",
-        "status": "open"
-      },
-      {
-        "level": "green",
-        "name": "Lodge Run",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Lower Mokelumne",
-        "status": "open"
+        "name": "Kohoutek Gulley",
+        "status": "closed"
       },
       {
         "level": "green",
@@ -217,44 +172,49 @@
         "status": "open"
       },
       {
-        "level": "blue",
-        "name": "Bono's Alley",
-        "status": "open"
+        "level": "black",
+        "name": "Australia Street",
+        "status": "closed"
       },
       {
         "level": "black",
-        "name": "Cornice",
-        "status": "open"
+        "name": "Cliff Run",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Cub Meadow",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Ego Alley",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Enchanted Forest",
+        "status": "closed"
       },
       {
         "level": "black",
-        "name": "Feather Duster",
-        "status": "open"
+        "name": "Groovy Gully",
+        "status": "closed"
       },
       {
         "level": "black",
-        "name": "Hank's",
-        "status": "open"
+        "name": "Lift Line - Mokelumne Express",
+        "status": "closed"
       },
       {
-        "level": "blue",
-        "name": "Hog Back",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Kyle's",
-        "status": "open"
+        "level": "green",
+        "name": "Lodge Run",
+        "status": "closed"
       },
       {
         "level": "black",
-        "name": "Lift Line - Koala",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Lonely Pine",
-        "status": "open"
+        "name": "Lower Mokelumne",
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -275,6 +235,46 @@
         "level": "blue",
         "name": "Water Tank",
         "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Bono's Alley",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Cornice",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Feather Duster",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Hank's",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Hog Back",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Kyle's",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lift Line - Koala",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lonely Pine",
+        "status": "closed"
       },
       {
         "level": "black",
@@ -558,9 +558,9 @@
       }
     ],
     "stats": {
-      "closed": 55,
+      "closed": 80,
       "hold": 0,
-      "open": 48,
+      "open": 23,
       "scheduled": 0
     }
   }
