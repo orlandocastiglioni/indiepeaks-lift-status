@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T20:00:32Z",
+  "fetchedAt": "2026-12-01T20:15:45Z",
   "href": "https://sovereignlake.com/",
   "id": "sovereign-lake",
   "ll": [
@@ -9,15 +9,18 @@
   "name": "Sovereign Lake Nordic Club",
   "timestamp": {
     "lifts": 0,
-    "opening": 1796150754762,
-    "trails": 1796154345330,
+    "opening": 1796155238886,
+    "trails": 1796155265901,
     "weather": 0,
-    "webcams": 1796154318007
+    "webcams": 1796155238886
   },
   "trails": {
     "hazards": {
       "Animal Trail": true,
       "Lars Taylor Way": true,
+      "Saddle": true,
+      "Tear Drop": true,
+      "The Whole": true,
       "Wylie's Loop": true
     },
     "list": [
@@ -164,7 +167,7 @@
       {
         "level": "black",
         "name": "The Whole",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -184,7 +187,7 @@
       {
         "level": "blue",
         "name": "Saddle",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -224,7 +227,7 @@
       {
         "level": "green",
         "name": "Tear Drop",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -339,9 +342,9 @@
     ],
     "reportedAt": "2026-12-01T17:26:58.000Z",
     "stats": {
-      "closed": 51,
-      "hold": 3,
-      "open": 9,
+      "closed": 50,
+      "hold": 6,
+      "open": 7,
       "scheduled": 0
     }
   }
