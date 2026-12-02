@@ -1,23 +1,33 @@
 {
-  "fetchedAt": "2026-11-27T19:18:47Z",
+  "fetchedAt": "2026-12-02T22:15:47Z",
   "href": "https://www.patspeak.com/the-mountain/mountain-info/snow-report/",
   "id": "pats-peak",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 11,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {},
-    "suppressed": "offseason",
-    "suppressedDate": "2026-09-11T19:28:37.000Z"
+    "status": {
+      "Beginner Carpet": "closed",
+      "Beginner Tow I": "closed",
+      "Bluster Carpet": "closed",
+      "Cascade Basin Triple Chair": "closed",
+      "F5 Tow": "closed",
+      "Gusty JBar": "closed",
+      "Hurricane Quad Chair": "closed",
+      "Peak Triple Chair": "closed",
+      "Turbulence Triple Chair": "closed",
+      "Valley Double Chair": "closed",
+      "Vortex Double Chair": "closed"
+    }
   },
   "ll": [
     -71.833412,
@@ -25,29 +35,178 @@
   ],
   "name": "Pats Peak",
   "timestamp": {
-    "lifts": 1795806991791,
-    "opening": 1795806934692,
-    "trails": 1795806991790,
-    "weather": 1795806976571,
-    "webcams": 1795806975145
+    "lifts": 1796248960492,
+    "opening": 1796247950609,
+    "trails": 1796248960492,
+    "weather": 1796246135811,
+    "webcams": 1796248812344
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Breeze",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Zephyr",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "East Wind",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower East Wind",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Duster",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Cyclone",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Tornado",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Lower Tornado",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Squall Line",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Blast",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Hurricane",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Knight Slope",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Vortex",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "FIS Race Trail",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Twister",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Beginners Area",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Bluster",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Gusty",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Downdraft",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Valley Slope",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Whisper",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Puff",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Cascade Brook",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Blizzard",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Tempest",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Nor'easter",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Crosswind",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Backdraft",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "Turbulence Terrain Park",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "Microburst MiniPark",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 30,
       "hold": 0,
       "open": 0,
       "scheduled": 0
-    },
-    "suppressed": "offseason",
-    "suppressedDate": "2026-09-11T19:28:37.000Z"
+    }
   },
   "weather": {
-    "conditions": "Light Rain Likely",
-    "date": "2026-11-27",
+    "conditions": "Sunny",
+    "date": "2026-12-02",
     "icon": [
-      "basecloud",
-      "icon-rainy"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.180679&lon=-71.833412",
@@ -56,8 +215,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 43
+      "max": 42
     },
-    "text": "Scattered rain showers between 4pm and 5pm, then rain likely. Cloudy, with a high near 43. East wind 0 to 5 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "Sunny, with a high near 42. South wind around 0 mph."
   }
 }
