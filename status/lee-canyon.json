@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-02T18:00:42Z",
+  "fetchedAt": "2026-12-02T18:30:22Z",
   "href": "https://www.leecanyonlv.com/lifts-and-trails/",
   "id": "lee-canyon",
   "lifts": {
     "stats": {
       "closed": 3,
-      "hold": 1,
-      "open": 3,
+      "hold": 0,
+      "open": 4,
       "percentage": {
         "closed": 42.8,
-        "hold": 14.2,
-        "open": 42.8,
+        "hold": 0,
+        "open": 57.1,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Alpenglow Surface Lift": "open",
       "Bluebird": "open",
       "Chipmunk Express Coming Soon": "closed",
-      "Ponderosa": "hold",
+      "Ponderosa": "open",
       "Rabbit Peak": "open",
       "Sherwood": "closed",
       "West Bowl Coming in December": "closed"
@@ -31,11 +31,11 @@
   ],
   "name": "Lee Canyon",
   "timestamp": {
-    "lifts": 1796233559873,
+    "lifts": 1796235363586,
     "opening": 1796231751101,
-    "trails": 1796233559873,
+    "trails": 1796235363586,
     "weather": 0,
-    "webcams": 1796233543659
+    "webcams": 1796234445128
   },
   "trails": {
     "list": [
@@ -52,22 +52,22 @@
       {
         "level": "green",
         "name": "Foxtail Alley",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Limber Pine Lane",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Bonanza Ridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Bristlecone Alley",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -240,9 +240,9 @@
       }
     ],
     "stats": {
-      "closed": 37,
+      "closed": 33,
       "hold": 0,
-      "open": 4,
+      "open": 8,
       "scheduled": 0
     }
   }
