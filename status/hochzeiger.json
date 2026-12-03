@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-03T06:30:57Z",
+  "fetchedAt": "2026-12-03T23:00:08Z",
   "href": "https://www.hochzeiger.com/de/liftstatus-hochzeiger.html",
   "id": "hochzeiger",
   "lifts": {
     "stats": {
       "closed": 5,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
         "closed": 55.5,
         "hold": 0,
-        "open": 0,
-        "scheduled": 44.4
+        "open": 44.4,
+        "scheduled": 0
       },
-      "scheduled": 4
+      "scheduled": 0
     },
     "status": {
-      "Hahntennenlift": "scheduled",
-      "Hochzeiger 2.5": "scheduled",
+      "Hahntennenlift": "open",
+      "Hochzeiger 2.5": "open",
       "Hochzeiger Gondelbahn": "closed",
       "Lisslift": "closed",
-      "Panoramabahn": "scheduled",
+      "Panoramabahn": "open",
       "Sechszeigerbahn": "closed",
       "Wiesenlift": "closed",
-      "Zirbenbahn": "scheduled",
+      "Zirbenbahn": "open",
       "Zollberglift": "closed"
     }
   },
@@ -33,18 +33,18 @@
   ],
   "name": "Hochzeiger",
   "timestamp": {
-    "lifts": 1796278541132,
-    "opening": 1796276712195,
-    "trails": 1796278541148,
+    "lifts": 1796337920707,
+    "opening": 1796336113860,
+    "trails": 1796337920712,
     "weather": 0,
-    "webcams": 1796278534581
+    "webcams": 1796337915240
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "1 Familien-Abfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "green",
@@ -54,7 +54,7 @@
       {
         "level": "green",
         "name": "1b Familien-Abfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "green",
@@ -64,17 +64,17 @@
       {
         "level": "blue",
         "name": "2 FIS-Abfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "2a Tal-Abfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "2b Tal-Abfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -89,12 +89,12 @@
       {
         "level": "blue",
         "name": "7 Sechszeiger-Abfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "8 Kalbenalm-Abfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -124,7 +124,7 @@
       {
         "level": "black",
         "name": "3 Benni Raich-Abfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "black",
@@ -165,8 +165,8 @@
     "stats": {
       "closed": 16,
       "hold": 0,
-      "open": 0,
-      "scheduled": 8
+      "open": 8,
+      "scheduled": 0
     }
   }
 }
