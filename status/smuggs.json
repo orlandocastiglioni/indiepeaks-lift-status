@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-10-07T01:30:34Z",
+  "fetchedAt": "2026-12-03T21:30:15Z",
   "href": "https://www.smuggs.com/conditions/winter-report/",
   "id": "smuggs",
   "lifts": {
     "stats": {
-      "closed": 8,
+      "closed": 7,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 100,
+        "closed": 87.5,
         "hold": 0,
-        "open": 0,
+        "open": 12.5,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Madonna I Lift": "closed",
-      "Madonna II Lift": "closed",
+      "Madonna II Lift": "open",
       "Mogul Mouse\u2019s Magic Lift": "closed",
       "Morse Highlands Lift": "closed",
       "Sir Henry\u2019s Glider Lift": "closed",
@@ -32,11 +32,11 @@
   ],
   "name": "Smugglers' Notch",
   "timestamp": {
-    "lifts": 1791335768896,
-    "opening": 1791333057122,
-    "trails": 1791335750701,
-    "weather": 1791333061457,
-    "webcams": 1791335766952
+    "lifts": 1796332575901,
+    "opening": 1796331647834,
+    "trails": 1796332578405,
+    "weather": 1796332575902,
+    "webcams": 1796332568814
   },
   "trails": {
     "list": [
@@ -268,7 +268,7 @@
       {
         "level": "blue",
         "name": "Lower Chilcoot",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -378,7 +378,7 @@
       {
         "level": "blue",
         "name": "Mulcahy\u2019s Link",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -457,18 +457,18 @@
       }
     ],
     "stats": {
-      "closed": 83,
+      "closed": 81,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Patchy Frost",
-    "date": "2026-10-07",
+    "conditions": "Mostly Sunny",
+    "date": "2026-12-03",
     "icon": [
-      "basenone",
-      "icon-moon"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.589092&lon=-72.78833",
@@ -477,8 +477,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 32
+      "max": 54
     },
-    "text": "Patchy frost between 11pm and 4am. Mostly clear, with a low around 32. West wind 5 to 12 mph."
+    "text": "Mostly sunny, with a high near 54. Southwest wind 12 to 15 mph, with gusts as high as 28 mph."
   }
 }

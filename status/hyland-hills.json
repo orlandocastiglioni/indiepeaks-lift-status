@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-08-05T19:54:08Z",
+  "fetchedAt": "2026-12-03T21:30:15Z",
   "href": "https://www.threeriversparks.org/location/hyland-hills-ski-area",
   "id": "hyland-hills",
   "ll": [
@@ -9,16 +9,26 @@
   "name": "Hyland Hills Ski Area",
   "timestamp": {
     "lifts": 0,
-    "opening": 1785959625504,
-    "trails": 1785959637299,
+    "opening": 1796331647831,
+    "trails": 1796332580478,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1796332568811
   },
   "trails": {
     "list": [
       {
         "level": "green",
+        "name": "Beginner Area",
+        "status": "open"
+      },
+      {
+        "level": "green",
         "name": "Big Foot",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Lower Ridge Run",
         "status": "closed"
       },
       {
@@ -27,28 +37,28 @@
         "status": "closed"
       },
       {
-        "level": "green",
-        "name": "Lower Ridge Run",
-        "status": "closed"
-      },
-      {
         "level": "blue",
-        "name": "Tattle Tale",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Beginner Area",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Kinderwaltzen",
+        "name": "Borealis",
         "status": "closed"
       },
       {
         "level": "blue",
         "name": "Gilboa",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Kinderwaltzen",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Skyline",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Tattle Tale",
         "status": "closed"
       },
       {
@@ -58,39 +68,29 @@
       },
       {
         "level": "black",
-        "name": "Sitz",
-        "status": "closed"
-      },
-      {
-        "level": "black",
         "name": "French Cliff",
         "status": "closed"
       },
       {
-        "level": "blue",
-        "name": "Skyline",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Borealis",
-        "status": "closed"
-      },
-      {
-        "level": "terrainPark",
-        "name": "South Terrain Park",
+        "level": "black",
+        "name": "Sitz",
         "status": "closed"
       },
       {
         "level": "terrainPark",
         "name": "North Terrain Park",
         "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "South Terrain Park",
+        "status": "open"
       }
     ],
     "stats": {
-      "closed": 14,
+      "closed": 10,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "scheduled": 0
     }
   }
