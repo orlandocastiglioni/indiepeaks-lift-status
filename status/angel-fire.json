@@ -1,21 +1,30 @@
 {
-  "fetchedAt": "2026-11-28T07:30:27Z",
+  "fetchedAt": "2026-12-03T13:15:20Z",
   "href": "https://www.angelfireresort.com/trail-and-lift-status/",
   "id": "angel-fire",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 8,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Angel Express": "closed",
+      "Chile Express": "closed",
+      "Lift #1": "closed",
+      "Lift #3": "closed",
+      "Polar Coaster Carpet": "closed",
+      "Rakes Rider": "closed",
+      "Ski School Carpet": "closed",
+      "Southwest Flyer": "closed"
+    }
   },
   "ll": [
     -105.273903,
@@ -23,18 +32,18 @@
   ],
   "name": "Angel Fire",
   "timestamp": {
-    "lifts": 1795850153171,
-    "opening": 1795809904279,
-    "trails": 1795850136622,
-    "weather": 1795806966084,
-    "webcams": 0
+    "lifts": 1796302853164,
+    "opening": 1796288442119,
+    "trails": 1796302836096,
+    "weather": 1796288475098,
+    "webcams": 1796288472238
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-11-27",
+    "conditions": "Isolated Snow Showers",
+    "date": "2026-12-03",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=36.387402&lon=-105.273903",
@@ -43,8 +52,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 51
+      "max": 26
     },
-    "text": "Partly sunny. High near 51, with temperatures falling to around 39 in the afternoon. West wind around 10 mph."
+    "text": "Isolated snow showers before 5am. Cloudy, with a low around 26. West wind 15 to 20 mph. Chance of precipitation is 20%."
   }
 }
