@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T16:45:05Z",
+  "fetchedAt": "2026-12-03T17:15:45Z",
   "href": "https://sovereignlake.com/",
   "id": "sovereign-lake",
   "ll": [
@@ -10,9 +10,9 @@
   "timestamp": {
     "lifts": 0,
     "opening": 1796314559647,
-    "trails": 1796315488715,
+    "trails": 1796317300128,
     "weather": 0,
-    "webcams": 1796315461633
+    "webcams": 1796317272797
   },
   "trails": {
     "hazards": {
@@ -21,9 +21,11 @@
       "Black Prince": true,
       "Carl Wylie Trail": true,
       "Lars Taylor Way": true,
+      "Montezuma Lower": true,
       "Saddle": true,
       "Tear Drop": true,
       "The Hole": true,
+      "White Elephant Inner": true,
       "World Cup 2.5KM": true,
       "World Cup 5KM": true,
       "Wylie's Loop": true
@@ -180,11 +182,6 @@
         "status": "hold"
       },
       {
-        "level": "black",
-        "name": "Small connectors",
-        "status": "closed"
-      },
-      {
         "level": "green",
         "name": "Best In Snow 5KM",
         "status": "closed"
@@ -222,12 +219,12 @@
       {
         "level": "black",
         "name": "White Elephant Inner",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
         "name": "Montezuma Lower",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -347,8 +344,8 @@
     ],
     "reportedAt": "2026-12-03T15:53:07.000Z",
     "stats": {
-      "closed": 42,
-      "hold": 11,
+      "closed": 39,
+      "hold": 13,
       "open": 10,
       "scheduled": 0
     }
