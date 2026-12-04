@@ -483,7 +483,10 @@
         "path": "lifts.status"
       },
       "trailList": {
-        "path": "trails.list"
+        "path": "trails.list",
+        "nameKey": "name",
+        "statusKey": "status",
+        "levelKey": "level"
       }
     },
     "beech-mountain-resort": {
@@ -5102,7 +5105,31 @@
       }
     },
     "onikoube-ski-resort": {
-      "reportURL": "https://www.onikoube.com/snow/ski-slope/"
+      "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/onikoube-ski-resort.json",
+      "reportURL": "https://www.onikoube.com/snow/ski-slope/",
+      "paths": {
+        "lastUpdated": "fetchedAt",
+        "liftsOpen": "lifts.stats.open",
+        "liftsTotal": [
+          "lifts.stats.open",
+          "lifts.stats.hold",
+          "lifts.stats.scheduled",
+          "lifts.stats.closed"
+        ],
+        "trailsOpen": "trails.stats.open",
+        "trailsTotal": [
+          "trails.stats.open",
+          "trails.stats.hold",
+          "trails.stats.scheduled",
+          "trails.stats.closed"
+        ]
+      },
+      "liftList": {
+        "path": "lifts.status"
+      },
+      "trailList": {
+        "path": "trails.list"
+      }
     },
     "oppdal": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/oppdal.json",
