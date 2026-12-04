@@ -1,34 +1,34 @@
 {
-  "fetchedAt": "2026-11-29T21:30:47Z",
+  "fetchedAt": "2026-12-04T13:00:54Z",
   "href": "https://goremountain.com/the-mountain/conditions/",
   "id": "gore-mountain",
   "lifts": {
     "stats": {
-      "closed": 15,
-      "hold": 0,
-      "open": 0,
+      "closed": 11,
+      "hold": 1,
+      "open": 3,
       "percentage": {
-        "closed": 100,
-        "hold": 0,
-        "open": 0,
+        "closed": 73.3,
+        "hold": 6.6,
+        "open": 20,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Adirondack Express II": "closed",
+      "Adirondack Express II": "open",
       "Bear Cub Quad": "closed",
       "Burnt Ridge Quad": "closed",
       "Greenway Conveyor": "closed",
       "High Peaks Quad": "closed",
       "Hudson Chair": "closed",
       "J-Bar": "closed",
-      "North Quad": "closed",
-      "Northwoods Gondola": "closed",
+      "North Quad": "open",
+      "Northwoods Gondola": "open",
       "Straight Brook Quad": "closed",
       "Sunway Chair": "closed",
       "The Snow Train": "closed",
-      "Topridge Quad": "closed",
+      "Topridge Quad": "hold",
       "Uphill at The Ski Bowl": "closed",
       "Village Chair": "closed"
     }
@@ -39,11 +39,11 @@
   ],
   "name": "Gore Mountain",
   "timestamp": {
-    "lifts": 1795987056547,
-    "opening": 1795986935064,
-    "trails": 1795987056547,
-    "weather": 1795984248347,
-    "webcams": 1795986935064
+    "lifts": 1796388481692,
+    "opening": 1796388357394,
+    "trails": 1796388481692,
+    "weather": 1796383828771,
+    "webcams": 1796388357394
   },
   "trails": {
     "list": [
@@ -65,7 +65,7 @@
       {
         "level": "green",
         "name": "Ruby Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -135,7 +135,7 @@
       {
         "level": "blue",
         "name": "Showcase",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -220,12 +220,12 @@
       {
         "level": "blue",
         "name": "Sleeping Bear",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Tahawus",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -624,15 +624,15 @@
       }
     ],
     "stats": {
-      "closed": 115,
+      "closed": 111,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "scheduled": 0
     }
   },
   "weather": {
     "conditions": "Mostly Cloudy",
-    "date": "2026-11-29",
+    "date": "2026-12-04",
     "icon": [
       "icon-cloud",
       "icon-sunny"
@@ -644,8 +644,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 46
+      "max": 41
     },
-    "text": "Mostly cloudy, with a high near 46. Southwest wind around 5 mph."
+    "text": "Mostly cloudy, with a high near 41. East wind 2 to 8 mph."
   }
 }
