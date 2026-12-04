@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-04T12:45:53Z",
+  "fetchedAt": "2026-12-04T14:15:43Z",
   "href": "https://www.skiwelt.at/en/lift-status-winter.html",
   "id": "skiwelt",
   "lifts": {
     "stats": {
-      "closed": 66,
+      "closed": 53,
       "hold": 0,
-      "open": 17,
+      "open": 30,
       "percentage": {
-        "closed": 79.5,
+        "closed": 63.8,
         "hold": 0,
-        "open": 20.4,
+        "open": 36.1,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,19 +18,19 @@
     "status": {
       "10er Gondelbahn Hartkaiserbahn": "open",
       "10er Gondelbahn Hexenwasser": "closed",
-      "10er Gondelbahn Salvistabahn": "closed",
+      "10er Gondelbahn Salvistabahn": "open",
       "4EUB Brandstadl": "closed",
       "4er Sesselbahn Keat": "closed",
-      "6er Gondelbahn Alpenrosenbahn I": "closed",
-      "6er Gondelbahn Alpenrosenbahn II": "closed",
+      "6er Gondelbahn Alpenrosenbahn I": "open",
+      "6er Gondelbahn Alpenrosenbahn II": "open",
       "6er Gondelbahn Hochbrixen": "closed",
       "8er Gondelbahn Brandstadl I": "open",
       "8er Gondelbahn Brandstadl II": "open",
-      "8er Gondelbahn Choralmbahn": "closed",
+      "8er Gondelbahn Choralmbahn": "open",
       "8er Gondelbahn Hohe Salve": "closed",
-      "8er Gondelbahn KiWest": "closed",
-      "8er Gondelbahn Salvenbahn I": "closed",
-      "8er Gondelbahn Salvenbahn II": "closed",
+      "8er Gondelbahn KiWest": "open",
+      "8er Gondelbahn Salvenbahn I": "open",
+      "8er Gondelbahn Salvenbahn II": "open",
       "8er- SkiWeltbahn": "closed",
       "Almbahn": "open",
       "Astbergbahn": "closed",
@@ -43,8 +43,8 @@
       "Ellmi's Zauberteppich II": "open",
       "Ellmi\u00b4s Zauberteppich III": "open",
       "Filzbodenbahn": "closed",
-      "Fleiding": "closed",
-      "Foischingbahn": "closed",
+      "Fleiding": "open",
+      "Foischingbahn": "open",
       "F\u00f6rderband Kelchsau": "closed",
       "Gampenkogel": "closed",
       "Hans im Gl\u00fcck": "closed",
@@ -62,7 +62,7 @@
       "Kummereralm-Lift": "open",
       "K\u00e4lbersalvenbahn": "closed",
       "K\u00f6glbahn": "open",
-      "Laubkogel": "closed",
+      "Laubkogel": "open",
       "Marcher": "closed",
       "Maxilift": "closed",
       "Muldenbahn": "open",
@@ -74,7 +74,7 @@
       "Rigibahn": "closed",
       "Rinner": "closed",
       "Sammer": "closed",
-      "Schernthannbahn": "closed",
+      "Schernthannbahn": "open",
       "Schmiedalm": "closed",
       "Schneeberg": "closed",
       "Schusterb\u00fchellift": "closed",
@@ -85,7 +85,7 @@
       "Sonnenlift (Going)": "closed",
       "St\u00f6ckl": "closed",
       "S\u00fcdhang": "closed",
-      "Talkaser": "closed",
+      "Talkaser": "open",
       "Tanzbodenbahn": "open",
       "Tellerschlepplift Salvista": "closed",
       "Vetterst\u00e4tt": "closed",
@@ -94,7 +94,7 @@
       "W\u00fcrstlexpress": "closed",
       "Zauberteppich Astberg": "closed",
       "Zauberteppich Bodenschmied": "closed",
-      "Zauberteppich H\u00f6gerfeld": "closed",
+      "Zauberteppich H\u00f6gerfeld": "open",
       "Zinsbergbahn": "closed",
       "\u00dcbungslift - Berg": "closed",
       "\u00dcbungslift - Dorf": "closed",
@@ -107,11 +107,11 @@
   ],
   "name": "Skiwelt",
   "timestamp": {
-    "lifts": 1796387426021,
-    "opening": 1796383822390,
-    "trails": 1796387424978,
+    "lifts": 1796392841507,
+    "opening": 1796392831123,
+    "trails": 1796392840491,
     "weather": 0,
-    "webcams": 1796387415988
+    "webcams": 1796392831123
   },
   "trails": {
     "list": [
@@ -248,27 +248,27 @@
       {
         "level": "blue",
         "name": "Rigi-Mittelstation Hopfgarten",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Hohe Salve - Rigi",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Schernthannabfahrt",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Skiweg Schernthann Wildbichl - Foisching",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Foischingabfahrt",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -283,17 +283,17 @@
       {
         "level": "green",
         "name": "Zauberteppich H\u00f6gerfeld",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Rigi-Kraftalm",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Talabfahrt Itter",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -527,9 +527,9 @@
       }
     ],
     "stats": {
-      "closed": 77,
+      "closed": 69,
       "hold": 0,
-      "open": 5,
+      "open": 13,
       "scheduled": 0
     }
   }

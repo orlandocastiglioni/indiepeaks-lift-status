@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-04T03:00:07Z",
+  "fetchedAt": "2026-12-04T14:15:43Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 0,
-        "scheduled": 100
+        "open": 33.3,
+        "scheduled": 66.6
       },
-      "scheduled": 6
+      "scheduled": 4
     },
     "status": {
       "Cupsuptic": "scheduled",
-      "Kennebago": "scheduled",
+      "Kennebago": "open",
       "Molly Chunkamunk": "scheduled",
-      "Rangeley": "scheduled",
+      "Rangeley": "open",
       "Sandy": "scheduled",
       "South Branch": "scheduled"
     }
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1796352359470,
-    "opening": 1796348787546,
-    "trails": 1796352359748,
-    "weather": 1796349646782,
-    "webcams": 1796352341262
+    "lifts": 1796392845638,
+    "opening": 1796392831123,
+    "trails": 1796392845652,
+    "weather": 1796389266312,
+    "webcams": 1796392831123
   },
   "trails": {
     "list": [
@@ -679,11 +679,11 @@
     }
   },
   "weather": {
-    "conditions": "Chance Light Rain",
+    "conditions": "Partly Sunny",
     "date": "2026-12-04",
     "icon": [
-      "basecloud",
-      "icon-rainy icon-night"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.983387&lon=-70.632965",
@@ -692,8 +692,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 28
+      "max": 36
     },
-    "text": "A chance of rain between 9pm and 1am. Mostly cloudy. Low around 28, with temperatures rising to around 34 overnight. West wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "Partly sunny. High near 36, with temperatures falling to around 29 in the afternoon. Northwest wind 0 to 10 mph."
   }
 }
