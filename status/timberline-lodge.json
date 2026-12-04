@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-11-14T03:46:40Z",
+  "fetchedAt": "2026-12-04T21:15:40Z",
   "href": "https://timberlinelodge.com/conditions/",
   "id": "timberline-lodge",
   "lifts": {
     "stats": {
-      "closed": 11,
-      "hold": 0,
+      "closed": 10,
+      "hold": 1,
       "open": 0,
       "percentage": {
-        "closed": 100,
-        "hold": 0,
+        "closed": 90.9,
+        "hold": 9,
         "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Bruno's": "closed",
+      "Bruno's": "hold",
       "Heidi's": "closed",
       "Jeff Flood": "closed",
       "Magic Mile": "closed",
@@ -35,10 +35,50 @@
   ],
   "name": "Timberline Lodge",
   "timestamp": {
-    "lifts": 1794627996811,
-    "opening": 1794627805334,
-    "trails": 1794627995821,
-    "weather": 0,
-    "webcams": 0
-  }
+    "lifts": 1796418028575,
+    "opening": 1796391989478,
+    "trails": 1796418018520,
+    "weather": 1796288503978,
+    "webcams": 1796288502305
+  },
+  "weather": {
+    "conditions": "Snow",
+    "date": "2026-12-03",
+    "icon": [
+      "basecloud",
+      "icon-snowy"
+    ],
+    "notice": {
+      "href": "https://forecast.weather.gov/MapClick.php?lat=45.33&lon=-121.71",
+      "img": "/img/noaa-logo.svg",
+      "site": "noaa.gov",
+      "width": 72
+    },
+    "temperature": {
+      "max": 26
+    },
+    "text": "Snow after 4am. Cloudy. Low around 26, with temperatures rising to around 28 overnight. West wind around 5 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible."
+  },
+  "webcams": [
+    {
+      "image": "https://www.timberlinelodge.com/snowcameras/lodge.jpg",
+      "name": "Timberlone Lodge",
+      "source": "https://www.timberlinelodge.com/conditions#webcams"
+    },
+    {
+      "image": "https://www.timberlinelodge.com/snowcameras/floodtop.jpg",
+      "name": "Magic Mile",
+      "source": "https://www.timberlinelodge.com/conditions#webcams"
+    },
+    {
+      "image": "https://www.timberlinelodge.com/snowcameras/palmerbottom.jpg",
+      "name": "Palmer/Silcox",
+      "source": "https://www.timberlinelodge.com/conditions#webcams"
+    },
+    {
+      "image": "https://www.timberlinelodge.com/snowcameras/brunotop.jpg",
+      "name": "Bruno's",
+      "source": "https://www.timberlinelodge.com/conditions#webcams"
+    }
+  ]
 }
