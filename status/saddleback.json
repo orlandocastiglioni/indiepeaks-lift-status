@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-04T22:30:28Z",
+  "fetchedAt": "2026-12-05T13:45:45Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 0,
-        "scheduled": 100
+        "open": 33.3,
+        "scheduled": 66.6
       },
-      "scheduled": 6
+      "scheduled": 4
     },
     "status": {
       "Cupsuptic": "scheduled",
-      "Kennebago": "scheduled",
+      "Kennebago": "open",
       "Molly Chunkamunk": "scheduled",
-      "Rangeley": "scheduled",
+      "Rangeley": "open",
       "Sandy": "scheduled",
       "South Branch": "scheduled"
     }
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1796422571407,
-    "opening": 1796421672292,
-    "trails": 1796422571419,
-    "weather": 1796419846372,
-    "webcams": 1796422554512
+    "lifts": 1796477445322,
+    "opening": 1796476539416,
+    "trails": 1796477445824,
+    "weather": 1796474759005,
+    "webcams": 1796477439502
   },
   "trails": {
     "list": [
@@ -679,11 +679,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-04",
+    "conditions": "Light Rain then Patchy Fog",
+    "date": "2026-12-05",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.983387&lon=-70.632965",
@@ -692,8 +692,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 38
+      "max": 39
     },
-    "text": "Mostly cloudy. High near 38, with temperatures falling to around 29 in the afternoon. Southeast wind 0 to 5 mph."
+    "text": "Rain and patchy fog before noon, then patchy fog and a slight chance of rain between noon and 3pm. Cloudy, with a high near 39. Southwest wind 5 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts less than a tenth of an inch possible."
   }
 }
