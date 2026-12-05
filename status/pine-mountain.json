@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-11-17T22:00:47Z",
+  "fetchedAt": "2026-12-05T05:15:15Z",
   "href": "https://www.pinemountainresort.com/skiing/snow-report/",
   "id": "pine-mountain",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 0,
+        "hold": 0,
+        "open": 100,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Bunny Hill Rope Tow": "open",
+      "Hematite": "open",
+      "Panorama": "open"
+    }
   },
   "ll": [
     -88.08876,
@@ -24,18 +28,44 @@
   "name": "Pine Mountain",
   "opening": "2026-12-05",
   "timestamp": {
-    "lifts": 1794952226052,
-    "opening": 1794952033874,
-    "trails": 1794952226052,
+    "lifts": 1796446847756,
+    "opening": 1796445938475,
+    "trails": 1796446847755,
     "weather": 0,
-    "webcams": 1794952074497
+    "webcams": 1796446839732
   },
   "trails": {
-    "list": {},
+    "list": {
+      "Birch": "open",
+      "Birch Access": "open",
+      "Black Bear Way": "open",
+      "Boneyard": "open",
+      "Bonzai": "open",
+      "Bunny Hill": "open",
+      "Cubs Corner": "open",
+      "Cut Across": "open",
+      "Fallout": "open",
+      "Fred\u2019s Folly": "open",
+      "Hematite": "open",
+      "Here to There": "open",
+      "Irving's Ravine": "open",
+      "Meadow": "open",
+      "Meadows Landing Area": "open",
+      "Middle Slope": "open",
+      "Nirvana": "open",
+      "Oak": "open",
+      "Off the Grid": "open",
+      "Open Slope": "open",
+      "Panorama": "open",
+      "Ricochet": "open",
+      "Spruce": "open",
+      "Upper Oak": "open",
+      "West Wall": "open"
+    },
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 25,
       "scheduled": 0
     }
   }

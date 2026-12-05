@@ -1,23 +1,26 @@
 {
-  "fetchedAt": "2026-11-27T19:15:52Z",
+  "fetchedAt": "2026-12-05T05:15:15Z",
   "href": "https://www.mapleskiridge.com/test-slope-report",
   "id": "maple-ski-ridge",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 50,
+        "hold": 0,
+        "open": 50,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {},
-    "suppressed": "beforeOpening",
-    "suppressedDate": "2026-12-05"
+    "status": {
+      "Double Chair Lift": "open",
+      "Handle Tow 1": "closed",
+      "Handle Tow 2": "closed",
+      "Triple Chair Lift": "open"
+    }
   },
   "ll": [
     -74.034,
@@ -26,21 +29,60 @@
   "name": "Maple Ski Ridge",
   "opening": "2026-12-05",
   "timestamp": {
-    "lifts": 1795806960946,
-    "opening": 1795806934690,
-    "trails": 1795806960946,
+    "lifts": 1796446862749,
+    "opening": 1796445938473,
+    "trails": 1796446862749,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1796446839731
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "blue",
+        "name": "Turkey Run",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Ridge Run",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Ash Dash",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "The Chute",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Hickory Way",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Spruce Run",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Turtle Slope",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Bunny Hill",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "scheduled": 0
-    },
-    "suppressed": "beforeOpening",
-    "suppressedDate": "2026-12-05"
+    }
   }
 }
