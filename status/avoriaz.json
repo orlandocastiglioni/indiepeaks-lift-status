@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-11-29T17:30:32Z",
+  "fetchedAt": "2026-12-05T07:45:38Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 0,
-        "scheduled": 100
+        "open": 2.8,
+        "scheduled": 97.1
       },
-      "scheduled": 35
+      "scheduled": 34
     },
     "status": {
       "Td4 choucas": "scheduled",
@@ -45,7 +45,7 @@
       "Tk prodains": "scheduled",
       "Tlc ardent": "scheduled",
       "Tlc super": "scheduled",
-      "Tph prodains 3s": "scheduled",
+      "Tph prodains 3s": "open",
       "Ts3 cubore montriond": "scheduled",
       "Ts3 cubore morzine": "scheduled",
       "Ts3 plateau": "scheduled",
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1795972549060,
-    "opening": 1795970747734,
-    "trails": 1795972549060,
+    "lifts": 1796455832628,
+    "opening": 1796454958277,
+    "trails": 1796455832628,
     "weather": 0,
-    "webcams": 1795972538542
+    "webcams": 1796455819041
   },
   "trails": {
     "list": [
@@ -221,7 +221,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Cubore montriond",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -233,7 +233,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Vautna",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
       "open": 0,
-      "scheduled": 67
+      "scheduled": 65
     }
   }
 }
