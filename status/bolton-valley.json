@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-11-06T14:00:36Z",
+  "fetchedAt": "2026-12-05T13:15:35Z",
   "href": "https://www.boltonvalley.com/winter/trail-maps-snow-reports/snow-reports/",
   "id": "bolton-valley",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 66.6,
         "hold": 0,
-        "open": 0,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Mid Mountain": "closed",
-      "Mighty Mite": "closed",
+      "Mid Mountain": "open",
+      "Mighty Mite": "open",
       "Snowflake": "closed",
       "Timberline": "closed",
       "Vista": "closed",
@@ -30,11 +30,11 @@
   ],
   "name": "Bolton Valley",
   "timestamp": {
-    "lifts": 1793972738037,
-    "opening": 1793971840889,
-    "trails": 1793972738042,
-    "weather": 1793970946272,
-    "webcams": 1793972731249
+    "lifts": 1796475624918,
+    "opening": 1796475618546,
+    "trails": 1796475624922,
+    "weather": 1796469349280,
+    "webcams": 1796475618546
   },
   "trails": {
     "list": [
@@ -101,7 +101,7 @@
       {
         "level": "green",
         "name": "Mighty Mite",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -166,7 +166,7 @@
       {
         "level": "blue",
         "name": "Beech Seal",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -395,18 +395,18 @@
       }
     ],
     "stats": {
-      "closed": 71,
+      "closed": 69,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-11-06",
+    "conditions": "Light Rain",
+    "date": "2026-12-05",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.421673&lon=-72.84948",
@@ -415,8 +415,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 57
+      "max": 45
     },
-    "text": "Mostly cloudy, with a high near 57. North wind around 3 mph."
+    "text": "Rain before 4pm. Cloudy. High near 45, with temperatures falling to around 34 in the afternoon. Southwest wind 10 to 22 mph, with gusts as high as 35 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible."
   }
 }
