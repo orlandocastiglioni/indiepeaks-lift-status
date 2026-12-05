@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-05T08:15:08Z",
+  "fetchedAt": "2026-12-05T08:30:50Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 2,
+      "open": 9,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 5.7,
-        "scheduled": 94.2
+        "open": 25.7,
+        "scheduled": 74.2
       },
-      "scheduled": 33
+      "scheduled": 26
     },
     "status": {
-      "Td4 choucas": "scheduled",
+      "Td4 choucas": "open",
       "Td4 lindarets": "scheduled",
       "Td4 mossettes": "scheduled",
       "Td4 zore": "scheduled",
@@ -27,8 +27,8 @@
       "Td6 grandes combes": "scheduled",
       "Td6 lac-intrets": "scheduled",
       "Td6 lechere": "scheduled",
-      "Td6 proclou": "scheduled",
-      "Td6 prolays": "scheduled",
+      "Td6 proclou": "open",
+      "Td6 prolays": "open",
       "Td6 seraussaix": "scheduled",
       "Tk arare 2": "scheduled",
       "Tk arare1": "scheduled",
@@ -40,8 +40,8 @@
       "Tk des trashers": "scheduled",
       "Tk dromonts 1": "scheduled",
       "Tk dromonts 2": "scheduled",
-      "Tk ecoles 1": "scheduled",
-      "Tk ecoles 2": "scheduled",
+      "Tk ecoles 1": "open",
+      "Tk ecoles 2": "open",
       "Tk prodains": "scheduled",
       "Tlc ardent": "open",
       "Tlc super": "scheduled",
@@ -49,8 +49,8 @@
       "Ts3 cubore montriond": "scheduled",
       "Ts3 cubore morzine": "scheduled",
       "Ts3 plateau": "scheduled",
-      "Ts6 tour": "scheduled",
-      "Tsd stade": "scheduled"
+      "Ts6 tour": "open",
+      "Tsd stade": "open"
     }
   },
   "ll": [
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1796457664940,
+    "lifts": 1796458525360,
     "opening": 1796454958277,
-    "trails": 1796457664940,
+    "trails": 1796458525360,
     "weather": 0,
-    "webcams": 1796457660558
+    "webcams": 1796458512107
   },
   "trails": {
     "list": [
@@ -77,13 +77,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Blanchots",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Bleue chavanette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -239,7 +239,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Frontaliere snowcross",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "name": "Snowpark stash",
@@ -343,7 +343,7 @@
       },
       {
         "name": "Snowpark chapelle",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -437,7 +437,7 @@
       },
       {
         "name": "Snowpark arare",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 20,
+      "closed": 23,
       "hold": 0,
-      "open": 15,
-      "scheduled": 32
+      "open": 17,
+      "scheduled": 27
     }
   }
 }
