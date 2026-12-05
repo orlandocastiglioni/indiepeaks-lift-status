@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-11-30T16:30:37Z",
+  "fetchedAt": "2026-12-05T14:00:30Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
-      "closed": 13,
+      "closed": 10,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 100,
+        "closed": 76.9,
         "hold": 0,
         "open": 0,
-        "scheduled": 0
+        "scheduled": 23
       },
-      "scheduled": 0
+      "scheduled": 3
     },
     "status": {
-      "Blue Ridge Express": "closed",
+      "Blue Ridge Express": "scheduled",
       "Competition": "closed",
       "Conquest": "closed",
-      "Coyote": "closed",
+      "Coyote": "scheduled",
       "Discovery": "closed",
       "Easy Rider": "closed",
       "Exhibition": "closed",
@@ -28,7 +28,7 @@
       "Moving Carpet West Long": "closed",
       "Moving Carpet West Short": "closed",
       "Roadrunner": "closed",
-      "Snowflake": "closed"
+      "Snowflake": "scheduled"
     }
   },
   "ll": [
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1796055370635,
-    "opening": 1796053540781,
-    "trails": 1796055370635,
-    "weather": 1796049964147,
-    "webcams": 1796055364125
+    "lifts": 1796478360204,
+    "opening": 1796475618550,
+    "trails": 1796478360204,
+    "weather": 1796477434777,
+    "webcams": 1796478351004
   },
   "trails": {
     "list": [
@@ -63,7 +63,7 @@
       {
         "level": "blue",
         "name": "Borderline",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -88,7 +88,7 @@
       {
         "level": "green",
         "name": "Creekside",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -98,7 +98,7 @@
       {
         "level": "green",
         "name": "Cruiser",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -113,7 +113,7 @@
       {
         "level": "green",
         "name": "Easy Street",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -148,7 +148,7 @@
       {
         "level": "blue",
         "name": "Lower Chisolm",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -173,7 +173,7 @@
       {
         "level": "green",
         "name": "Sunnyside",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -193,7 +193,7 @@
       {
         "level": "blue",
         "name": "Upper Chisolm",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -213,7 +213,7 @@
       {
         "level": "blue",
         "name": "Wyatt",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -297,18 +297,18 @@
       }
     ],
     "stats": {
-      "closed": 50,
+      "closed": 42,
       "hold": 0,
-      "open": 0,
+      "open": 8,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Chance Light Rain",
-    "date": "2026-11-30",
+    "conditions": "Clear",
+    "date": "2026-12-05",
     "icon": [
-      "basecloud",
-      "icon-rainy"
+      "basenone",
+      "icon-moon"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -317,8 +317,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 48
+      "max": 22
     },
-    "text": "A chance of rain after 10am. Mostly cloudy, with a high near 48. Southwest wind around 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "Clear, with a low around 22. Wind chill values as low as 15. Northwest wind around 10 mph."
   }
 }
