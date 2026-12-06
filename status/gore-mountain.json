@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-05T16:30:50Z",
+  "fetchedAt": "2026-12-06T13:45:09Z",
   "href": "https://goremountain.com/the-mountain/conditions/",
   "id": "gore-mountain",
   "lifts": {
     "stats": {
       "closed": 11,
-      "hold": 0,
-      "open": 4,
+      "hold": 1,
+      "open": 3,
       "percentage": {
         "closed": 73.3,
-        "hold": 0,
-        "open": 26.6,
+        "hold": 6.6,
+        "open": 20,
         "scheduled": 0
       },
       "scheduled": 0
@@ -28,7 +28,7 @@
       "Straight Brook Quad": "closed",
       "Sunway Chair": "closed",
       "The Snow Train": "closed",
-      "Topridge Quad": "open",
+      "Topridge Quad": "hold",
       "Uphill at The Ski Bowl": "closed",
       "Village Chair": "closed"
     }
@@ -39,11 +39,11 @@
   ],
   "name": "Gore Mountain",
   "timestamp": {
-    "lifts": 1796487435175,
-    "opening": 1796486461018,
-    "trails": 1796487435175,
-    "weather": 1796486468405,
-    "webcams": 1796487312101
+    "lifts": 1796563939154,
+    "opening": 1796563809934,
+    "trails": 1796563939154,
+    "weather": 1796557572370,
+    "webcams": 1796563809934
   },
   "trails": {
     "list": [
@@ -631,11 +631,11 @@
     }
   },
   "weather": {
-    "conditions": "Chance Light Rain",
-    "date": "2026-12-05",
+    "conditions": "Mostly Cloudy",
+    "date": "2026-12-06",
     "icon": [
-      "basecloud",
-      "icon-rainy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.672653&lon=-74.007172",
@@ -644,8 +644,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 52
+      "max": 38
     },
-    "text": "A chance of rain before 2pm. Mostly cloudy. High near 52, with temperatures falling to around 42 in the afternoon. Northwest wind 8 to 12 mph, with gusts as high as 23 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "Mostly cloudy, with a high near 38. Southeast wind 3 to 16 mph, with gusts as high as 26 mph."
   }
 }
