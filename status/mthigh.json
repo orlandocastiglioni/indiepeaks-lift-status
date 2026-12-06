@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-06T06:15:32Z",
+  "fetchedAt": "2026-12-06T17:30:09Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 10,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
         "closed": 76.9,
         "hold": 0,
-        "open": 0,
-        "scheduled": 23
+        "open": 23,
+        "scheduled": 0
       },
-      "scheduled": 3
+      "scheduled": 0
     },
     "status": {
-      "Blue Ridge Express": "scheduled",
+      "Blue Ridge Express": "open",
       "Competition": "closed",
       "Conquest": "closed",
-      "Coyote": "scheduled",
+      "Coyote": "open",
       "Discovery": "closed",
       "Easy Rider": "closed",
       "Exhibition": "closed",
@@ -28,7 +28,7 @@
       "Moving Carpet West Long": "closed",
       "Moving Carpet West Short": "closed",
       "Roadrunner": "closed",
-      "Snowflake": "scheduled"
+      "Snowflake": "open"
     }
   },
   "ll": [
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1796536863166,
-    "opening": 1796534160919,
-    "trails": 1796536863166,
-    "weather": 1796533252184,
-    "webcams": 1796536854377
+    "lifts": 1796577341736,
+    "opening": 1796573760356,
+    "trails": 1796577341736,
+    "weather": 1796571944865,
+    "webcams": 1796577332930
   },
   "trails": {
     "list": [
@@ -304,11 +304,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
+    "conditions": "Sunny",
     "date": "2026-12-06",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -317,8 +317,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 26
+      "max": 43
     },
-    "text": "Mostly cloudy, with a low around 26. Wind chill values as low as 24. East northeast wind 0 to 5 mph."
+    "text": "Sunny, with a high near 43. Wind chill values as low as 17. Northeast wind around 5 mph."
   }
 }
