@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-03T12:00:58Z",
+  "fetchedAt": "2026-12-06T19:30:09Z",
   "href": "https://www.waterville.com/snow-report-maps",
   "id": "waterville",
   "lifts": {
     "stats": {
-      "closed": 8,
+      "closed": 10,
       "hold": 0,
-      "open": 2,
+      "open": 0,
       "percentage": {
-        "closed": 80,
+        "closed": 100,
         "hold": 0,
-        "open": 20,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,12 +18,12 @@
     "status": {
       "Exhibition T-Bar": "closed",
       "Green Peak Triple": "closed",
-      "High Country": "open",
+      "High Country": "closed",
       "Lower Meadows": "closed",
       "Lower Pasture Carpet": "closed",
       "Northside": "closed",
       "Sunny Side": "closed",
-      "Tecumseh Express": "open",
+      "Tecumseh Express": "closed",
       "Upper Pasture Carpet": "closed",
       "Valley Run Quad": "closed"
     }
@@ -34,11 +34,11 @@
   ],
   "name": "Waterville Valley",
   "timestamp": {
-    "lifts": 1796298370069,
-    "opening": 1796296570022,
-    "trails": 1796298370069,
-    "weather": 1796298369311,
-    "webcams": 1796298362328
+    "lifts": 1796584526977,
+    "opening": 1796583648587,
+    "trails": 1796584526977,
+    "weather": 1796581835476,
+    "webcams": 1796584519365
   },
   "trails": {
     "list": [
@@ -125,7 +125,7 @@
       {
         "level": "blue",
         "name": "Hassle",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -160,7 +160,7 @@
       {
         "level": "blue",
         "name": "Main Street",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -185,7 +185,7 @@
       {
         "level": "blue",
         "name": "Palmer's Way",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -200,12 +200,12 @@
       {
         "level": "blue",
         "name": "Ruthie's Run",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Scramble",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -250,7 +250,7 @@
       {
         "level": "blue",
         "name": "Tree Line",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -265,7 +265,7 @@
       {
         "level": "blue",
         "name": "White Caps",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -325,12 +325,12 @@
       {
         "level": "black",
         "name": "Tommy's World Cup Run",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Upper Sel's Choice",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -370,19 +370,19 @@
       {
         "level": "terrainPark",
         "name": "Palmer's Way Park",
-        "status": "open"
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 56,
+      "closed": 66,
       "hold": 0,
-      "open": 10,
+      "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
-    "date": "2026-12-03",
+    "conditions": "Partly Sunny",
+    "date": "2026-12-06",
     "icon": [
       "icon-cloud",
       "icon-sunny"
@@ -394,8 +394,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 45
+      "max": 34
     },
-    "text": "Mostly sunny, with a high near 45. West wind around 5 mph."
+    "text": "Partly sunny. High near 34, with temperatures falling to around 27 in the afternoon. Southeast wind around 5 mph."
   }
 }
