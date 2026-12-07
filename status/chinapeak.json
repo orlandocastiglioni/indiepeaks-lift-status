@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-04T00:15:05Z",
+  "fetchedAt": "2026-12-07T00:30:35Z",
   "href": "https://www.skichinapeak.com/conditions",
   "id": "chinapeak",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 9,
       "hold": 0,
-      "open": 5,
+      "open": 0,
       "percentage": {
-        "closed": 44.4,
+        "closed": 100,
         "hold": 0,
-        "open": 55.5,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Boulder Carpet": "open",
-      "Chair 1": "open",
-      "Chair 2": "open",
-      "Chair 4": "open",
+      "Boulder Carpet": "closed",
+      "Chair 1": "closed",
+      "Chair 2": "closed",
+      "Chair 4": "closed",
       "Chair 5": "closed",
-      "Chair 6": "open",
+      "Chair 6": "closed",
       "Chair 7": "closed",
       "Juniper Carpet": "closed",
       "Kids Carpet": "closed"
@@ -33,11 +33,11 @@
   ],
   "name": "China Peak",
   "timestamp": {
-    "lifts": 1796342449194,
-    "opening": 1796339746721,
-    "trails": 1796342449194,
-    "weather": 1796336120113,
-    "webcams": 1796342440100
+    "lifts": 1796602584794,
+    "opening": 1796599862404,
+    "trails": 1796602584793,
+    "weather": 1796598018763,
+    "webcams": 1796602574782
   },
   "trails": {
     "list": [
@@ -320,11 +320,11 @@
     }
   },
   "weather": {
-    "conditions": "Light Snow",
-    "date": "2026-12-03",
+    "conditions": "Sunny",
+    "date": "2026-12-06",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.228348&lon=-119.161705",
@@ -333,8 +333,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 39
+      "max": 38
     },
-    "text": "Snow. Cloudy. High near 39, with temperatures falling to around 32 in the afternoon. Wind chill values as low as 26. Southwest wind around 5 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible."
+    "text": "Sunny. High near 38, with temperatures falling to around 27 in the afternoon. Wind chill values as low as 27. West northwest wind around 0 mph."
   }
 }

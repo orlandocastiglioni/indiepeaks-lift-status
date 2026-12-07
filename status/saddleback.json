@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T21:15:30Z",
+  "fetchedAt": "2026-12-07T00:30:35Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1796590851395,
-    "opening": 1796587261988,
-    "trails": 1796590851801,
-    "weather": 1796586338846,
-    "webcams": 1796590844672
+    "lifts": 1796602592967,
+    "opening": 1796599862407,
+    "trails": 1796602592979,
+    "weather": 1796601640605,
+    "webcams": 1796602574785
   },
   "trails": {
     "list": [
@@ -135,11 +135,6 @@
       },
       {
         "level": "green",
-        "name": "Gee Whiz Highway",
-        "status": "closed"
-      },
-      {
-        "level": "green",
         "name": "Happy Garrison Glade",
         "status": "scheduled"
       },
@@ -155,22 +150,12 @@
       },
       {
         "level": "green",
-        "name": "Lower Barr Hopper",
-        "status": "closed"
-      },
-      {
-        "level": "green",
         "name": "Lower Morning Glory",
         "status": "scheduled"
       },
       {
         "level": "green",
         "name": "Mrs. Duley",
-        "status": "scheduled"
-      },
-      {
-        "level": "green",
-        "name": "Mtn Brook Access",
         "status": "scheduled"
       },
       {
@@ -187,16 +172,6 @@
         "level": "green",
         "name": "Smelt Streamer",
         "status": "scheduled"
-      },
-      {
-        "level": "green",
-        "name": "Sweet Meat Caddis",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Upper Barr Hopper",
-        "status": "closed"
       },
       {
         "level": "blue",
@@ -344,31 +319,6 @@
         "status": "scheduled"
       },
       {
-        "level": "blue",
-        "name": "Don\u2019s Delight",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Lower Mr. Dullay",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Lower Mrs. Duley",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Upper Mr. Dullay",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Upper Mrs. Duley",
-        "status": "closed"
-      },
-      {
         "level": "black",
         "name": "Golden Smelt",
         "status": "scheduled"
@@ -499,19 +449,9 @@
         "status": "scheduled"
       },
       {
-        "level": "black",
-        "name": "Rusty Usual",
-        "status": "closed"
-      },
-      {
         "level": "doubleBlack",
         "name": "Lower Thrombosis",
         "status": "scheduled"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Bronco",
-        "status": "closed"
       },
       {
         "level": "doubleBlack",
@@ -561,11 +501,6 @@
       {
         "level": "doubleBlack",
         "name": "Muleskinner",
-        "status": "scheduled"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Nightmare Chute",
         "status": "scheduled"
       },
       {
@@ -635,21 +570,6 @@
       },
       {
         "level": "terrainPark",
-        "name": "Lodge Park",
-        "status": "scheduled"
-      },
-      {
-        "level": "terrainPark",
-        "name": "Montreal Half Pipe",
-        "status": "scheduled"
-      },
-      {
-        "level": "terrainPark",
-        "name": "Park Test",
-        "status": "scheduled"
-      },
-      {
-        "level": "terrainPark",
         "name": "Wheeler Slope Terrain Park",
         "status": "scheduled"
       },
@@ -672,18 +592,18 @@
       }
     ],
     "stats": {
-      "closed": 12,
+      "closed": 1,
       "hold": 0,
       "open": 4,
-      "scheduled": 111
+      "scheduled": 106
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-06",
+    "conditions": "Cloudy then Light Snow Likely",
+    "date": "2026-12-07",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-hail icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.983387&lon=-70.632965",
@@ -692,8 +612,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 35
+      "max": 26
     },
-    "text": "Mostly cloudy. High near 35, with temperatures falling to around 27 in the afternoon. Southeast wind around 5 mph."
+    "text": "A chance of sleet and a chance of freezing rain between midnight and 2am, then snow likely and sleet likely between 2am and 3am, then rain and snow. Cloudy. Low around 26, with temperatures rising to around 35 overnight. Southeast wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. Little or no snow accumulation expected."
   }
 }
