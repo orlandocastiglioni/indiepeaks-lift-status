@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-03T21:30:15Z",
+  "fetchedAt": "2026-12-07T13:45:58Z",
   "href": "https://www.smuggs.com/conditions/winter-report/",
   "id": "smuggs",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 8,
       "hold": 0,
-      "open": 1,
+      "open": 0,
       "percentage": {
-        "closed": 87.5,
+        "closed": 100,
         "hold": 0,
-        "open": 12.5,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Madonna I Lift": "closed",
-      "Madonna II Lift": "open",
+      "Madonna II Lift": "closed",
       "Mogul Mouse\u2019s Magic Lift": "closed",
       "Morse Highlands Lift": "closed",
       "Sir Henry\u2019s Glider Lift": "closed",
@@ -32,11 +32,11 @@
   ],
   "name": "Smugglers' Notch",
   "timestamp": {
-    "lifts": 1796332575901,
-    "opening": 1796331647834,
-    "trails": 1796332578405,
-    "weather": 1796332575902,
-    "webcams": 1796332568814
+    "lifts": 1796650218176,
+    "opening": 1796649360783,
+    "trails": 1796650219860,
+    "weather": 1796649367382,
+    "webcams": 1796650212220
   },
   "trails": {
     "list": [
@@ -268,7 +268,7 @@
       {
         "level": "blue",
         "name": "Lower Chilcoot",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -378,7 +378,7 @@
       {
         "level": "blue",
         "name": "Mulcahy\u2019s Link",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -457,18 +457,18 @@
       }
     ],
     "stats": {
-      "closed": 81,
+      "closed": 83,
       "hold": 0,
-      "open": 2,
+      "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
-    "date": "2026-12-03",
+    "conditions": "Light Rain then Chance Snow Showers",
+    "date": "2026-12-07",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.589092&lon=-72.78833",
@@ -477,8 +477,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 54
+      "max": 50
     },
-    "text": "Mostly sunny, with a high near 54. Southwest wind 12 to 15 mph, with gusts as high as 28 mph."
+    "text": "Rain before 4pm, then a chance of rain showers between 4pm and 5pm, then a chance of snow showers. Mostly cloudy. High near 50, with temperatures falling to around 37 in the afternoon. Southwest wind 17 to 25 mph, with gusts as high as 47 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible."
   }
 }
