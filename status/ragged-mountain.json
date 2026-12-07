@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-04T13:00:54Z",
+  "fetchedAt": "2026-12-07T01:30:35Z",
   "href": "https://www.raggedmountainresort.com/mountain-report-cams/",
   "id": "ragged-mountain",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 6,
       "hold": 0,
-      "open": 1,
+      "open": 0,
       "percentage": {
-        "closed": 83.3,
+        "closed": 100,
         "hold": 0,
-        "open": 16.6,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Barnyard Triple": "closed",
       "Meadows Carpet": "closed",
       "Spear Mountain Express": "closed",
-      "Summit Six Express": "open",
+      "Summit Six Express": "closed",
       "Uphill Route": "closed",
       "Wanna Be Wild Carpet": "closed"
     }
@@ -30,23 +30,23 @@
   ],
   "name": "Ragged Mountain",
   "timestamp": {
-    "lifts": 1796388372897,
-    "opening": 1796388357397,
-    "trails": 1796388372896,
-    "weather": 1796381158149,
-    "webcams": 1796388357397
+    "lifts": 1796606176240,
+    "opening": 1796604367063,
+    "trails": 1796606176240,
+    "weather": 1796601641907,
+    "webcams": 1796606159041
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Blueberry Patch",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Lower Chute",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -61,7 +61,7 @@
       {
         "level": "green",
         "name": "Ragged Andy",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -76,12 +76,12 @@
       {
         "level": "green",
         "name": "Upper Chute",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Village Green",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -330,18 +330,18 @@
       }
     ],
     "stats": {
-      "closed": 53,
+      "closed": 58,
       "hold": 0,
-      "open": 5,
+      "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-04",
+    "conditions": "Light Rain",
+    "date": "2026-12-07",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.486305&lon=-71.842003",
@@ -350,8 +350,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 35
+      "max": 33
     },
-    "text": "Mostly cloudy, with a low around 35. Northwest wind around 10 mph, with gusts as high as 25 mph."
+    "text": "Rain after 11pm. Cloudy. Low around 33, with temperatures rising to around 41 overnight. Southeast wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
   }
 }
