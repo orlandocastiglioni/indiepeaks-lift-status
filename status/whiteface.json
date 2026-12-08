@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-06T21:45:46Z",
+  "fetchedAt": "2026-12-08T11:30:02Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
-      "closed": 12,
-      "hold": 0,
+      "closed": 8,
+      "hold": 4,
       "open": 0,
       "percentage": {
-        "closed": 100,
-        "hold": 0,
+        "closed": 66.6,
+        "hold": 33.3,
         "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Cloudsplitter Gondola": "closed",
-      "Cloudsplitter Gondola Ride | Winter": "closed",
+      "Cloudsplitter Gondola": "hold",
+      "Cloudsplitter Gondola Ride | Winter": "hold",
       "Coyote Carpet": "closed",
       "Cub Carpet": "closed",
-      "Face Lift": "closed",
+      "Face Lift": "hold",
       "Falcon Flyer": "closed",
       "Freeway": "closed",
       "Little Whiteface": "closed",
       "Lookout Mountain": "closed",
-      "Summit Quad": "closed",
+      "Summit Quad": "hold",
       "The Notch": "closed",
       "Warhorse": "closed"
     }
@@ -36,18 +36,18 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1796592903177,
-    "opening": 1796591735659,
-    "trails": 1796592903177,
-    "weather": 1796589920682,
-    "webcams": 1796592666415
+    "lifts": 1796728763862,
+    "opening": 1796728547792,
+    "trails": 1796728763862,
+    "weather": 1796722267870,
+    "webcams": 1796728547792
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Boreen",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -167,7 +167,7 @@
       {
         "level": "green",
         "name": "Mixing Bowl",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -262,7 +262,7 @@
       {
         "level": "blue",
         "name": "Excelsior",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -287,7 +287,7 @@
       {
         "level": "blue",
         "name": "Lower Northway",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -327,7 +327,7 @@
       {
         "level": "blue",
         "name": "Summit Express",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -422,7 +422,7 @@
       {
         "level": "blue",
         "name": "Ilmar\u2019s Alley",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -447,17 +447,17 @@
       {
         "level": "blue",
         "name": "Paron\u2019s Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Riva Ridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "The Follies",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -546,18 +546,18 @@
       }
     ],
     "stats": {
-      "closed": 100,
+      "closed": 91,
       "hold": 0,
-      "open": 0,
+      "open": 9,
       "scheduled": 0
     }
   },
   "weather": {
     "conditions": "Mostly Cloudy",
-    "date": "2026-12-06",
+    "date": "2026-12-08",
     "icon": [
       "icon-cloud",
-      "icon-sunny"
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.356506&lon=-73.870613",
@@ -566,8 +566,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 41
+      "max": 28
     },
-    "text": "Mostly cloudy, with a high near 41. South wind around 13 mph, with gusts as high as 28 mph."
+    "text": "Mostly cloudy, with a low around 28. West wind around 20 mph, with gusts as high as 39 mph."
   }
 }
