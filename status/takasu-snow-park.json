@@ -1,21 +1,24 @@
 {
-  "fetchedAt": "2026-08-11T00:57:18Z",
+  "fetchedAt": "2026-12-08T00:45:24Z",
   "href": "https://www.takasu.gr.jp/condition/",
   "id": "takasu-snow-park",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "SP\u30b4\u30f3\u30c9\u30e9": "closed",
+      "\u30c0\u30a4\u30e4\u30e2\u30f3\u30c9\u30af\u30ef\u30c3\u30c9": "closed"
+    }
   },
   "ll": [
     136.8807,
@@ -23,16 +26,22 @@
   ],
   "name": "Takasu Snow Park",
   "timestamp": {
-    "lifts": 1786409715585,
-    "opening": 1786409703224,
-    "trails": 1786409757796,
+    "lifts": 1796689859109,
+    "opening": 1796688038796,
+    "trails": 1796689859109,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1796689850013
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "blue",
+        "name": "\u30c0\u30a4\u30e4\u30e2\u30f3\u30c9\u30b3\u30fc\u30b9",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
       "open": 0,
       "scheduled": 0
