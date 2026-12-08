@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-10-27T19:29:00Z",
+  "fetchedAt": "2026-12-08T18:00:52Z",
   "href": "https://www.skiburke.com/the-mountain/weather-conditions",
   "id": "burke-mountain",
   "lifts": {
@@ -29,11 +29,11 @@
   ],
   "name": "Burke Mountain",
   "timestamp": {
-    "lifts": 1793129336429,
-    "opening": 1793129321342,
-    "trails": 1793129336428,
-    "weather": 0,
-    "webcams": 0
+    "lifts": 1796751968559,
+    "opening": 1796748367339,
+    "trails": 1796751968559,
+    "weather": 1796748373332,
+    "webcams": 1796751960766
   },
   "trails": {
     "list": [
@@ -314,7 +314,7 @@
         "status": "closed"
       },
       {
-        "name": "Willoughby (Non-operational hours only)",
+        "name": "Willoughby (Non-Operational Only)",
         "status": "closed"
       },
       {
@@ -328,5 +328,23 @@
       "open": 0,
       "scheduled": 0
     }
+  },
+  "weather": {
+    "conditions": "Mostly Sunny",
+    "date": "2026-12-08",
+    "icon": [
+      "icon-cloud",
+      "icon-sunny"
+    ],
+    "notice": {
+      "href": "https://forecast.weather.gov/MapClick.php?lat=44.587898&lon=-71.91745",
+      "img": "/img/noaa-logo.svg",
+      "site": "noaa.gov",
+      "width": 72
+    },
+    "temperature": {
+      "max": 33
+    },
+    "text": "Mostly sunny, with a high near 33. West wind 6 to 13 mph."
   }
 }
