@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-05T13:45:45Z",
+  "fetchedAt": "2026-12-08T15:30:31Z",
   "href": "https://www.brianhead.com/weather-conditions-webcams/",
   "id": "brianhead",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 1,
       "hold": 0,
-      "open": 6,
+      "open": 7,
       "percentage": {
-        "closed": 25,
+        "closed": 12.5,
         "hold": 0,
-        "open": 75,
+        "open": 87.5,
         "scheduled": 0
       },
       "scheduled": 0
@@ -22,7 +22,7 @@
       "Navajo Express": "open",
       "Pioneer": "open",
       "Roulette": "open",
-      "The Dunes": "closed",
+      "The Dunes": "open",
       "Wildflower": "open"
     }
   },
@@ -32,11 +32,11 @@
   ],
   "name": "Brian Head",
   "timestamp": {
-    "lifts": 1796477443298,
-    "opening": 1796475618546,
-    "trails": 1796477443298,
-    "weather": 1796477434686,
-    "webcams": 1796477429894
+    "lifts": 1796742980546,
+    "opening": 1796740238619,
+    "trails": 1796742980546,
+    "weather": 1796741146768,
+    "webcams": 1796742961972
   },
   "trails": {
     "list": [
@@ -328,42 +328,42 @@
       {
         "level": "blue",
         "name": "Daybreak",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "The Plunge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "The Waves",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "The Tube",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Look Out",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Love It",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "All Day",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Last Chance",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -378,12 +378,12 @@
       {
         "level": "black",
         "name": "Double Yumps",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Yard Sale",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -407,18 +407,18 @@
       }
     ],
     "stats": {
-      "closed": 13,
+      "closed": 3,
       "hold": 0,
-      "open": 60,
+      "open": 70,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-05",
+    "conditions": "Sunny",
+    "date": "2026-12-08",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basenone",
+      "icon-windy icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.692753&lon=-112.848129",
@@ -427,8 +427,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 19
+      "max": 23
     },
-    "text": "Mostly cloudy. High near 19, with temperatures falling to around 17 in the afternoon. Wind chill values as low as 0. West northwest wind 7 to 13 mph."
+    "text": "Sunny. High near 23, with temperatures falling to around 17 in the afternoon. Wind chill values as low as -10. North northeast wind 10 to 22 mph."
   }
 }
