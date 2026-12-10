@@ -1,21 +1,27 @@
 {
-  "fetchedAt": "2026-12-10T03:15:52Z",
+  "fetchedAt": "2026-12-10T08:30:32Z",
   "href": "https://pebblecreekskiarea.com/",
   "id": "pebble-creek",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 5,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Aspen": "closed",
+      "Aspen Night": "closed",
+      "Conveyor": "closed",
+      "Skyline": "closed",
+      "Sunshine": "closed"
+    }
   },
   "ll": [
     -112.16,
@@ -23,11 +29,11 @@
   ],
   "name": "Pebble Creek Ski Area",
   "timestamp": {
-    "lifts": 1796871728750,
-    "opening": 1796868952260,
-    "trails": 1796868150715,
+    "lifts": 1796890538708,
+    "opening": 1796888743573,
+    "trails": 1796890645611,
     "weather": 0,
-    "webcams": 1796871654932
+    "webcams": 1796890526081
   },
   "trails": {
     "list": [
