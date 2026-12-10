@@ -1,21 +1,28 @@
 {
-  "fetchedAt": "2026-12-10T04:30:08Z",
+  "fetchedAt": "2026-12-10T04:45:58Z",
   "href": "https://www.wintergreenresort.com/mountain-report-cams/",
   "id": "wintergreen",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 6,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Big Acorn": "closed",
+      "Blue Ridge Express": "closed",
+      "Highlands": "closed",
+      "Loggers Alley": "closed",
+      "Potato Patch": "closed",
+      "Teaching Conveyor": "closed"
+    }
   },
   "ll": [
     -78.945,
@@ -23,11 +30,11 @@
   ],
   "name": "Wintergreen Resort",
   "timestamp": {
-    "lifts": 1796876177427,
+    "lifts": 1796877027253,
     "opening": 1796876159891,
-    "trails": 1796876177427,
+    "trails": 1796877027253,
     "weather": 0,
-    "webcams": 1796875219240
+    "webcams": 1796877010947
   },
   "trails": {
     "list": [
