@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-10T09:45:04Z",
+  "fetchedAt": "2026-12-10T10:15:14Z",
   "href": "https://www.steinplatte.tirol/de/liftstatus.html",
   "id": "steinplatte",
   "lifts": {
-    "reportedAt": "2026-12-10T09:30:21.000Z",
+    "reportedAt": "2026-12-10T10:00:21.000Z",
     "stats": {
-      "closed": 14,
+      "closed": 10,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 100,
+        "closed": 71.4,
         "hold": 0,
-        "open": 0,
+        "open": 28.5,
         "scheduled": 0
       },
       "scheduled": 0
@@ -21,15 +21,15 @@
       "4-SB M\u00f6sern": "closed",
       "4-SL Ro\u00dfalm (Reit im Winkl)": "closed",
       "4-SL Schwarzlofer": "closed",
-      "6-SB B\u00e4reck": "closed",
+      "6-SB B\u00e4reck": "open",
       "6-SB Kammerk\u00f6r": "closed",
       "6-SB Plattenkogel": "closed",
-      "6-SB Scheibelberg (Reit im Winkl)": "closed",
+      "6-SB Scheibelberg (Reit im Winkl)": "open",
       "8-EUB Winklmoosalmbahn (Reit im Winkl)": "closed",
       "8-SB Kapellen": "closed",
-      "8-SB Steinplatte": "closed",
+      "8-SB Steinplatte": "open",
       "Dorflift Waidring": "closed",
-      "Schlepplift Ro\u00dfalm (Reit im Winkl)": "closed",
+      "Schlepplift Ro\u00dfalm (Reit im Winkl)": "open",
       "Schlepplift-Kurven-Lift (Reit im Winkl)": "closed"
     }
   },
@@ -39,11 +39,11 @@
   ],
   "name": "Steinplatte",
   "timestamp": {
-    "lifts": 1796895061483,
-    "opening": 1796893231202,
-    "trails": 1796895061477,
+    "lifts": 1796896873535,
+    "opening": 1796896866389,
+    "trails": 1796896873538,
     "weather": 0,
-    "webcams": 1796895054447
+    "webcams": 1796896866389
   },
   "trails": {
     "list": [
@@ -57,7 +57,7 @@
         "grade": "rot",
         "level": "black",
         "name": "Stallenabfahrt (Nr. 2)",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rot",
@@ -75,7 +75,7 @@
         "grade": "blau",
         "level": "blue",
         "name": "Kammerk\u00f6r (Nr. 5)",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rot",
@@ -122,7 +122,7 @@
         "grade": "rot",
         "level": "black",
         "name": "Alte Rennstrecke (Nr. 11)",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "blau",
@@ -170,7 +170,7 @@
         "grade": "blau",
         "level": "blue",
         "name": "Scheibelberg (Nr. 19)",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "blau",
@@ -184,11 +184,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-10T09:30:21.000Z",
+    "reportedAt": "2026-12-10T10:00:21.000Z",
     "stats": {
-      "closed": 23,
+      "closed": 19,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "scheduled": 0
     }
   }
