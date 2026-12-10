@@ -1,28 +1,30 @@
 {
-  "fetchedAt": "2026-12-06T23:15:03Z",
+  "fetchedAt": "2026-12-10T23:15:12Z",
   "href": "https://www.skimu.cz/zima/vleky-a-sjezdovky",
   "id": "mala-upa",
   "lifts": {
     "stats": {
       "closed": 6,
       "hold": 0,
-      "open": 1,
+      "open": 3,
       "percentage": {
-        "closed": 85.7,
+        "closed": 66.6,
         "hold": 0,
-        "open": 14.2,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
+      "D\u011btsk\u00fd park Pomezky - zast\u0159e\u0161en\u00fd p\u00e1s": "open",
       "D\u011btsk\u00fd park U Kostela - d\u011btsk\u00fd vlek": "closed",
       "H\u00fdbnerka": "closed",
       "Kolbenka": "closed",
       "Pomezky": "open",
       "Rennerovka": "closed",
       "Trautenberk": "closed",
-      "U Kostela 1000": "closed"
+      "U Kostela 1000": "closed",
+      "U Kostela 400": "open"
     }
   },
   "ll": [
@@ -31,11 +33,11 @@
   ],
   "name": "Mal\u00e1 \u00dapa",
   "timestamp": {
-    "lifts": 1796598020704,
-    "opening": 1796596218978,
-    "trails": 1796598020704,
+    "lifts": 1796943649857,
+    "opening": 1796942758767,
+    "trails": 1796943649857,
     "weather": 0,
-    "webcams": 1796598010896
+    "webcams": 1796943639552
   },
   "trails": {
     "list": [
@@ -63,6 +65,11 @@
         "level": "blue",
         "name": "H\u00fdbnerka",
         "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "D\u011btsk\u00fd Skimu Park Pomezky",
+        "status": "open"
       },
       {
         "level": "black",
@@ -93,12 +100,17 @@
         "level": "black",
         "name": "U Kostela 1000",
         "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "U Kostela 400",
+        "status": "open"
       }
     ],
     "stats": {
       "closed": 10,
       "hold": 0,
-      "open": 1,
+      "open": 3,
       "scheduled": 0
     }
   }
