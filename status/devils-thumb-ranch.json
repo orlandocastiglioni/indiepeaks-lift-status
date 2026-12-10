@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T14:45:33Z",
+  "fetchedAt": "2026-12-10T16:00:37Z",
   "href": "https://www.devilsthumbranch.com/",
   "id": "devils-thumb-ranch",
   "ll": [
@@ -9,12 +9,17 @@
   "name": "Devil's Thumb Ranch",
   "timestamp": {
     "lifts": 0,
-    "opening": 1796826640607,
-    "trails": 1796826666534,
+    "opening": 1796913941468,
+    "trails": 1796917550907,
     "weather": 0,
-    "webcams": 1796826640607
+    "webcams": 1796916643623
   },
   "trails": {
+    "hazards": {
+      "Monster Cookie": true,
+      "Ranch Walk": true,
+      "Yager Loop": true
+    },
     "list": [
       {
         "level": "blue",
@@ -44,7 +49,7 @@
       {
         "level": "green",
         "name": "Yager Loop",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -149,7 +154,7 @@
       {
         "level": "green",
         "name": "Ranch Walk",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -209,14 +214,14 @@
       {
         "level": "black",
         "name": "Monster Cookie",
-        "status": "open"
+        "status": "hold"
       }
     ],
-    "reportedAt": "2026-12-09T14:22:19.085Z",
+    "reportedAt": "2026-12-10T15:19:03.260Z",
     "stats": {
       "closed": 17,
-      "hold": 0,
-      "open": 22,
+      "hold": 3,
+      "open": 19,
       "scheduled": 0
     }
   }
