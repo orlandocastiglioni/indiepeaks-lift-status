@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-11T08:30:22Z",
+  "fetchedAt": "2026-12-11T08:45:28Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
-      "closed": 17,
+      "closed": 16,
       "hold": 0,
-      "open": 11,
+      "open": 12,
       "percentage": {
-        "closed": 48.5,
+        "closed": 45.7,
         "hold": 0,
-        "open": 31.4,
+        "open": 34.2,
         "scheduled": 20
       },
       "scheduled": 7
@@ -21,8 +21,8 @@
       "Td4 mossettes": "scheduled",
       "Td4 zore": "open",
       "Td6 brochaux": "closed",
-      "Td6 cases": "closed",
-      "Td6 chaux fleurie": "scheduled",
+      "Td6 cases": "scheduled",
+      "Td6 chaux fleurie": "open",
       "Td6 fornet": "scheduled",
       "Td6 grandes combes": "open",
       "Td6 lac-intrets": "open",
@@ -59,9 +59,9 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1796976927153,
+    "lifts": 1796977845551,
     "opening": 1796975149379,
-    "trails": 1796976927153,
+    "trails": 1796977845551,
     "weather": 0,
     "webcams": 1796976911011
   },
@@ -143,7 +143,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Abricotine",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -263,7 +263,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Seraussaix",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -281,7 +281,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le q'mont",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -293,13 +293,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Tetras",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Zore",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -309,7 +309,7 @@
       },
       {
         "name": "Snowpark lil stash",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 35,
+      "closed": 34,
       "hold": 0,
-      "open": 19,
-      "scheduled": 13
+      "open": 24,
+      "scheduled": 9
     }
   }
 }
