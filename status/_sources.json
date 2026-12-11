@@ -431,7 +431,7 @@
     },
     "bear-valley-mountain-resort": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/bear-valley.json",
-      "reportURL": "https://www.bearvalley.com/conditions-updates",
+      "reportURL": "https://www.bearvalley.com/lift-and-trail-status",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -690,7 +690,7 @@
     },
     "big-powderhorn": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/big-powderhorn.json",
-      "reportURL": "https://bigpowderhorn.net/conditions-and-trail-map",
+      "reportURL": "https://bigpowderhorn.net/mountain-report/",
       "paths": {
         "lastUpdated": "fetchedAt",
         "trailsOpen": "trails.stats.open",
@@ -742,7 +742,7 @@
     },
     "big-white-ski-resort": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/big-white.json",
-      "reportURL": "https://www.bigwhite.com/mountain-conditions/daily-snow-report",
+      "reportURL": "https://www.bigwhite.com/daily-snow-report",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -903,10 +903,23 @@
           "lifts.stats.hold",
           "lifts.stats.scheduled",
           "lifts.stats.closed"
+        ],
+        "trailsOpen": "trails.stats.open",
+        "trailsTotal": [
+          "trails.stats.open",
+          "trails.stats.hold",
+          "trails.stats.scheduled",
+          "trails.stats.closed"
         ]
       },
       "liftList": {
         "path": "lifts.status"
+      },
+      "trailList": {
+        "path": "trails.list",
+        "nameKey": "name",
+        "statusKey": "status",
+        "levelKey": "level"
       }
     },
     "bolton-valley-resort": {
@@ -1699,7 +1712,7 @@
     },
     "crosscut-mountain-sports-center": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/crosscut-mountain-sports-center.json",
-      "reportURL": "https://www.crosscutmt.org/grooming-and-conditions",
+      "reportURL": "https://www.crosscutmt.org/grooming-report",
       "paths": {
         "lastUpdated": "fetchedAt",
         "trailsOpen": "trails.stats.open",
@@ -1721,36 +1734,6 @@
     "crystal-mountain": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/crystal-mountain-mi.json",
       "reportURL": "https://www.crystalmountain.com/ski/cams-conditions/mountain-report",
-      "paths": {
-        "lastUpdated": "fetchedAt",
-        "liftsOpen": "lifts.stats.open",
-        "liftsTotal": [
-          "lifts.stats.open",
-          "lifts.stats.hold",
-          "lifts.stats.scheduled",
-          "lifts.stats.closed"
-        ],
-        "trailsOpen": "trails.stats.open",
-        "trailsTotal": [
-          "trails.stats.open",
-          "trails.stats.hold",
-          "trails.stats.scheduled",
-          "trails.stats.closed"
-        ]
-      },
-      "liftList": {
-        "path": "lifts.status"
-      },
-      "trailList": {
-        "path": "trails.list",
-        "nameKey": "name",
-        "statusKey": "status",
-        "levelKey": "level"
-      }
-    },
-    "crystal-ridge-wi": {
-      "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/crystal-ridge.json",
-      "reportURL": "https://crystalridge.com/mountain-info/snow-report",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -2795,7 +2778,7 @@
     },
     "hoodoo": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/hoodoo.json",
-      "reportURL": "http://skihoodoo.com/the-mountain/mountain-lift-status",
+      "reportURL": "https://skihoodoo.com/the-mountain/mountain-lift-status/",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -2983,7 +2966,7 @@
       }
     },
     "innsbruck-ski-city-network": {
-      "reportURL": "https://www.ski-plus-city.com/en/home/live-info/weather"
+      "reportURL": "https://www.ski-plus-city.com/en/ski/"
     },
     "jackson-xc": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/jackson-xc.json",
@@ -3438,36 +3421,6 @@
     },
     "levi-finland": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/levi.json",
-      "paths": {
-        "lastUpdated": "fetchedAt",
-        "liftsOpen": "lifts.stats.open",
-        "liftsTotal": [
-          "lifts.stats.open",
-          "lifts.stats.hold",
-          "lifts.stats.scheduled",
-          "lifts.stats.closed"
-        ],
-        "trailsOpen": "trails.stats.open",
-        "trailsTotal": [
-          "trails.stats.open",
-          "trails.stats.hold",
-          "trails.stats.scheduled",
-          "trails.stats.closed"
-        ]
-      },
-      "liftList": {
-        "path": "lifts.status"
-      },
-      "trailList": {
-        "path": "trails.list",
-        "nameKey": "name",
-        "statusKey": "status",
-        "levelKey": "level"
-      }
-    },
-    "little-switzerland-wi": {
-      "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/little-switzerland.json",
-      "reportURL": "https://www.littleswitz.com/mountain-info/snow-report",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -4191,7 +4144,7 @@
     },
     "montana-snowbowl": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/montana-snowbowl.json",
-      "reportURL": "http://www.montanasnowbowl.com/report.php",
+      "reportURL": "https://www.montanasnowbowl.com/report.php",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -4624,7 +4577,7 @@
     },
     "mt-washington": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/mt-washington-bc.json",
-      "reportURL": "https://www.mountwashington.ca/the-mountain/conditions-terrain.html",
+      "reportURL": "https://www.mountwashington.ca/the-mountain/snow-report/",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -4782,7 +4735,7 @@
     },
     "nelson-nordic-ski-club": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/nelson-nordic.json",
-      "reportURL": "https://nelsonnordicski.ca/conditions-weather",
+      "reportURL": "https://nelsonnordicski.ca/conditions",
       "paths": {
         "lastUpdated": "fetchedAt",
         "trailsOpen": "trails.stats.open",
@@ -4833,36 +4786,6 @@
           "trails.stats.scheduled",
           "trails.stats.closed"
         ]
-      },
-      "trailList": {
-        "path": "trails.list",
-        "nameKey": "name",
-        "statusKey": "status",
-        "levelKey": "level"
-      }
-    },
-    "nordic-mountain-wi": {
-      "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/nordic-mountain.json",
-      "reportURL": "https://www.nordicmountain.com/mountain-info/snow-report-nordic",
-      "paths": {
-        "lastUpdated": "fetchedAt",
-        "liftsOpen": "lifts.stats.open",
-        "liftsTotal": [
-          "lifts.stats.open",
-          "lifts.stats.hold",
-          "lifts.stats.scheduled",
-          "lifts.stats.closed"
-        ],
-        "trailsOpen": "trails.stats.open",
-        "trailsTotal": [
-          "trails.stats.open",
-          "trails.stats.hold",
-          "trails.stats.scheduled",
-          "trails.stats.closed"
-        ]
-      },
-      "liftList": {
-        "path": "lifts.status"
       },
       "trailList": {
         "path": "trails.list",
@@ -4967,7 +4890,7 @@
     },
     "nubs-nob-0": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/nubs-nob.json",
-      "reportURL": "https://www.nubsnob.com/conditions-new",
+      "reportURL": "https://www.nubsnob.com/conditions-tables/",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -5058,7 +4981,7 @@
       }
     },
     "oberstdorf-kleinwalsertal-bergbahnen": {
-      "reportURL": "https://www.ok-bergbahnen.com/service/wetter"
+      "reportURL": "https://www.ok-bergbahnen.com/info-service/webcams-wetter/"
     },
     "obertauern": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/obertauern.json",
@@ -5407,7 +5330,7 @@
     },
     "petzen": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/petzen.json",
-      "reportURL": "https://www.petzen.net/en/winterbetrieb/pisten-lifte",
+      "reportURL": "https://www.petzen.net/en/winterseason/slopes-lifts",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -5462,6 +5385,33 @@
         "nameKey": "name",
         "statusKey": "status",
         "levelKey": "level"
+      }
+    },
+    "pine-mountain": {
+      "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/pine-mountain.json",
+      "reportURL": "https://www.pinemountainresort.com/skiing/snow-report/",
+      "paths": {
+        "lastUpdated": "fetchedAt",
+        "liftsOpen": "lifts.stats.open",
+        "liftsTotal": [
+          "lifts.stats.open",
+          "lifts.stats.hold",
+          "lifts.stats.scheduled",
+          "lifts.stats.closed"
+        ],
+        "trailsOpen": "trails.stats.open",
+        "trailsTotal": [
+          "trails.stats.open",
+          "trails.stats.hold",
+          "trails.stats.scheduled",
+          "trails.stats.closed"
+        ]
+      },
+      "liftList": {
+        "path": "lifts.status"
+      },
+      "trailList": {
+        "path": "trails.list"
       }
     },
     "pitztaler-gletscherbahn": {
@@ -5638,7 +5588,7 @@
     },
     "powderhorn": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/powderhorn.json",
-      "reportURL": "https://www.powderhorn.com/explore/conditions/mountain-report.html",
+      "reportURL": "https://www.powderhorn.com/conditions/",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -7132,7 +7082,10 @@
         "path": "lifts.status"
       },
       "trailList": {
-        "path": "trails.list"
+        "path": "trails.list",
+        "nameKey": "name",
+        "statusKey": "status",
+        "levelKey": "level"
       }
     },
     "tamarack-mountain-resort": {
@@ -7247,7 +7200,7 @@
     },
     "terry-peak": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/terry-peak.json",
-      "reportURL": "https://www.terrypeak.com/the-mountain/weather-snow",
+      "reportURL": "https://terrypeak.com/snow-report",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
@@ -7375,7 +7328,34 @@
       }
     },
     "togari-onsen-snow-resort": {
-      "reportURL": "https://togari.jp/winter/en/course_map/"
+      "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/togari-onsen-snow-resort.json",
+      "reportURL": "https://togari.jp/winter/en/course_map/",
+      "paths": {
+        "lastUpdated": "fetchedAt",
+        "liftsOpen": "lifts.stats.open",
+        "liftsTotal": [
+          "lifts.stats.open",
+          "lifts.stats.hold",
+          "lifts.stats.scheduled",
+          "lifts.stats.closed"
+        ],
+        "trailsOpen": "trails.stats.open",
+        "trailsTotal": [
+          "trails.stats.open",
+          "trails.stats.hold",
+          "trails.stats.scheduled",
+          "trails.stats.closed"
+        ]
+      },
+      "liftList": {
+        "path": "lifts.status"
+      },
+      "trailList": {
+        "path": "trails.list",
+        "nameKey": "name",
+        "statusKey": "status",
+        "levelKey": "level"
+      }
     },
     "torgon": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/torgon.json",
@@ -7712,7 +7692,7 @@
       }
     },
     "white-grass-ski-touring": {
-      "reportURL": "http://whitegrass.com/daily-report"
+      "reportURL": "https://www.whitegrass.com/daily-report/"
     },
     "white-pass": {
       "reportURL": "https://www.skiwhitepass.com/the-mountain/snow-report"
@@ -7851,7 +7831,7 @@
     },
     "williams-lake-cross-country-ski-club": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/williams-lake-xc.json",
-      "reportURL": "https://www.williamslakecrosscountryskiclub.ca/weather",
+      "reportURL": "https://wlnordic.ca/weather",
       "paths": {
         "lastUpdated": "fetchedAt",
         "trailsOpen": "trails.stats.open",
@@ -7902,7 +7882,7 @@
     },
     "winterplace-ski-resort": {
       "apiURL": "https://raw.githubusercontent.com/orlandocastiglioni/indiepeaks-lift-status/main/status/winterplace.json",
-      "reportURL": "https://www.winterplace.com/mountain/snow-report",
+      "reportURL": "https://winterplace.com/real-time-snow-report-mountain-conditions-winterplace",
       "paths": {
         "lastUpdated": "fetchedAt",
         "liftsOpen": "lifts.stats.open",
