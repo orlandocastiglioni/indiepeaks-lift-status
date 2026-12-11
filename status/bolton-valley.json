@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-07T15:16:00Z",
+  "fetchedAt": "2026-12-11T13:30:44Z",
   "href": "https://www.boltonvalley.com/winter/trail-maps-snow-reports/snow-reports/",
   "id": "bolton-valley",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 66.6,
         "hold": 0,
-        "open": 0,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Mid Mountain": "closed",
-      "Mighty Mite": "closed",
+      "Mid Mountain": "open",
+      "Mighty Mite": "open",
       "Snowflake": "closed",
       "Timberline": "closed",
       "Vista": "closed",
@@ -30,11 +30,11 @@
   ],
   "name": "Bolton Valley",
   "timestamp": {
-    "lifts": 1796655674460,
-    "opening": 1796653855774,
-    "trails": 1796655674462,
-    "weather": 1796649367204,
-    "webcams": 1796655667555
+    "lifts": 1796994946443,
+    "opening": 1796993135822,
+    "trails": 1796994946445,
+    "weather": 1796989560948,
+    "webcams": 1796994937965
   },
   "trails": {
     "list": [
@@ -402,11 +402,11 @@
     }
   },
   "weather": {
-    "conditions": "Light Rain then Slight Chance Light Snow",
-    "date": "2026-12-07",
+    "conditions": "Mostly Cloudy",
+    "date": "2026-12-11",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.421673&lon=-72.84948",
@@ -415,8 +415,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 47
+      "max": 33
     },
-    "text": "Rain before 3pm, then a slight chance of snow between 3pm and 4pm, then a chance of snow showers. Mostly cloudy. High near 47, with temperatures falling to around 34 in the afternoon. Southwest wind 20 to 28 mph, with gusts as high as 51 mph. Chance of precipitation is 80%. Little or no snow accumulation expected."
+    "text": "Mostly cloudy, with a high near 33. East wind 1 to 7 mph."
   }
 }
