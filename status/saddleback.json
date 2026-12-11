@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-11T12:15:37Z",
+  "fetchedAt": "2026-12-11T14:30:29Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 0,
-        "scheduled": 100
+        "open": 33.3,
+        "scheduled": 66.6
       },
-      "scheduled": 6
+      "scheduled": 4
     },
     "status": {
       "Cupsuptic": "scheduled",
-      "Kennebago": "scheduled",
+      "Kennebago": "open",
       "Molly Chunkamunk": "scheduled",
-      "Rangeley": "scheduled",
+      "Rangeley": "open",
       "Sandy": "scheduled",
       "South Branch": "scheduled"
     }
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1796990448037,
-    "opening": 1796988652281,
-    "trails": 1796990448045,
-    "weather": 1796985082214,
-    "webcams": 1796990434052
+    "lifts": 1796998558171,
+    "opening": 1796997641207,
+    "trails": 1796998558184,
+    "weather": 1796993160228,
+    "webcams": 1796998541692
   },
   "trails": {
     "list": [
@@ -603,7 +603,7 @@
     "date": "2026-12-11",
     "icon": [
       "icon-cloud",
-      "icon-night"
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.983387&lon=-70.632965",
@@ -612,8 +612,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 20
+      "max": 37
     },
-    "text": "Mostly cloudy. Low around 20, with temperatures rising to around 27 overnight. South wind around 0 mph."
+    "text": "Mostly cloudy. High near 37, with temperatures falling to around 29 in the afternoon. Northeast wind 0 to 5 mph."
   }
 }
