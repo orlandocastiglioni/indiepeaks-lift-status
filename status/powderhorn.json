@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-18T16:15:19Z",
+  "fetchedAt": "2026-12-11T12:30:02Z",
   "href": "https://www.powderhorn.com/conditions/",
   "id": "powderhorn",
   "lifts": {
@@ -29,14 +29,19 @@
   ],
   "name": "Powderhorn",
   "timestamp": {
-    "lifts": 1795017669491,
-    "opening": 1795015838943,
-    "trails": 1795017669491,
+    "lifts": 1796991366229,
+    "opening": 1796988652281,
+    "trails": 1796991366229,
     "weather": 0,
-    "webcams": 1795017650334
+    "webcams": 1796991344631
   },
   "trails": {
     "list": [
+      {
+        "level": "green",
+        "name": "Lower Peacemaker",
+        "status": "open"
+      },
       {
         "level": "green",
         "name": "Whistle Pup",
@@ -69,11 +74,6 @@
       },
       {
         "level": "green",
-        "name": "Lower Peacemaker",
-        "status": "closed"
-      },
-      {
-        "level": "green",
         "name": "Upper Peacemaker",
         "status": "closed"
       },
@@ -90,7 +90,7 @@
       {
         "level": "green",
         "name": "Lower Peace Park",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -130,11 +130,6 @@
       {
         "level": "doubleBlack",
         "name": "Cannonball",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Bill's Run",
         "status": "closed"
       },
       {
@@ -206,6 +201,11 @@
         "level": "black",
         "name": "Upper Wonderbump",
         "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Bill's Run",
+        "status": "open"
       },
       {
         "level": "black",
@@ -314,9 +314,9 @@
       }
     ],
     "stats": {
-      "closed": 55,
+      "closed": 52,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "scheduled": 0
     }
   }
