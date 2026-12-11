@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T15:15:24Z",
+  "fetchedAt": "2026-12-11T15:30:14Z",
   "href": "https://www.mountwashington.ca/the-mountain/snow-report/",
   "id": "mt-washington-bc",
   "lifts": {
@@ -34,11 +34,11 @@
   ],
   "name": "Mt. Washington Alpine Resort",
   "timestamp": {
-    "lifts": 1797001243203,
-    "opening": 1796997641204,
-    "trails": 1797001243203,
+    "lifts": 1797002158457,
+    "opening": 1797002135015,
+    "trails": 1797002158457,
     "weather": 0,
-    "webcams": 1797000323328
+    "webcams": 1797002135015
   },
   "trails": {
     "list": [
@@ -52,7 +52,7 @@
         "grade": "green",
         "level": "green",
         "name": "Big Easy",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "green",
@@ -583,54 +583,6 @@
         "status": "closed"
       },
       {
-        "grade": "blue",
-        "level": "blue",
-        "name": "Lower Whiskey Jack",
-        "status": "closed"
-      },
-      {
-        "grade": "blue",
-        "level": "blue",
-        "name": "Coaster Lower",
-        "status": "closed"
-      },
-      {
-        "grade": "blue",
-        "level": "blue",
-        "name": "Gibson's Finest",
-        "status": "closed"
-      },
-      {
-        "grade": "blue",
-        "level": "blue",
-        "name": "Coaster Upper",
-        "status": "closed"
-      },
-      {
-        "grade": "blue",
-        "level": "blue",
-        "name": "Lower Retirement",
-        "status": "closed"
-      },
-      {
-        "grade": "black",
-        "level": "black",
-        "name": "Washington Terrain Park",
-        "status": "closed"
-      },
-      {
-        "grade": "black",
-        "level": "black",
-        "name": "Park Glades",
-        "status": "closed"
-      },
-      {
-        "grade": "black",
-        "level": "black",
-        "name": "Whiskey Jack Glades",
-        "status": "closed"
-      },
-      {
         "grade": "green",
         "level": "green",
         "name": "Old Cabin Trail",
@@ -676,6 +628,54 @@
         "grade": "black",
         "level": "black",
         "name": "Rossiters Rise",
+        "status": "closed"
+      },
+      {
+        "grade": "blue",
+        "level": "blue",
+        "name": "Coaster Upper",
+        "status": "open"
+      },
+      {
+        "grade": "blue",
+        "level": "blue",
+        "name": "Lower Whiskey Jack",
+        "status": "closed"
+      },
+      {
+        "grade": "blue",
+        "level": "blue",
+        "name": "Gibson's Finest",
+        "status": "closed"
+      },
+      {
+        "grade": "blue",
+        "level": "blue",
+        "name": "Coaster Lower",
+        "status": "open"
+      },
+      {
+        "grade": "blue",
+        "level": "blue",
+        "name": "Lower Retirement",
+        "status": "open"
+      },
+      {
+        "grade": "black",
+        "level": "black",
+        "name": "Washington Terrain Park",
+        "status": "open"
+      },
+      {
+        "grade": "black",
+        "level": "black",
+        "name": "Park Glades",
+        "status": "closed"
+      },
+      {
+        "grade": "black",
+        "level": "black",
+        "name": "Whiskey Jack Glades",
         "status": "closed"
       },
       {
@@ -842,9 +842,9 @@
       }
     ],
     "stats": {
-      "closed": 133,
+      "closed": 128,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "scheduled": 0
     }
   }
