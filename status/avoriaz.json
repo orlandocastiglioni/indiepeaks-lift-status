@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-11T08:00:13Z",
+  "fetchedAt": "2026-12-11T08:15:07Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
-      "closed": 22,
+      "closed": 21,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 62.8,
+        "closed": 60,
         "hold": 0,
-        "open": 0,
-        "scheduled": 37.1
+        "open": 11.4,
+        "scheduled": 28.5
       },
-      "scheduled": 13
+      "scheduled": 10
     },
     "status": {
       "Td4 choucas": "scheduled",
       "Td4 lindarets": "closed",
       "Td4 mossettes": "scheduled",
-      "Td4 zore": "closed",
+      "Td4 zore": "open",
       "Td6 brochaux": "closed",
       "Td6 cases": "closed",
       "Td6 chaux fleurie": "scheduled",
@@ -27,7 +27,7 @@
       "Td6 grandes combes": "closed",
       "Td6 lac-intrets": "scheduled",
       "Td6 lechere": "closed",
-      "Td6 proclou": "scheduled",
+      "Td6 proclou": "open",
       "Td6 prolays": "scheduled",
       "Td6 seraussaix": "closed",
       "Tk arare 2": "closed",
@@ -43,13 +43,13 @@
       "Tk ecoles 1": "scheduled",
       "Tk ecoles 2": "scheduled",
       "Tk prodains": "closed",
-      "Tlc ardent": "scheduled",
+      "Tlc ardent": "open",
       "Tlc super": "closed",
       "Tph prodains 3s": "scheduled",
       "Ts3 cubore montriond": "closed",
       "Ts3 cubore morzine": "closed",
       "Ts3 plateau": "closed",
-      "Ts6 tour": "scheduled",
+      "Ts6 tour": "open",
       "Tsd stade": "scheduled"
     }
   },
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1796975164336,
+    "lifts": 1796976035531,
     "opening": 1796975149379,
-    "trails": 1796975164336,
+    "trails": 1796976035531,
     "weather": 0,
-    "webcams": 1796975149379
+    "webcams": 1796976019947
   },
   "trails": {
     "list": [
@@ -185,7 +185,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Parchets",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -227,7 +227,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Tannes",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -243,7 +243,7 @@
       },
       {
         "name": "Snowpark stash",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "name": "Rando choco-peaux",
@@ -355,7 +355,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Bleue du lac",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -391,7 +391,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Stade tete aux boeufs",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 44,
+      "closed": 42,
       "hold": 0,
-      "open": 9,
-      "scheduled": 14
+      "open": 13,
+      "scheduled": 12
     }
   }
 }
