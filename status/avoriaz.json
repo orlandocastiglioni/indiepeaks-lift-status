@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-12T14:15:17Z",
+  "fetchedAt": "2026-12-12T16:00:24Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 15,
       "hold": 0,
-      "open": 28,
+      "open": 20,
       "percentage": {
-        "closed": 20,
+        "closed": 42.8,
         "hold": 0,
-        "open": 80,
+        "open": 57.1,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Td4 choucas": "open",
+      "Td4 choucas": "closed",
       "Td4 lindarets": "open",
       "Td4 mossettes": "open",
       "Td4 zore": "open",
       "Td6 brochaux": "open",
-      "Td6 cases": "open",
+      "Td6 cases": "closed",
       "Td6 chaux fleurie": "open",
-      "Td6 fornet": "open",
-      "Td6 grandes combes": "open",
-      "Td6 lac-intrets": "open",
-      "Td6 lechere": "open",
+      "Td6 fornet": "closed",
+      "Td6 grandes combes": "closed",
+      "Td6 lac-intrets": "closed",
+      "Td6 lechere": "closed",
       "Td6 proclou": "open",
       "Td6 prolays": "open",
       "Td6 seraussaix": "open",
@@ -46,8 +46,8 @@
       "Tlc ardent": "open",
       "Tlc super": "open",
       "Tph prodains 3s": "open",
-      "Ts3 cubore montriond": "open",
-      "Ts3 cubore morzine": "open",
+      "Ts3 cubore montriond": "closed",
+      "Ts3 cubore morzine": "closed",
       "Ts3 plateau": "open",
       "Ts6 tour": "open",
       "Tsd stade": "open"
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797084043693,
-    "opening": 1797081321623,
-    "trails": 1797084043692,
+    "lifts": 1797090334554,
+    "opening": 1797088528170,
+    "trails": 1797090334554,
     "weather": 0,
-    "webcams": 1797084042968
+    "webcams": 1797090320181
   },
   "trails": {
     "list": [
@@ -77,13 +77,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Blanchots",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Bleue chavanette",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -95,7 +95,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Marmotte snowcross",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -107,7 +107,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Alpages",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -119,13 +119,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Patenaille",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Pschott snowcross",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "verte",
@@ -221,7 +221,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Cubore montriond",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -385,7 +385,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Jean vuarnet",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 19,
+      "closed": 27,
       "hold": 0,
-      "open": 44,
-      "scheduled": 4
+      "open": 39,
+      "scheduled": 1
     }
   }
 }
