@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-10T15:15:44Z",
+  "fetchedAt": "2026-12-12T08:15:32Z",
   "href": "https://www.orcieres.com/en/live/resort-openings/",
   "id": "orcieres-merlette-1850",
   "lifts": {
-    "reportedAt": "2026-12-10T08:50:00.000Z",
+    "reportedAt": "2026-12-12T02:02:00.000Z",
     "stats": {
       "closed": 13,
       "hold": 0,
-      "open": 0,
+      "open": 7,
       "percentage": {
-        "closed": 100,
+        "closed": 65,
         "hold": 0,
-        "open": 0,
+        "open": 35,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,6 +19,9 @@
     "status": {
       "LA CROIX DU LOURET": "closed",
       "LE LOURET": "closed",
+      "TAPIS DU CLOT": "open",
+      "TAPIS ESF": "open",
+      "TAPIS ETOILE": "open",
       "TAPIS LUTIN": "closed",
       "TELECORDE": "closed",
       "TK BABY": "closed",
@@ -29,7 +32,11 @@
       "TK DES MARCHES": "closed",
       "TK JARDIN": "closed",
       "TK ROCHER": "closed",
-      "TK TRAIT D' UNION": "closed"
+      "TK TRAIT D' UNION": "closed",
+      "TMX DROUVET 1": "open",
+      "TMX ROCHEROUSSE": "open",
+      "TS DU SOLEIL": "open",
+      "TSD DE LA MUANDE": "open"
     }
   },
   "ll": [
@@ -38,11 +45,11 @@
   ],
   "name": "Orci\u00e8res Merlette 1850",
   "timestamp": {
-    "lifts": 1796914910171,
-    "opening": 1796913941472,
-    "trails": 1796914910171,
+    "lifts": 1797062548640,
+    "opening": 1797059730949,
+    "trails": 1797062548640,
     "weather": 0,
-    "webcams": 1796914841901
+    "webcams": 1797061522343
   },
   "trails": {
     "list": [
@@ -75,6 +82,12 @@
         "level": "terrainPark",
         "name": "ZONE ROUGE M DIFFICILE",
         "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "LES VALLONS",
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -113,6 +126,18 @@
         "status": "closed"
       },
       {
+        "grade": "verte",
+        "level": "green",
+        "name": "ESPACE DEBUTANT ROCHEROUSSE FONTAINON",
+        "status": "open"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "TORRENT",
+        "status": "open"
+      },
+      {
         "grade": "rouge",
         "level": "black",
         "name": "BOARDERCROSS ALIZ\u00c9E BARON",
@@ -149,10 +174,34 @@
         "status": "closed"
       },
       {
+        "grade": "verte",
+        "level": "green",
+        "name": "LA DRAILLE",
+        "status": "open"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "SCHUSSEIS 1",
+        "status": "open"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "SCHUSSEIS 2",
+        "status": "open"
+      },
+      {
         "grade": "bleue",
         "level": "blue",
         "name": "CHARPENET",
-        "status": "closed"
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "LES BOUQUETINS",
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -163,14 +212,38 @@
       {
         "grade": "rouge",
         "level": "black",
+        "name": "LES CLOTS",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
         "name": "MEOLLION",
-        "status": "closed"
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "LES GENDARMES",
+        "status": "open"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "SIRAC",
+        "status": "open"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "PIERRE NOIRE",
         "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "ROCHER BLANC",
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -193,14 +266,62 @@
       {
         "grade": "bleue",
         "level": "blue",
+        "name": "LES PEPES",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "LE GOULET",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
         "name": "BOTTE CROZE",
         "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
+        "name": "CHARDONNETS",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "LES BANIOLS",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
         "name": "BLANCHON",
         "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "LES CRETES",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "MANROUSE",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "BARTAVELLE",
+        "status": "open"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "LES HOMMES",
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -275,11 +396,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-10T08:50:00.000Z",
+    "reportedAt": "2026-12-12T02:02:00.000Z",
     "stats": {
-      "closed": 38,
+      "closed": 36,
       "hold": 0,
-      "open": 0,
+      "open": 21,
       "scheduled": 0
     }
   }

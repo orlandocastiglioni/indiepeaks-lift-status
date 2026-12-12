@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-12T06:30:48Z",
+  "fetchedAt": "2026-12-12T08:15:32Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 1,
+      "open": 7,
       "percentage": {
         "closed": 25.7,
         "hold": 0,
-        "open": 2.8,
-        "scheduled": 71.4
+        "open": 20,
+        "scheduled": 54.2
       },
-      "scheduled": 25
+      "scheduled": 19
     },
     "status": {
       "Td4 choucas": "scheduled",
@@ -27,7 +27,7 @@
       "Td6 grandes combes": "scheduled",
       "Td6 lac-intrets": "scheduled",
       "Td6 lechere": "scheduled",
-      "Td6 proclou": "scheduled",
+      "Td6 proclou": "open",
       "Td6 prolays": "scheduled",
       "Td6 seraussaix": "scheduled",
       "Tk arare 2": "closed",
@@ -38,18 +38,18 @@
       "Tk chavanette 1": "closed",
       "Tk chavanette 2": "closed",
       "Tk des trashers": "closed",
-      "Tk dromonts 1": "scheduled",
-      "Tk dromonts 2": "scheduled",
+      "Tk dromonts 1": "open",
+      "Tk dromonts 2": "open",
       "Tk ecoles 1": "scheduled",
       "Tk ecoles 2": "scheduled",
       "Tk prodains": "closed",
       "Tlc ardent": "scheduled",
-      "Tlc super": "scheduled",
+      "Tlc super": "open",
       "Tph prodains 3s": "open",
       "Ts3 cubore montriond": "closed",
       "Ts3 cubore morzine": "closed",
-      "Ts3 plateau": "scheduled",
-      "Ts6 tour": "scheduled",
+      "Ts3 plateau": "open",
+      "Ts6 tour": "open",
       "Tsd stade": "scheduled"
     }
   },
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797056132198,
-    "opening": 1797052563077,
-    "trails": 1797056132198,
+    "lifts": 1797062468339,
+    "opening": 1797061522337,
+    "trails": 1797062468339,
     "weather": 0,
-    "webcams": 1797056116986
+    "webcams": 1797061522337
   },
   "trails": {
     "list": [
@@ -71,7 +71,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Aller chavanette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -155,7 +155,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Cascade",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -197,7 +197,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Stade francois dides",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -269,7 +269,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Proclou",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -315,13 +315,13 @@
         "grade": "verte",
         "level": "green",
         "name": "Champ ski plateau",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Dromonts",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -333,13 +333,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Boulevard skieurs",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Melezes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Snowpark chapelle",
@@ -457,8 +457,8 @@
     "stats": {
       "closed": 18,
       "hold": 0,
-      "open": 0,
-      "scheduled": 49
+      "open": 8,
+      "scheduled": 41
     }
   }
 }
