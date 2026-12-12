@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-12T03:00:57Z",
+  "fetchedAt": "2026-12-12T17:30:34Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 8,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
         "closed": 72.7,
         "hold": 0,
-        "open": 0,
-        "scheduled": 27.2
+        "open": 27.2,
+        "scheduled": 0
       },
-      "scheduled": 3
+      "scheduled": 0
     },
     "status": {
-      "Ballroom Carpet": "scheduled",
-      "Buttercup": "scheduled",
+      "Ballroom Carpet": "open",
+      "Buttercup": "open",
       "Cascade Express": "closed",
       "Daisy": "closed",
-      "Easy Rider": "scheduled",
+      "Easy Rider": "open",
       "Heather": "closed",
       "Hood River Express": "closed",
       "Mt. Hood Express": "closed",
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797043562677,
-    "opening": 1797043555259,
-    "trails": 1797043565258,
-    "weather": 1797037245735,
-    "webcams": 1797043555259
+    "lifts": 1797095762642,
+    "opening": 1797095755658,
+    "trails": 1797095764748,
+    "weather": 1797092128591,
+    "webcams": 1797095755658
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Snow Showers Likely",
-    "date": "2026-12-11",
+    "conditions": "Mostly Sunny",
+    "date": "2026-12-12",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 26
+      "max": 27
     },
-    "text": "Snow showers likely. Mostly cloudy, with a high near 26. Southwest wind around 8 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible."
+    "text": "Mostly sunny. High near 27, with temperatures falling to around 24 in the afternoon. South southwest wind 2 to 6 mph."
   }
 }
