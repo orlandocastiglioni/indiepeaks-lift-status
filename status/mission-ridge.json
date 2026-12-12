@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-11T15:45:17Z",
+  "fetchedAt": "2026-12-12T00:30:59Z",
   "href": "https://www.missionridge.com/mountain-report/",
   "id": "mission-ridge",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 7,
       "hold": 0,
-      "open": 5,
+      "open": 0,
       "percentage": {
-        "closed": 28.5,
+        "closed": 100,
         "hold": 0,
-        "open": 71.4,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "100 LAPS Rope Tow": "closed",
-      "Chair 1": "open",
-      "Chair 2": "open",
-      "Chair 3": "open",
+      "Chair 1": "closed",
+      "Chair 2": "closed",
+      "Chair 3": "closed",
       "Chair 4": "closed",
-      "Ottoban Carpet": "open",
-      "Pika Peak Rope Tow": "open"
+      "Ottoban Carpet": "closed",
+      "Pika Peak Rope Tow": "closed"
     }
   },
   "ll": [
@@ -31,11 +31,11 @@
   ],
   "name": "Mission Ridge",
   "timestamp": {
-    "lifts": 1797003051141,
-    "opening": 1797001224217,
-    "trails": 1797003051141,
+    "lifts": 1797034546985,
+    "opening": 1797032744805,
+    "trails": 1797034546985,
     "weather": 0,
-    "webcams": 1797003025998
+    "webcams": 1797034536460
   },
   "trails": {
     "list": [
@@ -97,7 +97,7 @@
       {
         "level": "blue",
         "name": "Katsuk",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -147,12 +147,12 @@
       {
         "level": "blue",
         "name": "Bomber Access Road",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Boundary Road",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -172,7 +172,7 @@
       {
         "level": "doubleBlack",
         "name": "Alah",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
@@ -182,7 +182,7 @@
       {
         "level": "blue",
         "name": "Kiwa",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -317,10 +317,10 @@
       }
     ],
     "stats": {
-      "closed": 34,
+      "closed": 37,
       "hold": 0,
-      "open": 12,
-      "scheduled": 11
+      "open": 13,
+      "scheduled": 7
     }
   }
 }
