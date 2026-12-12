@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T00:00:42Z",
+  "fetchedAt": "2026-12-12T14:15:17Z",
   "href": "https://nickelplatenordic.org/",
   "id": "nickel-plate-nordic",
   "ll": [
@@ -9,12 +9,19 @@
   "name": "Nickel Plate Nordic Centre",
   "timestamp": {
     "lifts": 0,
-    "opening": 1795909524759,
-    "trails": 1795909551039,
+    "opening": 1797083163008,
+    "trails": 1797084079450,
     "weather": 0,
-    "webcams": 1795908623983
+    "webcams": 1797084054281
   },
   "trails": {
+    "hazards": {
+      "Evening Star": true,
+      "Kid's Adventure Trail": true,
+      "Midnight Sun": true,
+      "Winter's Meadows": true,
+      "Winter's Meadows Shortcut": true
+    },
     "list": [
       {
         "level": "blue",
@@ -54,7 +61,7 @@
       {
         "level": "green",
         "name": "Winter's Meadows",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -69,12 +76,12 @@
       {
         "level": "green",
         "name": "Midnight Sun",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
         "name": "Evening Star",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -124,7 +131,7 @@
       {
         "level": "green",
         "name": "Kid's Adventure Trail",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -149,7 +156,7 @@
       {
         "level": "green",
         "name": "Winter's Meadows Shortcut",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -169,7 +176,7 @@
       {
         "level": "green",
         "name": "Access to trails",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -177,11 +184,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-03-29T15:47:31.000Z",
+    "reportedAt": "2026-12-12T13:41:47.000Z",
     "stats": {
-      "closed": 32,
-      "hold": 0,
-      "open": 0,
+      "closed": 26,
+      "hold": 5,
+      "open": 1,
       "scheduled": 0
     }
   }
