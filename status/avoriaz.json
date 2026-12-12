@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-12T09:00:24Z",
+  "fetchedAt": "2026-12-12T09:15:51Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 7,
       "hold": 0,
-      "open": 23,
+      "open": 27,
       "percentage": {
-        "closed": 25.7,
+        "closed": 20,
         "hold": 0,
-        "open": 65.7,
-        "scheduled": 8.5
+        "open": 77.1,
+        "scheduled": 2.8
       },
-      "scheduled": 3
+      "scheduled": 1
     },
     "status": {
       "Td4 choucas": "open",
@@ -26,13 +26,13 @@
       "Td6 fornet": "open",
       "Td6 grandes combes": "open",
       "Td6 lac-intrets": "open",
-      "Td6 lechere": "closed",
+      "Td6 lechere": "open",
       "Td6 proclou": "open",
       "Td6 prolays": "open",
       "Td6 seraussaix": "open",
       "Tk arare 2": "closed",
       "Tk arare1": "closed",
-      "Tk barmettes": "scheduled",
+      "Tk barmettes": "open",
       "Tk baron": "closed",
       "Tk chapelle": "open",
       "Tk chavanette 1": "closed",
@@ -46,8 +46,8 @@
       "Tlc ardent": "open",
       "Tlc super": "open",
       "Tph prodains 3s": "open",
-      "Ts3 cubore montriond": "closed",
-      "Ts3 cubore morzine": "scheduled",
+      "Ts3 cubore montriond": "open",
+      "Ts3 cubore morzine": "open",
       "Ts3 plateau": "open",
       "Ts6 tour": "open",
       "Tsd stade": "open"
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797065141513,
+    "lifts": 1797066033188,
     "opening": 1797065125578,
-    "trails": 1797065141513,
+    "trails": 1797066033188,
     "weather": 0,
-    "webcams": 1797065125578
+    "webcams": 1797066025816
   },
   "trails": {
     "list": [
@@ -203,13 +203,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Tornafou",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "La ferme",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 18,
+      "closed": 19,
       "hold": 0,
-      "open": 43,
-      "scheduled": 6
+      "open": 44,
+      "scheduled": 4
     }
   }
 }
