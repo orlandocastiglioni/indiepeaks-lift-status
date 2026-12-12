@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-11-16T22:15:37Z",
+  "fetchedAt": "2026-12-12T12:15:07Z",
   "href": "https://www.beechmountainresort.com/mountain/winter-trail-map/",
   "id": "beech-mountain",
   "lifts": {
     "stats": {
-      "closed": 10,
+      "closed": 5,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 100,
+        "closed": 50,
         "hold": 0,
         "open": 0,
-        "scheduled": 0
+        "scheduled": 50
       },
-      "scheduled": 0
+      "scheduled": 5
     },
     "status": {
-      "1 - Quad Chair": "closed",
+      "1 - Quad Chair": "scheduled",
       "10 - Tow Rope": "closed",
       "2 - Carpet Conveyor": "closed",
-      "3 - Double Chair": "closed",
+      "3 - Double Chair": "scheduled",
       "4 - Double Chair": "closed",
       "5 - Quad Chair": "closed",
-      "6 - Quad Chair": "closed",
+      "6 - Quad Chair": "scheduled",
       "7 - Quad Chair": "closed",
-      "8 - Carpet Conveyor": "closed",
-      "9 - Tubing Carpet Conveyor": "closed"
+      "8 - Carpet Conveyor": "scheduled",
+      "9 - Tubing Carpet Conveyor": "scheduled"
     }
   },
   "ll": [
@@ -34,11 +34,11 @@
   ],
   "name": "Beech Mountain",
   "timestamp": {
-    "lifts": 1794866450929,
-    "opening": 1794862864008,
-    "trails": 1794866450929,
+    "lifts": 1797076834950,
+    "opening": 1797073252206,
+    "trails": 1797076834950,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1797076816656
   },
   "trails": {
     "list": [
@@ -70,12 +70,12 @@
       {
         "level": "blue",
         "name": "Upper Shawneehaw",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Lower Shawneehaw",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -100,12 +100,12 @@
       {
         "level": "blue",
         "name": "Lower Powder Bowl",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Crossover",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -115,12 +115,12 @@
       {
         "level": "green",
         "name": "Freestyle",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Play Yard",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -129,9 +129,9 @@
       }
     ],
     "stats": {
-      "closed": 17,
+      "closed": 11,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "scheduled": 0
     }
   }
