@@ -1,21 +1,28 @@
 {
-  "fetchedAt": "2026-11-17T22:00:47Z",
+  "fetchedAt": "2026-12-12T05:15:59Z",
   "href": "https://springmountainadventures.com/conditions/",
   "id": "spring-mountain-adventures",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 50,
+        "hold": 0,
+        "open": 50,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Black Granite": "open",
+      "Boulder": "open",
+      "Magic Carpet": "open",
+      "Rocktop": "closed",
+      "Stonehill chairlift": "closed",
+      "Terrain Tow Rope": "closed"
+    }
   },
   "ll": [
     -75.4526832,
@@ -24,18 +31,52 @@
   "name": "Spring Mountain Adventures",
   "opening": "2026-12-12",
   "timestamp": {
-    "lifts": 1794952227987,
-    "opening": 1794952033875,
-    "trails": 1794952227986,
+    "lifts": 1797051640814,
+    "opening": 1797048949684,
+    "trails": 1797051640814,
     "weather": 0,
-    "webcams": 1794952224700
+    "webcams": 1797051621527
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "name": "Alpine",
+        "status": "open"
+      },
+      {
+        "name": "Glacier",
+        "status": "closed"
+      },
+      {
+        "name": "Fawn",
+        "status": "open"
+      },
+      {
+        "name": "Plummet",
+        "status": "closed"
+      },
+      {
+        "name": "Buck",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "We Ride For Chris Terrain Park",
+        "status": "open"
+      },
+      {
+        "name": "Hawk",
+        "status": "closed"
+      },
+      {
+        "name": "Drifter",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 5,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "scheduled": 0
     }
   }
