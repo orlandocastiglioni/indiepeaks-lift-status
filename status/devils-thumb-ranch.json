@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T16:15:59Z",
+  "fetchedAt": "2026-12-12T15:15:22Z",
   "href": "https://www.devilsthumbranch.com/",
   "id": "devils-thumb-ranch",
   "ll": [
@@ -9,15 +9,18 @@
   "name": "Devil's Thumb Ranch",
   "timestamp": {
     "lifts": 0,
-    "opening": 1797004847428,
-    "trails": 1797004873343,
+    "opening": 1797084924678,
+    "trails": 1797087684387,
     "weather": 0,
-    "webcams": 1797004847428
+    "webcams": 1797087657255
   },
   "trails": {
     "hazards": {
+      "Blue Extra": true,
+      "Meadow": true,
       "Monster Cookie": true,
       "Ranch Walk": true,
+      "Ute Camp": true,
       "Yager Loop": true
     },
     "list": [
@@ -34,7 +37,7 @@
       {
         "level": "blue",
         "name": "Blue Extra",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -64,7 +67,7 @@
       {
         "level": "blue",
         "name": "Ute Camp",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -74,7 +77,7 @@
       {
         "level": "black",
         "name": "Screamer",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -94,7 +97,7 @@
       {
         "level": "green",
         "name": "Meadow",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -217,11 +220,11 @@
         "status": "hold"
       }
     ],
-    "reportedAt": "2026-12-11T15:31:44.118Z",
+    "reportedAt": "2026-12-12T14:33:25.917Z",
     "stats": {
-      "closed": 17,
-      "hold": 3,
-      "open": 19,
+      "closed": 15,
+      "hold": 6,
+      "open": 18,
       "scheduled": 0
     }
   }

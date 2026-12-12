@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T15:00:51Z",
+  "fetchedAt": "2026-12-12T15:15:22Z",
   "href": "https://nickelplatenordic.org/",
   "id": "nickel-plate-nordic",
   "ll": [
@@ -9,16 +9,21 @@
   "name": "Nickel Plate Nordic Centre",
   "timestamp": {
     "lifts": 0,
-    "opening": 1797083163008,
-    "trails": 1797086765507,
+    "opening": 1797087657259,
+    "trails": 1797087684462,
     "weather": 0,
-    "webcams": 1797086736524
+    "webcams": 1797087657259
   },
   "trails": {
     "hazards": {
+      "Cannonball": true,
       "Evening Star": true,
+      "Hidden Mystery": true,
       "Kid's Adventure Trail": true,
+      "McNeil's Claim": true,
       "Midnight Sun": true,
+      "Miner's Alley": true,
+      "Speculator": true,
       "Winter's Meadows": true,
       "Winter's Meadows Shortcut": true
     },
@@ -66,7 +71,7 @@
       {
         "level": "green",
         "name": "Miner's Alley",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -86,12 +91,12 @@
       {
         "level": "blue",
         "name": "Hidden Mystery",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
         "name": "Speculator",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -101,12 +106,12 @@
       {
         "level": "blue",
         "name": "Cannonball",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "McNeil's Claim",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -184,10 +189,10 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-12T14:28:08.000Z",
+    "reportedAt": "2026-12-12T14:44:53.000Z",
     "stats": {
-      "closed": 26,
-      "hold": 5,
+      "closed": 21,
+      "hold": 10,
       "open": 1,
       "scheduled": 0
     }
