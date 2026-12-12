@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-12T08:15:32Z",
+  "fetchedAt": "2026-12-12T08:30:29Z",
   "href": "https://www.orcieres.com/en/live/resort-openings/",
   "id": "orcieres-merlette-1850",
   "lifts": {
-    "reportedAt": "2026-12-12T02:02:00.000Z",
+    "reportedAt": "2026-12-12T02:15:00.000Z",
     "stats": {
       "closed": 13,
       "hold": 0,
-      "open": 7,
+      "open": 15,
       "percentage": {
-        "closed": 65,
+        "closed": 46.4,
         "hold": 0,
-        "open": 35,
+        "open": 53.5,
         "scheduled": 0
       },
       "scheduled": 0
@@ -27,16 +27,24 @@
       "TK BABY": "closed",
       "TK BOTTE CROZE": "closed",
       "TK CHARPENET": "closed",
+      "TK DE MANROUSE": "open",
       "TK DE MEOLLION 1": "closed",
       "TK DE MEOLLION 2": "closed",
       "TK DES MARCHES": "closed",
+      "TK DU TORRENT": "open",
       "TK JARDIN": "closed",
       "TK ROCHER": "closed",
+      "TK SCHUSSEIS 1": "open",
+      "TK SCHUSSEIS 2": "open",
+      "TK SNOW PARK": "open",
       "TK TRAIT D' UNION": "closed",
       "TMX DROUVET 1": "open",
+      "TMX DROUVET 2": "open",
       "TMX ROCHEROUSSE": "open",
+      "TS CROZE DES HOMMES": "open",
       "TS DU SOLEIL": "open",
-      "TSD DE LA MUANDE": "open"
+      "TSD DE LA MUANDE": "open",
+      "TSD DES ESTARIS": "open"
     }
   },
   "ll": [
@@ -45,11 +53,11 @@
   ],
   "name": "Orci\u00e8res Merlette 1850",
   "timestamp": {
-    "lifts": 1797062548640,
-    "opening": 1797059730949,
-    "trails": 1797062548640,
+    "lifts": 1797063423589,
+    "opening": 1797063353451,
+    "trails": 1797063423589,
     "weather": 0,
-    "webcams": 1797061522343
+    "webcams": 1797063353451
   },
   "trails": {
     "list": [
@@ -69,13 +77,19 @@
         "grade": "verte",
         "level": "terrainPark",
         "name": "SNOW PARK XS",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "terrainPark",
         "name": "ZONE BLEUE S MOYEN",
         "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "terrainPark",
+        "name": "BOARDERCROSS XS",
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -138,10 +152,28 @@
         "status": "open"
       },
       {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "SIRENES",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "ROCHASSON",
+        "status": "open"
+      },
+      {
         "grade": "rouge",
         "level": "black",
         "name": "BOARDERCROSS ALIZ\u00c9E BARON",
         "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "STADE DE ROCHASSON",
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -278,6 +310,12 @@
       {
         "grade": "bleue",
         "level": "blue",
+        "name": "MEZELLE",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
         "name": "BOTTE CROZE",
         "status": "closed"
       },
@@ -396,11 +434,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-12T02:02:00.000Z",
+    "reportedAt": "2026-12-12T02:15:00.000Z",
     "stats": {
-      "closed": 36,
+      "closed": 35,
       "hold": 0,
-      "open": 21,
+      "open": 27,
       "scheduled": 0
     }
   }

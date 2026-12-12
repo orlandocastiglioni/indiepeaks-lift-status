@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-12T08:15:32Z",
+  "fetchedAt": "2026-12-12T08:30:29Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
-      "closed": 31,
+      "closed": 30,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 81.5,
+        "closed": 78.9,
         "hold": 0,
-        "open": 0,
-        "scheduled": 18.4
+        "open": 5.2,
+        "scheduled": 15.7
       },
-      "scheduled": 7
+      "scheduled": 6
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "closed",
@@ -46,8 +46,8 @@
       "Tsd conche": "closed",
       "Tsd de cornebois": "scheduled",
       "Tsd de l'echo alpin": "scheduled",
-      "Tsd de pierre longue": "scheduled",
-      "Tsd de pr\u00e9 la joux": "closed",
+      "Tsd de pierre longue": "open",
+      "Tsd de pr\u00e9 la joux": "open",
       "Tsd des rochassons": "scheduled",
       "Tsd du linga": "closed",
       "Tsd gabelou": "closed",
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797062468465,
+    "lifts": 1797063343533,
     "opening": 1797061522339,
-    "trails": 1797062468465,
+    "trails": 1797063343533,
     "weather": 0,
-    "webcams": 1797061522339
+    "webcams": 1797063333793
   },
   "trails": {
     "list": [
@@ -338,7 +338,7 @@
         "grade": "verte",
         "level": "green",
         "name": "La belette superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -368,7 +368,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le ch\u00e9sery",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -386,7 +386,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La casse-noisette superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -404,7 +404,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les rochassons superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -428,7 +428,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les rochassons inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -520,8 +520,8 @@
     "stats": {
       "closed": 6,
       "hold": 0,
-      "open": 2,
-      "scheduled": 68
+      "open": 7,
+      "scheduled": 63
     }
   }
 }
