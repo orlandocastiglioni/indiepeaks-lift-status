@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-12T08:30:29Z",
+  "fetchedAt": "2026-12-12T09:00:24Z",
   "href": "https://www.orcieres.com/en/live/resort-openings/",
   "id": "orcieres-merlette-1850",
   "lifts": {
-    "reportedAt": "2026-12-12T02:15:00.000Z",
+    "reportedAt": "2026-12-12T02:44:00.000Z",
     "stats": {
       "closed": 13,
       "hold": 0,
-      "open": 15,
+      "open": 16,
       "percentage": {
-        "closed": 46.4,
+        "closed": 44.8,
         "hold": 0,
-        "open": 53.5,
+        "open": 55.1,
         "scheduled": 0
       },
       "scheduled": 0
@@ -43,6 +43,7 @@
       "TMX ROCHEROUSSE": "open",
       "TS CROZE DES HOMMES": "open",
       "TS DU SOLEIL": "open",
+      "TS GNOUROU": "open",
       "TSD DE LA MUANDE": "open",
       "TSD DES ESTARIS": "open"
     }
@@ -53,11 +54,11 @@
   ],
   "name": "Orci\u00e8res Merlette 1850",
   "timestamp": {
-    "lifts": 1797063423589,
+    "lifts": 1797065214841,
     "opening": 1797063353451,
-    "trails": 1797063423589,
+    "trails": 1797065214841,
     "weather": 0,
-    "webcams": 1797063353451
+    "webcams": 1797065125584
   },
   "trails": {
     "list": [
@@ -178,6 +179,18 @@
       {
         "grade": "bleue",
         "level": "blue",
+        "name": "FREISSINIERES",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "CHEMIN DES LACS",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
         "name": "GNOUROU",
         "status": "closed"
       },
@@ -292,7 +305,19 @@
       {
         "grade": "verte",
         "level": "green",
+        "name": "ROCHER",
+        "status": "open"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
         "name": "ROCHEBRUNE",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "MARMOTTE",
         "status": "closed"
       },
       {
@@ -434,11 +459,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-12T02:15:00.000Z",
+    "reportedAt": "2026-12-12T02:44:00.000Z",
     "stats": {
-      "closed": 35,
+      "closed": 36,
       "hold": 0,
-      "open": 27,
+      "open": 30,
       "scheduled": 0
     }
   }
