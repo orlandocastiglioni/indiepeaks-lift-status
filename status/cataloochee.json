@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T15:45:14Z",
+  "fetchedAt": "2026-12-13T12:16:02Z",
   "href": "https://cataloochee.com/the-mountain/snow-report/",
   "id": "cataloochee",
   "lifts": {
@@ -29,11 +29,11 @@
   ],
   "name": "Cataloochee",
   "timestamp": {
-    "lifts": 1797089470193,
-    "opening": 1797088528173,
-    "trails": 1797089470193,
-    "weather": 1797084060883,
-    "webcams": 1797089459315
+    "lifts": 1797163264045,
+    "opening": 1797160511633,
+    "trails": 1797163264045,
+    "weather": 1797162340588,
+    "webcams": 1797163254276
   },
   "trails": {
     "list": [
@@ -55,7 +55,7 @@
       {
         "level": "green",
         "name": "Easy Way",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -129,18 +129,18 @@
       }
     ],
     "stats": {
-      "closed": 14,
+      "closed": 13,
       "hold": 0,
-      "open": 4,
+      "open": 5,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
-    "date": "2026-12-12",
+    "conditions": "Mostly Cloudy then Chance Rain Showers",
+    "date": "2026-12-13",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-showers icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=35.562656&lon=-83.090027",
@@ -149,8 +149,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 46
+      "max": 50
     },
-    "text": "Mostly sunny. High near 46, with temperatures falling to around 40 in the afternoon. Southwest wind 5 to 9 mph."
+    "text": "A chance of rain showers after 4pm. Mostly cloudy, with a high near 50. South southwest wind 9 to 13 mph, with gusts as high as 26 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
   }
 }
