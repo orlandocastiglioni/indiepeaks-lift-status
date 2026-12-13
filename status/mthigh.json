@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-13T01:30:07Z",
+  "fetchedAt": "2026-12-13T06:15:51Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 6,
       "hold": 2,
-      "open": 3,
+      "open": 0,
       "percentage": {
         "closed": 46.1,
         "hold": 15.3,
-        "open": 23,
-        "scheduled": 15.3
+        "open": 0,
+        "scheduled": 38.4
       },
-      "scheduled": 2
+      "scheduled": 5
     },
     "status": {
-      "Blue Ridge Express": "open",
+      "Blue Ridge Express": "scheduled",
       "Competition": "closed",
       "Conquest": "closed",
-      "Coyote": "open",
+      "Coyote": "scheduled",
       "Discovery": "closed",
       "Easy Rider": "closed",
       "Exhibition": "hold",
       "Mountain High Express": "closed",
       "Moving Carpet East": "closed",
-      "Moving Carpet West Long": "open",
+      "Moving Carpet West Long": "scheduled",
       "Moving Carpet West Short": "scheduled",
       "Roadrunner": "hold",
       "Snowflake": "scheduled"
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1797124542980,
-    "opening": 1797124533310,
-    "trails": 1797124542980,
-    "weather": 1797118242835,
-    "webcams": 1797124533310
+    "lifts": 1797141669834,
+    "opening": 1797140710236,
+    "trails": 1797141669833,
+    "weather": 1797141667552,
+    "webcams": 1797141660999
   },
   "trails": {
     "list": [
@@ -304,11 +304,11 @@
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-12-12",
+    "conditions": "Clear",
+    "date": "2026-12-13",
     "icon": [
       "basenone",
-      "icon-sun"
+      "icon-windy icon-moon"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -317,8 +317,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 38
+      "max": 25
     },
-    "text": "Sunny, with a high near 38. Wind chill values as low as 19. North northeast wind 10 to 15 mph, with gusts as high as 25 mph."
+    "text": "Clear, with a low around 25. Wind chill values as low as 13. Northeast wind 20 to 25 mph."
   }
 }
