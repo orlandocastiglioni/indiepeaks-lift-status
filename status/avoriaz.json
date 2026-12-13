@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-12T17:30:34Z",
+  "fetchedAt": "2026-12-13T08:00:21Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 20,
         "hold": 0,
-        "open": 0,
-        "scheduled": 80
+        "open": 2.8,
+        "scheduled": 77.1
       },
-      "scheduled": 28
+      "scheduled": 27
     },
     "status": {
       "Td4 choucas": "scheduled",
@@ -44,7 +44,7 @@
       "Tk ecoles 2": "scheduled",
       "Tk prodains": "closed",
       "Tlc ardent": "scheduled",
-      "Tlc super": "scheduled",
+      "Tlc super": "open",
       "Tph prodains 3s": "scheduled",
       "Ts3 cubore montriond": "scheduled",
       "Ts3 cubore morzine": "scheduled",
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797095772381,
-    "opening": 1797093062973,
-    "trails": 1797095772381,
+    "lifts": 1797147964736,
+    "opening": 1797147947907,
+    "trails": 1797147964736,
     "weather": 0,
-    "webcams": 1797095755653
+    "webcams": 1797147947907
   },
   "trails": {
     "list": [
@@ -71,7 +71,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Aller chavanette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -101,7 +101,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Retour chavanette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -137,7 +137,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Lecherette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -315,7 +315,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Champ ski plateau",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -333,7 +333,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Boulevard skieurs",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -457,8 +457,8 @@
     "stats": {
       "closed": 19,
       "hold": 0,
-      "open": 0,
-      "scheduled": 48
+      "open": 5,
+      "scheduled": 43
     }
   }
 }
