@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-13T16:15:47Z",
+  "fetchedAt": "2026-12-13T16:30:09Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 29,
       "hold": 0,
-      "open": 1,
+      "open": 0,
       "percentage": {
         "closed": 76.3,
         "hold": 0,
-        "open": 2.6,
-        "scheduled": 21
+        "open": 0,
+        "scheduled": 23.6
       },
-      "scheduled": 8
+      "scheduled": 9
     },
     "status": {
-      "Tapis de pr\u00e9 la joux": "open",
+      "Tapis de pr\u00e9 la joux": "scheduled",
       "Tapis super-ch\u00e2tel": "closed",
       "Tc super-ch\u00e2tel": "closed",
       "Tk chalet neuf 1": "closed",
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797177624287,
+    "lifts": 1797178566563,
     "opening": 1797176768718,
-    "trails": 1797177624287,
+    "trails": 1797178566563,
     "weather": 0,
-    "webcams": 1797177608984
+    "webcams": 1797178550345
   },
   "trails": {
     "list": [
@@ -368,25 +368,25 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le ch\u00e9sery",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les blattins",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "L'itineraire inferieure",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "La casse-noisette superieure",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -404,7 +404,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les rochassons superieure",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -440,7 +440,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Pr\u00e9 la joux intermediaire",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "noire",
@@ -518,9 +518,9 @@
       }
     ],
     "stats": {
-      "closed": 23,
+      "closed": 29,
       "hold": 0,
-      "open": 12,
+      "open": 6,
       "scheduled": 41
     }
   }
