@@ -1,21 +1,30 @@
 {
-  "fetchedAt": "2026-12-13T07:45:40Z",
+  "fetchedAt": "2026-12-13T13:45:39Z",
   "href": "https://www.angelfireresort.com/trail-and-lift-status/",
   "id": "angel-fire",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 37.5,
+        "hold": 0,
+        "open": 62.5,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Angel Express": "open",
+      "Chile Express": "open",
+      "Lift #1": "open",
+      "Lift #3": "closed",
+      "Polar Coaster Carpet": "open",
+      "Rakes Rider": "closed",
+      "Ski School Carpet": "open",
+      "Southwest Flyer": "closed"
+    }
   },
   "ll": [
     -105.273903,
@@ -23,9 +32,9 @@
   ],
   "name": "Angel Fire",
   "timestamp": {
-    "lifts": 1797147031955,
-    "opening": 1797109247403,
-    "trails": 1797147015978,
+    "lifts": 1797168654859,
+    "opening": 1797152453130,
+    "trails": 1797168638209,
     "weather": 1796893279410,
     "webcams": 1796893274998
   },
