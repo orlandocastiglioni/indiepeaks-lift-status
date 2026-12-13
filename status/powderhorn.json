@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-11T12:30:02Z",
+  "fetchedAt": "2026-12-13T17:30:39Z",
   "href": "https://www.powderhorn.com/conditions/",
   "id": "powderhorn",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 100,
+        "closed": 80,
         "hold": 0,
-        "open": 0,
+        "open": 20,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Discovery Conveyor": "closed",
       "Easy Rider": "closed",
       "Explorer Conveyor": "closed",
-      "Flat Top Flyer": "closed",
+      "Flat Top Flyer": "open",
       "Wild West Express": "closed"
     }
   },
@@ -29,11 +29,11 @@
   ],
   "name": "Powderhorn",
   "timestamp": {
-    "lifts": 1796991366229,
-    "opening": 1796988652281,
-    "trails": 1796991366229,
+    "lifts": 1797182152923,
+    "opening": 1797181262715,
+    "trails": 1797182152923,
     "weather": 0,
-    "webcams": 1796991344631
+    "webcams": 1797182133379
   },
   "trails": {
     "list": [
@@ -44,17 +44,17 @@
       },
       {
         "level": "green",
+        "name": "E\u2013Z",
+        "status": "closed"
+      },
+      {
+        "level": "green",
         "name": "Whistle Pup",
         "status": "closed"
       },
       {
         "level": "green",
         "name": "Lower Dude",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "E\u2013Z",
         "status": "closed"
       },
       {
@@ -80,6 +80,11 @@
       {
         "level": "green",
         "name": "Bottom's Up",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Boardwalk",
         "status": "closed"
       },
       {
@@ -314,7 +319,7 @@
       }
     ],
     "stats": {
-      "closed": 52,
+      "closed": 53,
       "hold": 0,
       "open": 3,
       "scheduled": 0

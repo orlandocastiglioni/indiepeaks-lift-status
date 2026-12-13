@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-13T01:00:14Z",
+  "fetchedAt": "2026-12-13T17:30:39Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 6,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 63.6,
+        "closed": 54.5,
         "hold": 0,
-        "open": 0,
-        "scheduled": 36.3
+        "open": 36.3,
+        "scheduled": 9
       },
-      "scheduled": 4
+      "scheduled": 1
     },
     "status": {
-      "Ballroom Carpet": "scheduled",
-      "Buttercup": "scheduled",
+      "Ballroom Carpet": "open",
+      "Buttercup": "open",
       "Cascade Express": "closed",
-      "Daisy": "scheduled",
-      "Easy Rider": "scheduled",
+      "Daisy": "open",
+      "Easy Rider": "open",
       "Heather": "closed",
       "Hood River Express": "closed",
       "Mt. Hood Express": "closed",
       "Shooting Star Express": "closed",
       "Stadium Express": "closed",
-      "Vista Express": "closed"
+      "Vista Express": "scheduled"
     }
   },
   "ll": [
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797122738716,
-    "opening": 1797120058998,
-    "trails": 1797122739842,
-    "weather": 1797115531946,
-    "webcams": 1797122731257
+    "lifts": 1797182138822,
+    "opening": 1797181262714,
+    "trails": 1797182140770,
+    "weather": 1797176776141,
+    "webcams": 1797182133378
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-12-12",
+    "conditions": "Snow",
+    "date": "2026-12-13",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 27
+      "max": 38
     },
-    "text": "Partly sunny. High near 27, with temperatures falling to around 25 in the afternoon. South wind around 5 mph."
+    "text": "Snow before 10am, then rain and snow between 10am and 2pm, then rain and snow. Cloudy, with a high near 38. South wind 8 to 18 mph, with gusts as high as 46 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible."
   }
 }
