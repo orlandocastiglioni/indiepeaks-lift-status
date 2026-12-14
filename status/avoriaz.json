@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-14T08:45:15Z",
+  "fetchedAt": "2026-12-14T09:00:17Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 8,
       "hold": 0,
-      "open": 15,
+      "open": 19,
       "percentage": {
         "closed": 22.8,
         "hold": 0,
-        "open": 42.8,
-        "scheduled": 34.2
+        "open": 54.2,
+        "scheduled": 22.8
       },
-      "scheduled": 12
+      "scheduled": 8
     },
     "status": {
       "Td4 choucas": "open",
       "Td4 lindarets": "scheduled",
-      "Td4 mossettes": "scheduled",
+      "Td4 mossettes": "open",
       "Td4 zore": "scheduled",
       "Td6 brochaux": "scheduled",
       "Td6 cases": "open",
@@ -28,7 +28,7 @@
       "Td6 lac-intrets": "open",
       "Td6 lechere": "open",
       "Td6 proclou": "scheduled",
-      "Td6 prolays": "scheduled",
+      "Td6 prolays": "closed",
       "Td6 seraussaix": "scheduled",
       "Tk arare 2": "closed",
       "Tk arare1": "closed",
@@ -40,14 +40,14 @@
       "Tk des trashers": "closed",
       "Tk dromonts 1": "open",
       "Tk dromonts 2": "open",
-      "Tk ecoles 1": "scheduled",
+      "Tk ecoles 1": "open",
       "Tk ecoles 2": "open",
       "Tk prodains": "closed",
       "Tlc ardent": "open",
-      "Tlc super": "closed",
+      "Tlc super": "scheduled",
       "Tph prodains 3s": "open",
-      "Ts3 cubore montriond": "scheduled",
-      "Ts3 cubore morzine": "scheduled",
+      "Ts3 cubore montriond": "open",
+      "Ts3 cubore morzine": "open",
       "Ts3 plateau": "open",
       "Ts6 tour": "open",
       "Tsd stade": "open"
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797237055538,
+    "lifts": 1797237937854,
     "opening": 1797234328908,
-    "trails": 1797237055538,
+    "trails": 1797237937854,
     "weather": 0,
-    "webcams": 1797237042044
+    "webcams": 1797237923298
   },
   "trails": {
     "list": [
@@ -119,7 +119,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Patenaille",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -221,7 +221,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Cubore montriond",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -233,7 +233,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Vautna",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -343,7 +343,7 @@
       },
       {
         "name": "Snowpark chapelle",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 21,
+      "closed": 22,
       "hold": 0,
-      "open": 33,
-      "scheduled": 13
+      "open": 36,
+      "scheduled": 9
     }
   }
 }
