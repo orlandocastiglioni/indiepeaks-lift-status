@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-13T16:15:47Z",
+  "fetchedAt": "2026-12-14T13:45:59Z",
   "href": "https://bogusbasin.org/your-mountain/trails-grooming/",
   "id": "bogusbasin",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 9,
       "hold": 0,
-      "open": 5,
+      "open": 1,
       "percentage": {
-        "closed": 50,
+        "closed": 90,
         "hold": 0,
-        "open": 50,
+        "open": 10,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Bitterroot Chair": "closed",
-      "Coach Chairlift": "open",
-      "Deer Point Express": "open",
-      "Discovery Carpet": "open",
-      "Easy Rider Carpet": "open",
+      "Coach Chairlift": "closed",
+      "Deer Point Express": "closed",
+      "Discovery Carpet": "closed",
+      "Easy Rider Carpet": "closed",
       "Explorer Carpet": "closed",
       "Morning Star Express": "open",
       "Pine Creek Express": "closed",
@@ -34,93 +34,93 @@
   ],
   "name": "Bogus Basin",
   "timestamp": {
-    "lifts": 1797177620352,
-    "opening": 1797176768707,
-    "trails": 1797177620352,
-    "weather": 1797176775243,
-    "webcams": 1797177608983
+    "lifts": 1797255033729,
+    "opening": 1797255021313,
+    "trails": 1797255033729,
+    "weather": 1797255028074,
+    "webcams": 1797255021313
   },
   "trails": {
     "list": [
       {
         "level": "blue",
         "name": "Claim Jumper",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Upper Ridge",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Sourdough",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Lower Ridge",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Shaker Ridge",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Mambo Meadows",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Sunset",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Playground",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Northslope",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Alpine",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Showcase",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Cascade",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Lando\u2019s Mojo",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Widowmaker",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Bowl",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Stewart\u2019s Bowl",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -130,17 +130,17 @@
       {
         "level": "green",
         "name": "Sunshine Cat Track",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Connector",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Sunshine",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -160,12 +160,12 @@
       {
         "level": "blue",
         "name": "Lulu",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Hogsback",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -495,27 +495,27 @@
       {
         "level": "green",
         "name": "Coach\u2019s Corner",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Ida Belle",
-        "status": "open"
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 70,
+      "closed": 83,
       "hold": 0,
-      "open": 22,
+      "open": 9,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Light Snow Likely",
-    "date": "2026-12-13",
+    "conditions": "Slight Chance Light Snow then Areas Of Fog",
+    "date": "2026-12-14",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "basenone",
+      "icon-mist"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.764&lon=-116.104",
@@ -524,8 +524,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 21
+      "max": 32
     },
-    "text": "Snow likely between 9am and 1pm, then snow and areas of fog. Mostly cloudy, with a high near 21. West wind 7 to 12 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible."
+    "text": "A slight chance of snow before 8am, then areas of fog between 9am and 5pm. Mostly cloudy, with a high near 32. Northwest wind 7 to 13 mph. Chance of precipitation is 20%. Little or no snow accumulation expected."
   }
 }
