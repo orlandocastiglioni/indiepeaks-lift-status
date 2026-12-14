@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-13T21:30:44Z",
+  "fetchedAt": "2026-12-14T12:45:42Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 7,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 77.7,
         "hold": 0,
-        "open": 0,
+        "open": 22.2,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Aerial Tram": "closed",
-      "Bonaventure Quad": "closed",
+      "Bonaventure Quad": "open",
       "Flyer Quad": "closed",
-      "Jet Triple": "closed",
+      "Jet Triple": "open",
       "Metro Quad": "closed",
       "Stateside Carpet": "closed",
       "Taxi Quad": "closed",
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1797196558425,
-    "opening": 1797193848030,
-    "trails": 1797196558425,
-    "weather": 1797192056143,
-    "webcams": 1797196550411
+    "lifts": 1797251434801,
+    "opening": 1797250567209,
+    "trails": 1797251434801,
+    "weather": 1797246960827,
+    "webcams": 1797251427752
   },
   "trails": {
     "list": [
@@ -525,11 +525,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-13",
+    "conditions": "Light Rain",
+    "date": "2026-12-14",
     "icon": [
-      "icon-cloud",
-      "icon-windy icon-sunny"
+      "basecloud",
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 39
+      "max": 51
     },
-    "text": "Mostly cloudy, with a high near 39. Southwest wind around 22 mph, with gusts as high as 35 mph."
+    "text": "Rain. Cloudy, with a high near 51. South wind 22 to 32 mph, with gusts as high as 47 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
   }
 }
