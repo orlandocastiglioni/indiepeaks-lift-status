@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-13T21:15:44Z",
+  "fetchedAt": "2026-12-14T14:30:53Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 0,
-        "scheduled": 100
+        "open": 33.3,
+        "scheduled": 66.6
       },
-      "scheduled": 6
+      "scheduled": 4
     },
     "status": {
       "Cupsuptic": "scheduled",
-      "Kennebago": "scheduled",
+      "Kennebago": "open",
       "Molly Chunkamunk": "scheduled",
-      "Rangeley": "scheduled",
+      "Rangeley": "open",
       "Sandy": "scheduled",
       "South Branch": "scheduled"
     }
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1797195662847,
-    "opening": 1797193848054,
-    "trails": 1797195662857,
-    "weather": 1797189349994,
-    "webcams": 1797195649199
+    "lifts": 1797257756052,
+    "opening": 1797255021319,
+    "trails": 1797257756043,
+    "weather": 1797252356796,
+    "webcams": 1797257753374
   },
   "trails": {
     "list": [
@@ -599,11 +599,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
-    "date": "2026-12-13",
+    "conditions": "Chance Light Rain",
+    "date": "2026-12-14",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.983387&lon=-70.632965",
@@ -612,8 +612,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 37
+      "max": 48
     },
-    "text": "Mostly sunny, with a high near 37. South wind 5 to 10 mph."
+    "text": "Patchy fog before 10am, then a chance of rain. Mostly cloudy, with a high near 48. South wind 0 to 10 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
   }
 }
