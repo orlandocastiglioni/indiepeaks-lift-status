@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-14T03:15:59Z",
+  "fetchedAt": "2026-12-14T17:15:09Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 6,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 63.6,
+        "closed": 54.5,
         "hold": 0,
-        "open": 0,
-        "scheduled": 36.3
+        "open": 36.3,
+        "scheduled": 9
       },
-      "scheduled": 4
+      "scheduled": 1
     },
     "status": {
-      "Ballroom Carpet": "scheduled",
-      "Buttercup": "scheduled",
+      "Ballroom Carpet": "open",
+      "Buttercup": "open",
       "Cascade Express": "closed",
-      "Daisy": "scheduled",
-      "Easy Rider": "scheduled",
+      "Daisy": "open",
+      "Easy Rider": "open",
       "Heather": "closed",
       "Hood River Express": "closed",
       "Mt. Hood Express": "closed",
       "Shooting Star Express": "closed",
       "Stadium Express": "closed",
-      "Vista Express": "closed"
+      "Vista Express": "scheduled"
     }
   },
   "ll": [
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797217239307,
-    "opening": 1797213639738,
-    "trails": 1797217240933,
-    "weather": 1797215468361,
-    "webcams": 1797217232680
+    "lifts": 1797267660120,
+    "opening": 1797266753564,
+    "trails": 1797267661543,
+    "weather": 1797263138477,
+    "webcams": 1797267654285
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Light Rain",
+    "conditions": "Mostly Cloudy",
     "date": "2026-12-14",
     "icon": [
-      "basecloud",
-      "icon-rainy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 35
+      "max": 38
     },
-    "text": "Rain before 5am. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. Southwest wind 10 to 14 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
+    "text": "Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. South wind 3 to 12 mph, with gusts as high as 29 mph."
   }
 }
