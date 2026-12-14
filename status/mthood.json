@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-13T18:00:22Z",
+  "fetchedAt": "2026-12-14T00:30:32Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 8,
       "hold": 0,
-      "open": 4,
+      "open": 2,
       "percentage": {
-        "closed": 63.6,
+        "closed": 72.7,
         "hold": 0,
-        "open": 36.3,
-        "scheduled": 0
+        "open": 18.1,
+        "scheduled": 9
       },
-      "scheduled": 0
+      "scheduled": 1
     },
     "status": {
       "Ballroom Carpet": "open",
-      "Buttercup": "open",
+      "Buttercup": "closed",
       "Cascade Express": "closed",
       "Daisy": "open",
-      "Easy Rider": "open",
+      "Easy Rider": "closed",
       "Heather": "closed",
       "Hood River Express": "closed",
       "Mt. Hood Express": "closed",
       "Shooting Star Express": "closed",
       "Stadium Express": "closed",
-      "Vista Express": "closed"
+      "Vista Express": "scheduled"
     }
   },
   "ll": [
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797183941561,
-    "opening": 1797181262714,
-    "trails": 1797183942734,
-    "weather": 1797176776141,
-    "webcams": 1797183935035
+    "lifts": 1797207358643,
+    "opening": 1797205530195,
+    "trails": 1797207359670,
+    "weather": 1797200153211,
+    "webcams": 1797207352009
   },
   "trails": {
     "list": [
@@ -212,7 +212,7 @@
     }
   },
   "weather": {
-    "conditions": "Snow",
+    "conditions": "Rain And Snow",
     "date": "2026-12-13",
     "icon": [
       "basecloud",
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 38
     },
-    "text": "Snow before 10am, then rain and snow between 10am and 2pm, then rain and snow. Cloudy, with a high near 38. South wind 8 to 18 mph, with gusts as high as 46 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible."
+    "text": "Rain and snow. Cloudy, with a high near 38. South wind 8 to 12 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible."
   }
 }
