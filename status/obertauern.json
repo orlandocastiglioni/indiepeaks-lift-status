@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-13T15:15:49Z",
+  "fetchedAt": "2026-12-14T07:30:43Z",
   "href": "https://www.obertauern.com/winter/liftanlagen.html",
   "id": "obertauern",
   "lifts": {
     "stats": {
       "closed": 3,
-      "hold": 1,
+      "hold": 0,
       "open": 22,
       "percentage": {
         "closed": 11.5,
-        "hold": 3.8,
+        "hold": 0,
         "open": 84.6,
-        "scheduled": 0
+        "scheduled": 3.8
       },
-      "scheduled": 0
+      "scheduled": 1
     },
     "status": {
       "Achenrain": "open",
@@ -39,8 +39,8 @@
       "Seekarspitz": "open",
       "Sonnenlift 1": "open",
       "Sonnenlift 3": "closed",
-      "Zehnerkar": "open",
-      "Zentral": "hold",
+      "Zehnerkar": "scheduled",
+      "Zentral": "open",
       "\u00dcbungslift": "open"
     }
   },
@@ -50,9 +50,9 @@
   ],
   "name": "Obertauern",
   "timestamp": {
-    "lifts": 1797174058423,
-    "opening": 1797152453130,
-    "trails": 1797174044963,
+    "lifts": 1797232529955,
+    "opening": 1797195658583,
+    "trails": 1797232516701,
     "weather": 0,
     "webcams": 0
   }
