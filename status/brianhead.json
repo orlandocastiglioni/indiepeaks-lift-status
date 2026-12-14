@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-14T13:15:14Z",
+  "fetchedAt": "2026-12-14T18:30:27Z",
   "href": "https://www.brianhead.com/weather-conditions-webcams/",
   "id": "brianhead",
   "lifts": {
     "stats": {
       "closed": 1,
-      "hold": 0,
-      "open": 7,
+      "hold": 4,
+      "open": 3,
       "percentage": {
         "closed": 12.5,
-        "hold": 0,
-        "open": 87.5,
+        "hold": 50,
+        "open": 37.5,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,11 +18,11 @@
     "status": {
       "Alpen Glow": "open",
       "Blackfoot": "closed",
-      "Giant Steps Express": "open",
-      "Navajo Express": "open",
+      "Giant Steps Express": "hold",
+      "Navajo Express": "hold",
       "Pioneer": "open",
-      "Roulette": "open",
-      "The Dunes": "open",
+      "Roulette": "hold",
+      "The Dunes": "hold",
       "Wildflower": "open"
     }
   },
@@ -32,11 +32,11 @@
   ],
   "name": "Brian Head",
   "timestamp": {
-    "lifts": 1797253265184,
-    "opening": 1797250567206,
-    "trails": 1797253265184,
-    "weather": 1797246960751,
-    "webcams": 1797253249506
+    "lifts": 1797272175481,
+    "opening": 1797270356831,
+    "trails": 1797272175481,
+    "weather": 1797270361942,
+    "webcams": 1797272158488
   },
   "trails": {
     "list": [
@@ -414,11 +414,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
+    "conditions": "Partly Sunny",
     "date": "2026-12-14",
     "icon": [
-      "basecloud",
-      "icon-frosty icon-night"
+      "icon-cloud",
+      "icon-windy icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.692753&lon=-112.848129",
@@ -427,8 +427,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 9
+      "max": 22
     },
-    "text": "Mostly cloudy. Low around 9, with temperatures rising to around 16 overnight. Wind chill values as low as -7. North wind 30 to 35 mph, with gusts as high as 48 mph."
+    "text": "Partly sunny. High near 22, with temperatures falling to around 19 in the afternoon. Wind chill values as low as -4. North northeast wind 15 to 31 mph, with gusts as high as 45 mph."
   }
 }
