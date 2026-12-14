@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-14T00:45:09Z",
+  "fetchedAt": "2026-12-14T03:15:59Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
-      "closed": 11,
+      "closed": 7,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 100,
+        "closed": 63.6,
         "hold": 0,
         "open": 0,
-        "scheduled": 0
+        "scheduled": 36.3
       },
-      "scheduled": 0
+      "scheduled": 4
     },
     "status": {
-      "Ballroom Carpet": "closed",
-      "Buttercup": "closed",
+      "Ballroom Carpet": "scheduled",
+      "Buttercup": "scheduled",
       "Cascade Express": "closed",
-      "Daisy": "closed",
-      "Easy Rider": "closed",
+      "Daisy": "scheduled",
+      "Easy Rider": "scheduled",
       "Heather": "closed",
       "Hood River Express": "closed",
       "Mt. Hood Express": "closed",
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797208257272,
-    "opening": 1797205530195,
-    "trails": 1797208257787,
-    "weather": 1797208257278,
-    "webcams": 1797208253616
+    "lifts": 1797217239307,
+    "opening": 1797213639738,
+    "trails": 1797217240933,
+    "weather": 1797215468361,
+    "webcams": 1797217232680
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Rain And Snow",
-    "date": "2026-12-13",
+    "conditions": "Light Rain",
+    "date": "2026-12-14",
     "icon": [
       "basecloud",
-      "icon-snowy"
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 38
+      "max": 35
     },
-    "text": "Rain before 5pm, then rain and snow. Cloudy, with a high near 38. South wind around 9 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+    "text": "Rain before 5am. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. Southwest wind 10 to 14 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
   }
 }
