@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-13T11:00:14Z",
+  "fetchedAt": "2026-12-14T19:45:48Z",
   "href": "https://www.waterville.com/snow-report-maps",
   "id": "waterville",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 10,
       "hold": 0,
-      "open": 3,
+      "open": 0,
       "percentage": {
-        "closed": 70,
+        "closed": 100,
         "hold": 0,
-        "open": 30,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,12 +18,12 @@
     "status": {
       "Exhibition T-Bar": "closed",
       "Green Peak Triple": "closed",
-      "High Country": "open",
+      "High Country": "closed",
       "Lower Meadows": "closed",
       "Lower Pasture Carpet": "closed",
-      "Northside": "open",
+      "Northside": "closed",
       "Sunny Side": "closed",
-      "Tecumseh Express": "open",
+      "Tecumseh Express": "closed",
       "Upper Pasture Carpet": "closed",
       "Valley Run Quad": "closed"
     }
@@ -34,11 +34,11 @@
   ],
   "name": "Waterville Valley",
   "timestamp": {
-    "lifts": 1797158749436,
-    "opening": 1797156067148,
-    "trails": 1797158749436,
-    "weather": 1797154252247,
-    "webcams": 1797158740563
+    "lifts": 1797276630228,
+    "opening": 1797275731919,
+    "trails": 1797276630228,
+    "weather": 1797270365621,
+    "webcams": 1797276622648
   },
   "trails": {
     "list": [
@@ -95,7 +95,7 @@
       {
         "level": "blue",
         "name": "And Tyler Too",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -120,12 +120,12 @@
       {
         "level": "blue",
         "name": "Grimes Way",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Hassle",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -160,7 +160,7 @@
       {
         "level": "blue",
         "name": "Main Street",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -185,12 +185,12 @@
       {
         "level": "blue",
         "name": "Palmer's Way",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Periphery",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -200,17 +200,17 @@
       {
         "level": "blue",
         "name": "Ruthie's Run",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Scramble",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Sidewinder",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -240,17 +240,17 @@
       {
         "level": "blue",
         "name": "Terry's Trail",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Tippecanoe",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Tree Line",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -265,7 +265,7 @@
       {
         "level": "blue",
         "name": "White Caps",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -325,12 +325,12 @@
       {
         "level": "black",
         "name": "Tommy's World Cup Run",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Upper Sel's Choice",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -370,22 +370,22 @@
       {
         "level": "terrainPark",
         "name": "Palmer's Way Park",
-        "status": "open"
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 50,
+      "closed": 66,
       "hold": 0,
-      "open": 16,
+      "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Partly Cloudy",
-    "date": "2026-12-13",
+    "conditions": "Light Rain Likely",
+    "date": "2026-12-14",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.961613&lon=-71.519989",
@@ -394,8 +394,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 22
+      "max": 47
     },
-    "text": "Partly cloudy, with a low around 22. Wind around 0 mph."
+    "text": "Rain likely. Cloudy, with a high near 47. South wind 5 to 10 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible."
   }
 }
