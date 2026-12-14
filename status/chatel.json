@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-14T08:15:17Z",
+  "fetchedAt": "2026-12-14T08:30:34Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
-      "closed": 27,
+      "closed": 28,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "percentage": {
-        "closed": 71,
+        "closed": 73.6,
         "hold": 0,
-        "open": 0,
-        "scheduled": 28.9
+        "open": 15.7,
+        "scheduled": 10.5
       },
-      "scheduled": 11
+      "scheduled": 4
     },
     "status": {
-      "Tapis de pr\u00e9 la joux": "scheduled",
+      "Tapis de pr\u00e9 la joux": "closed",
       "Tapis super-ch\u00e2tel": "closed",
       "Tc super-ch\u00e2tel": "closed",
       "Tk chalet neuf 1": "closed",
@@ -42,16 +42,16 @@
       "Tk tour de don": "closed",
       "Ts de barbossine": "closed",
       "Ts petit-ch\u00e2tel": "closed",
-      "Tsd chaux des ros\u00e9es": "scheduled",
+      "Tsd chaux des ros\u00e9es": "open",
       "Tsd conche": "closed",
-      "Tsd de cornebois": "scheduled",
-      "Tsd de l'echo alpin": "scheduled",
-      "Tsd de pierre longue": "scheduled",
+      "Tsd de cornebois": "open",
+      "Tsd de l'echo alpin": "open",
+      "Tsd de pierre longue": "open",
       "Tsd de pr\u00e9 la joux": "scheduled",
-      "Tsd des rochassons": "scheduled",
+      "Tsd des rochassons": "open",
       "Tsd du linga": "scheduled",
       "Tsd gabelou": "closed",
-      "Tsd les combes": "scheduled",
+      "Tsd les combes": "open",
       "Tsd morclan": "closed",
       "Tsd portes du soleil": "closed"
     }
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797235254752,
+    "lifts": 1797236135944,
     "opening": 1797234328911,
-    "trails": 1797235254752,
+    "trails": 1797236135943,
     "weather": 0,
-    "webcams": 1797234328911
+    "webcams": 1797236121265
   },
   "trails": {
     "list": [
@@ -386,7 +386,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La casse-noisette superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -398,13 +398,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les rennes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Les rochassons superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -428,7 +428,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les rochassons inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -520,8 +520,8 @@
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 4,
-      "scheduled": 63
+      "open": 8,
+      "scheduled": 59
     }
   }
 }
