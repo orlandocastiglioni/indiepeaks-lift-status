@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-14T08:30:34Z",
+  "fetchedAt": "2026-12-14T08:45:15Z",
   "href": "https://www.orcieres.com/en/live/resort-openings/",
   "id": "orcieres-merlette-1850",
   "lifts": {
-    "reportedAt": "2026-12-14T02:15:00.000Z",
+    "reportedAt": "2026-12-14T02:30:00.000Z",
     "stats": {
       "closed": 12,
       "hold": 0,
-      "open": 13,
+      "open": 15,
       "percentage": {
-        "closed": 48,
+        "closed": 44.4,
         "hold": 0,
-        "open": 52,
+        "open": 55.5,
         "scheduled": 0
       },
       "scheduled": 0
@@ -37,6 +37,8 @@
       "TK SCHUSSEIS 2": "open",
       "TK SNOW PARK": "open",
       "TK TRAIT D' UNION": "closed",
+      "TMX DROUVET 1": "open",
+      "TMX DROUVET 2": "open",
       "TMX ROCHEROUSSE": "open",
       "TS CROZE DES HOMMES": "open",
       "TS DU SOLEIL": "open",
@@ -50,11 +52,11 @@
   ],
   "name": "Orci\u00e8res Merlette 1850",
   "timestamp": {
-    "lifts": 1797236212174,
+    "lifts": 1797237132603,
     "opening": 1797234328929,
-    "trails": 1797236212174,
+    "trails": 1797237132603,
     "weather": 0,
-    "webcams": 1797236121268
+    "webcams": 1797237042049
   },
   "trails": {
     "list": [
@@ -71,10 +73,22 @@
         "status": "open"
       },
       {
+        "grade": "verte",
+        "level": "terrainPark",
+        "name": "SNOW PARK XS",
+        "status": "open"
+      },
+      {
         "grade": "bleue",
         "level": "terrainPark",
         "name": "ZONE BLEUE S MOYEN",
         "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "terrainPark",
+        "name": "BOARDERCROSS XS",
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -137,10 +151,28 @@
         "status": "open"
       },
       {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "SIRENES",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "ROCHASSON",
+        "status": "open"
+      },
+      {
         "grade": "rouge",
         "level": "black",
         "name": "BOARDERCROSS ALIZ\u00c9E BARON",
         "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "FREISSINIERES",
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -283,6 +315,12 @@
       {
         "grade": "bleue",
         "level": "blue",
+        "name": "LE GOULET",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
         "name": "MEZELLE",
         "status": "open"
       },
@@ -407,11 +445,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-14T02:15:00.000Z",
+    "reportedAt": "2026-12-14T02:30:00.000Z",
     "stats": {
       "closed": 34,
       "hold": 0,
-      "open": 24,
+      "open": 30,
       "scheduled": 0
     }
   }
