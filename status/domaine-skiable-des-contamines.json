@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-15T08:30:57Z",
+  "fetchedAt": "2026-12-15T08:45:22Z",
   "href": "https://www.lescontamines.net/ouverture.html",
   "id": "domaine-skiable-des-contamines",
   "lifts": {
     "stats": {
       "closed": 10,
       "hold": 0,
-      "open": 10,
+      "open": 11,
       "percentage": {
         "closed": 40,
         "hold": 0,
-        "open": 40,
-        "scheduled": 20
+        "open": 44,
+        "scheduled": 16
       },
-      "scheduled": 5
+      "scheduled": 4
     },
     "status": {
       "TC DE LA GORGE": "open",
@@ -40,7 +40,7 @@
       "TSD DE NANT ROUGE": "open",
       "TSD DES TIERCES": "closed",
       "TSD DU COL": "open",
-      "TSD OLYMPIQUE": "scheduled"
+      "TSD OLYMPIQUE": "open"
     }
   },
   "ll": [
@@ -49,11 +49,11 @@
   ],
   "name": "Domaine Skiable des Contamines",
   "timestamp": {
-    "lifts": 1797322566481,
+    "lifts": 1797323476933,
     "opening": 1797322555303,
-    "trails": 1797322566480,
+    "trails": 1797323476933,
     "weather": 0,
-    "webcams": 1797322555303
+    "webcams": 1797323465793
   },
   "trails": {
     "list": [
@@ -325,7 +325,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "BELLEVILLE",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -359,10 +359,10 @@
       }
     ],
     "stats": {
-      "closed": 21,
+      "closed": 20,
       "hold": 0,
       "open": 29,
-      "scheduled": 0
+      "scheduled": 1
     }
   }
 }
