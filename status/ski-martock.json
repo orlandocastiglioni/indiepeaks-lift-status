@@ -1,22 +1,27 @@
 {
-  "fetchedAt": "2026-11-17T22:30:10Z",
+  "fetchedAt": "2026-12-15T15:45:44Z",
   "href": "https://www.martock.com/mountain/conditions/",
   "id": "ski-martock",
   "lifts": {
-    "reportedAt": "2026-10-01T16:38:30.000Z",
+    "reportedAt": "2026-12-15T15:24:07.000Z",
     "stats": {
-      "closed": 0,
+      "closed": 4,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Magic Carpet": "closed",
+      "Quad Chair": "closed",
+      "T-Bar": "closed",
+      "T-Bar \u00bd Way Unload": "closed"
+    }
   },
   "ll": [
     -64.17086,
@@ -24,17 +29,96 @@
   ],
   "name": "Ski Martock",
   "timestamp": {
-    "lifts": 1794954323667,
-    "opening": 1794954252618,
-    "trails": 1794954323654,
+    "lifts": 1797348626015,
+    "opening": 1797348619788,
+    "trails": 1797348626017,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1797348619788
   },
   "trails": {
-    "list": {},
-    "reportedAt": "2026-10-01T16:38:30.000Z",
+    "list": [
+      {
+        "grade": "easiest",
+        "level": "green",
+        "name": "Buttermilk",
+        "status": "closed"
+      },
+      {
+        "grade": "easiest",
+        "level": "green",
+        "name": "Ski Bunny Hill",
+        "status": "closed"
+      },
+      {
+        "grade": "easiest",
+        "level": "green",
+        "name": "Snowboard Bunny Hill",
+        "status": "closed"
+      },
+      {
+        "grade": "easiest",
+        "level": "green",
+        "name": "Riglet Park",
+        "status": "closed"
+      },
+      {
+        "grade": "easiest",
+        "level": "green",
+        "name": "Head / Start",
+        "status": "closed"
+      },
+      {
+        "grade": "easiest",
+        "level": "green",
+        "name": "The Bump",
+        "status": "closed"
+      },
+      {
+        "grade": "intermediate",
+        "level": "blue",
+        "name": "Shane\u2019s Solution",
+        "status": "closed"
+      },
+      {
+        "grade": "intermediate",
+        "level": "blue",
+        "name": "Strawberry Jinx",
+        "status": "closed"
+      },
+      {
+        "grade": "intermediate",
+        "level": "blue",
+        "name": "Sundance",
+        "status": "closed"
+      },
+      {
+        "grade": "intermediate",
+        "level": "blue",
+        "name": "Expressway",
+        "status": "closed"
+      },
+      {
+        "grade": "intermediate",
+        "level": "blue",
+        "name": "Upper Glades",
+        "status": "closed"
+      },
+      {
+        "grade": "intermediate",
+        "level": "blue",
+        "name": "Lower Glades",
+        "status": "closed"
+      },
+      {
+        "grade": "freestyle",
+        "level": "terrainPark",
+        "name": "Terrain Park",
+        "status": "closed"
+      }
+    ],
+    "reportedAt": "2026-12-15T15:24:07.000Z",
     "stats": {
-      "closed": 0,
+      "closed": 13,
       "hold": 0,
       "open": 0,
       "scheduled": 0
