@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-14T20:15:46Z",
+  "fetchedAt": "2026-12-15T15:30:14Z",
   "href": "https://www.brianhead.com/weather-conditions-webcams/",
   "id": "brianhead",
   "lifts": {
     "stats": {
-      "closed": 1,
-      "hold": 3,
-      "open": 4,
+      "closed": 0,
+      "hold": 0,
+      "open": 8,
       "percentage": {
-        "closed": 12.5,
-        "hold": 37.5,
-        "open": 50,
+        "closed": 0,
+        "hold": 0,
+        "open": 100,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Alpen Glow": "open",
-      "Blackfoot": "closed",
-      "Giant Steps Express": "hold",
+      "Blackfoot": "open",
+      "Giant Steps Express": "open",
       "Navajo Express": "open",
       "Pioneer": "open",
-      "Roulette": "hold",
-      "The Dunes": "hold",
+      "Roulette": "open",
+      "The Dunes": "open",
       "Wildflower": "open"
     }
   },
@@ -32,11 +32,11 @@
   ],
   "name": "Brian Head",
   "timestamp": {
-    "lifts": 1797278462801,
-    "opening": 1797278453974,
-    "trails": 1797278462801,
-    "weather": 1797278457786,
-    "webcams": 1797278453974
+    "lifts": 1797347736311,
+    "opening": 1797346827593,
+    "trails": 1797347736311,
+    "weather": 1797340548850,
+    "webcams": 1797347718874
   },
   "trails": {
     "list": [
@@ -414,11 +414,11 @@
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-12-14",
+    "conditions": "Sunny",
+    "date": "2026-12-15",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.692753&lon=-112.848129",
@@ -427,8 +427,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 22
+      "max": 33
     },
-    "text": "Partly sunny, with a high near 22. Wind chill values as low as 3. North northeast wind around 18 mph, with gusts as high as 32 mph."
+    "text": "Sunny. High near 33, with temperatures falling to around 26 in the afternoon. Wind chill values as low as 7. North northwest wind 5 to 17 mph."
   }
 }
