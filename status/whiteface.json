@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-15T14:15:37Z",
+  "fetchedAt": "2026-12-15T14:45:17Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
       "closed": 9,
-      "hold": 3,
-      "open": 0,
+      "hold": 2,
+      "open": 1,
       "percentage": {
         "closed": 75,
-        "hold": 25,
-        "open": 0,
+        "hold": 16.6,
+        "open": 8.3,
         "scheduled": 0
       },
       "scheduled": 0
@@ -20,7 +20,7 @@
       "Cloudsplitter Gondola Ride | Winter": "closed",
       "Coyote Carpet": "closed",
       "Cub Carpet": "closed",
-      "Face Lift": "hold",
+      "Face Lift": "open",
       "Falcon Flyer": "closed",
       "Freeway": "closed",
       "Little Whiteface": "closed",
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1797343462775,
+    "lifts": 1797345259233,
     "opening": 1797342363907,
-    "trails": 1797343462775,
+    "trails": 1797345259233,
     "weather": 1797337856256,
-    "webcams": 1797343214604
+    "webcams": 1797345015879
   },
   "trails": {
     "list": [
@@ -322,7 +322,7 @@
       {
         "level": "blue",
         "name": "Summit Express",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -447,7 +447,7 @@
       {
         "level": "blue",
         "name": "Riva Ridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -546,9 +546,9 @@
       }
     ],
     "stats": {
-      "closed": 100,
+      "closed": 98,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "scheduled": 0
     }
   },
