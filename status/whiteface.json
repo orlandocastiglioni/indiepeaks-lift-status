@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-13T21:15:44Z",
+  "fetchedAt": "2026-12-15T14:15:37Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
-      "closed": 12,
-      "hold": 0,
+      "closed": 9,
+      "hold": 3,
       "open": 0,
       "percentage": {
-        "closed": 100,
-        "hold": 0,
+        "closed": 75,
+        "hold": 25,
         "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Cloudsplitter Gondola": "closed",
+      "Cloudsplitter Gondola": "hold",
       "Cloudsplitter Gondola Ride | Winter": "closed",
       "Coyote Carpet": "closed",
       "Cub Carpet": "closed",
-      "Face Lift": "closed",
+      "Face Lift": "hold",
       "Falcon Flyer": "closed",
       "Freeway": "closed",
       "Little Whiteface": "closed",
       "Lookout Mountain": "closed",
-      "Summit Quad": "closed",
+      "Summit Quad": "hold",
       "The Notch": "closed",
       "Warhorse": "closed"
     }
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1797195895374,
-    "opening": 1797193848056,
-    "trails": 1797195895374,
-    "weather": 1797195657679,
-    "webcams": 1797195649200
+    "lifts": 1797343462775,
+    "opening": 1797342363907,
+    "trails": 1797343462775,
+    "weather": 1797337856256,
+    "webcams": 1797343214604
   },
   "trails": {
     "list": [
@@ -553,11 +553,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-13",
+    "conditions": "Mostly Cloudy then Chance Light Rain",
+    "date": "2026-12-15",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.356506&lon=-73.870613",
@@ -566,8 +566,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 46
+      "max": 59
     },
-    "text": "Mostly cloudy, with a high near 46. Southwest wind around 10 mph, with gusts as high as 22 mph."
+    "text": "A chance of rain after 2pm. Mostly cloudy. High near 59, with temperatures falling to around 49 in the afternoon. Southwest wind 8 to 16 mph, with gusts as high as 43 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
   }
 }
