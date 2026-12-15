@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-14T19:45:48Z",
+  "fetchedAt": "2026-12-15T12:30:44Z",
   "href": "https://www.cannonmt.com/trails-lifts",
   "id": "cannon",
   "lifts": {
     "stats": {
-      "closed": 7,
-      "hold": 1,
-      "open": 1,
+      "closed": 9,
+      "hold": 0,
+      "open": 0,
       "percentage": {
-        "closed": 77.7,
-        "hold": 11.1,
-        "open": 11.1,
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Brookside Triple": "closed",
-      "Cannonball Quad Chair": "hold",
+      "Cannonball Quad Chair": "closed",
       "Eagle Cliff Triple Chair": "closed",
       "Huckerbrook Handle Tow": "closed",
       "Mittersill Double": "closed",
-      "Peabody Express Quad": "open",
+      "Peabody Express Quad": "closed",
       "Tuckerbrook Quad": "closed",
       "Valar T-Bar": "closed",
       "Zoomer Triple": "closed"
@@ -33,11 +33,11 @@
   ],
   "name": "Cannon",
   "timestamp": {
-    "lifts": 1797276634824,
-    "opening": 1797274831277,
-    "trails": 1797276634824,
-    "weather": 1797270363359,
-    "webcams": 1797276622642
+    "lifts": 1797336931846,
+    "opening": 1797334267012,
+    "trails": 1797336931846,
+    "weather": 1797332471866,
+    "webcams": 1797336919311
   },
   "trails": {
     "list": [
@@ -64,12 +64,12 @@
       {
         "level": "blue",
         "name": "TRAMWAY",
-        "status": "hold"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "UPPER CANNON",
-        "status": "hold"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -159,7 +159,7 @@
       {
         "level": "black",
         "name": "BYPASS",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -169,7 +169,7 @@
       {
         "level": "blue",
         "name": "EASY LINK",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -184,12 +184,12 @@
       {
         "level": "blue",
         "name": "UPPER GREMLIN",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "LOWER GREMLIN",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -209,7 +209,7 @@
       {
         "level": "blue",
         "name": "MIDDLE CANNON",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -553,15 +553,15 @@
       }
     ],
     "stats": {
-      "closed": 95,
-      "hold": 2,
-      "open": 5,
+      "closed": 102,
+      "hold": 0,
+      "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Light Rain Likely",
-    "date": "2026-12-14",
+    "conditions": "Chance Light Rain",
+    "date": "2026-12-15",
     "icon": [
       "basecloud",
       "icon-rainy"
@@ -573,8 +573,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 46
+      "max": 54
     },
-    "text": "Rain likely. Cloudy, with a high near 46. South wind 20 to 30 mph, with gusts as high as 50 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "A chance of rain. Cloudy. High near 54, with temperatures falling to around 47 in the afternoon. Southwest wind 15 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 50%. New rainfall amounts between a quarter and half of an inch possible."
   }
 }
