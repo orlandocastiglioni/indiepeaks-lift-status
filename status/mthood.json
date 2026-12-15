@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T00:45:14Z",
+  "fetchedAt": "2026-12-15T17:15:51Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
         "closed": 63.6,
         "hold": 0,
-        "open": 0,
-        "scheduled": 36.3
+        "open": 27.2,
+        "scheduled": 9
       },
-      "scheduled": 4
+      "scheduled": 1
     },
     "status": {
-      "Ballroom Carpet": "scheduled",
-      "Buttercup": "scheduled",
+      "Ballroom Carpet": "open",
+      "Buttercup": "open",
       "Cascade Express": "closed",
-      "Daisy": "scheduled",
+      "Daisy": "open",
       "Easy Rider": "scheduled",
       "Heather": "closed",
       "Hood River Express": "closed",
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797294665112,
-    "opening": 1797291065885,
-    "trails": 1797294666210,
-    "weather": 1797294665065,
-    "webcams": 1797294658683
+    "lifts": 1797354030760,
+    "opening": 1797352252720,
+    "trails": 1797354032061,
+    "weather": 1797350457647,
+    "webcams": 1797354024333
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-14",
+    "conditions": "Snow Showers Likely then Partly Sunny",
+    "date": "2026-12-15",
     "icon": [
       "icon-cloud",
-      "icon-sunny"
+      "icon-windy icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 38
+      "max": 28
     },
-    "text": "Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. South wind around 6 mph, with gusts as high as 18 mph."
+    "text": "Snow showers likely before 9am. Partly sunny. High near 28, with temperatures falling to around 24 in the afternoon. West southwest wind 2 to 24 mph, with gusts as high as 52 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible."
   }
 }
