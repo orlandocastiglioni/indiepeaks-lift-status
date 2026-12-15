@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-15T14:45:17Z",
+  "fetchedAt": "2026-12-15T15:00:17Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
       "closed": 9,
-      "hold": 2,
-      "open": 1,
+      "hold": 1,
+      "open": 2,
       "percentage": {
         "closed": 75,
-        "hold": 16.6,
-        "open": 8.3,
+        "hold": 8.3,
+        "open": 16.6,
         "scheduled": 0
       },
       "scheduled": 0
@@ -25,7 +25,7 @@
       "Freeway": "closed",
       "Little Whiteface": "closed",
       "Lookout Mountain": "closed",
-      "Summit Quad": "hold",
+      "Summit Quad": "open",
       "The Notch": "closed",
       "Warhorse": "closed"
     }
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1797345259233,
+    "lifts": 1797346173700,
     "opening": 1797342363907,
-    "trails": 1797345259233,
-    "weather": 1797337856256,
-    "webcams": 1797345015879
+    "trails": 1797346173700,
+    "weather": 1797345934042,
+    "webcams": 1797345926276
   },
   "trails": {
     "list": [
@@ -417,7 +417,7 @@
       {
         "level": "blue",
         "name": "Ilmar\u2019s Alley",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -442,7 +442,7 @@
       {
         "level": "blue",
         "name": "Paron\u2019s Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -452,7 +452,7 @@
       {
         "level": "blue",
         "name": "The Follies",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -546,9 +546,9 @@
       }
     ],
     "stats": {
-      "closed": 98,
+      "closed": 95,
       "hold": 0,
-      "open": 2,
+      "open": 5,
       "scheduled": 0
     }
   },
