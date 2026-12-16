@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T18:30:37Z",
+  "fetchedAt": "2026-12-16T19:30:29Z",
   "href": "https://www.skiblackjack.ca/",
   "id": "black-jack",
   "ll": [
@@ -9,12 +9,15 @@
   "name": "Black Jack Cross Country Ski Club",
   "timestamp": {
     "lifts": 0,
-    "opening": 1797442256758,
-    "trails": 1797444947383,
+    "opening": 1797446740553,
+    "trails": 1797448549629,
     "weather": 0,
-    "webcams": 1797444919431
+    "webcams": 1797448522636
   },
   "trails": {
+    "hazards": {
+      "Loggers": true
+    },
     "list": [
       {
         "level": "blue",
@@ -59,7 +62,7 @@
       {
         "level": "blue",
         "name": "Hemlock",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -94,7 +97,7 @@
       {
         "level": "green",
         "name": "Gibbard's",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -109,7 +112,7 @@
       {
         "level": "blue",
         "name": "Tim's Trail",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -119,7 +122,7 @@
       {
         "level": "blue",
         "name": "Boomer",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -139,12 +142,12 @@
       {
         "level": "green",
         "name": "Roger's Route (Aqueduct)",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Loggers",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -154,7 +157,7 @@
       {
         "level": "blue",
         "name": "Fisher's Loop",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -237,11 +240,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-16T17:52:03.000Z",
+    "reportedAt": "2026-12-16T18:48:38.000Z",
     "stats": {
-      "closed": 32,
-      "hold": 0,
-      "open": 12,
+      "closed": 25,
+      "hold": 1,
+      "open": 18,
       "scheduled": 0
     }
   }
