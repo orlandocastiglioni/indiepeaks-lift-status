@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-16T16:00:59Z",
+  "fetchedAt": "2026-12-16T16:15:22Z",
   "href": "https://www.lescontamines.net/ouverture.html",
   "id": "domaine-skiable-des-contamines",
   "lifts": {
     "stats": {
       "closed": 6,
       "hold": 0,
-      "open": 1,
+      "open": 0,
       "percentage": {
         "closed": 24,
         "hold": 0,
-        "open": 4,
-        "scheduled": 72
+        "open": 0,
+        "scheduled": 76
       },
-      "scheduled": 18
+      "scheduled": 19
     },
     "status": {
       "TC DE LA GORGE": "scheduled",
       "TC DE LA RUELLE": "scheduled",
-      "TC DE MONTJOIE LAY": "open",
+      "TC DE MONTJOIE LAY": "scheduled",
       "TC DU SIGNAL": "scheduled",
       "TELEBABY": "closed",
       "TK DE LA GREVETTAZ": "closed",
@@ -49,11 +49,11 @@
   ],
   "name": "Domaine Skiable des Contamines",
   "timestamp": {
-    "lifts": 1797435933779,
+    "lifts": 1797436865152,
     "opening": 1797434139567,
-    "trails": 1797435933779,
+    "trails": 1797436865152,
     "weather": 0,
-    "webcams": 1797435921171
+    "webcams": 1797436861672
   },
   "trails": {
     "list": [
@@ -115,13 +115,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "CHON LAY",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "CHON GORGE",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "noire",
@@ -359,10 +359,10 @@
       }
     ],
     "stats": {
-      "closed": 15,
+      "closed": 13,
       "hold": 0,
       "open": 35,
-      "scheduled": 0
+      "scheduled": 2
     }
   }
 }
