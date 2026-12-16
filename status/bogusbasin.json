@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-15T16:30:44Z",
+  "fetchedAt": "2026-12-16T17:00:53Z",
   "href": "https://bogusbasin.org/your-mountain/trails-grooming/",
   "id": "bogusbasin",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 5,
       "hold": 0,
-      "open": 6,
+      "open": 5,
       "percentage": {
-        "closed": 40,
+        "closed": 50,
         "hold": 0,
-        "open": 60,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
@@ -21,7 +21,7 @@
       "Deer Point Express": "open",
       "Discovery Carpet": "open",
       "Easy Rider Carpet": "open",
-      "Explorer Carpet": "open",
+      "Explorer Carpet": "closed",
       "Morning Star Express": "open",
       "Pine Creek Express": "closed",
       "Showcase Chair": "closed",
@@ -34,11 +34,11 @@
   ],
   "name": "Bogus Basin",
   "timestamp": {
-    "lifts": 1797351324747,
-    "opening": 1797350451304,
-    "trails": 1797351324747,
-    "weather": 1797348625875,
-    "webcams": 1797351312077
+    "lifts": 1797439535653,
+    "opening": 1797438643702,
+    "trails": 1797439535653,
+    "weather": 1797435929327,
+    "webcams": 1797439524508
   },
   "trails": {
     "list": [
@@ -511,11 +511,11 @@
     }
   },
   "weather": {
-    "conditions": "Snow Showers",
-    "date": "2026-12-15",
+    "conditions": "Sunny",
+    "date": "2026-12-16",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.764&lon=-116.104",
@@ -524,8 +524,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 27
+      "max": 30
     },
-    "text": "Snow showers before 1pm. Partly sunny. High near 27, with temperatures falling to around 21 in the afternoon. West northwest wind 16 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible."
+    "text": "Sunny, with a high near 30. East southeast wind 8 to 14 mph."
   }
 }
