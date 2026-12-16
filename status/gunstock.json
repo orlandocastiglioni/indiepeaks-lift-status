@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T17:00:28Z",
+  "fetchedAt": "2026-12-16T15:00:59Z",
   "href": "https://www.gunstock.com/winter/snow-report/",
   "id": "gunstock",
   "lifts": {
@@ -32,11 +32,11 @@
   ],
   "name": "Gunstock",
   "timestamp": {
-    "lifts": 1796402749703,
-    "opening": 1796401811325,
-    "trails": 1796402749703,
-    "weather": 1796399144579,
-    "webcams": 1796402741793
+    "lifts": 1797432325187,
+    "opening": 1797430515316,
+    "trails": 1797432325187,
+    "weather": 1797427873197,
+    "webcams": 1797432317657
   },
   "trails": {
     "list": [
@@ -182,6 +182,11 @@
       },
       {
         "level": "blue",
+        "name": "Trigger Chute",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
         "name": "Upper Gunsmoke",
         "status": "closed"
       },
@@ -312,23 +317,28 @@
       },
       {
         "level": "terrainPark",
+        "name": "Park Chute",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
         "name": "Sidearm",
         "status": "closed"
       }
     ],
     "stats": {
-      "closed": 55,
+      "closed": 57,
       "hold": 0,
       "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-04",
+    "conditions": "Chance Light Rain then Areas Of Fog",
+    "date": "2026-12-16",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.551796&lon=-71.360092",
@@ -337,8 +347,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 48
+      "max": 49
     },
-    "text": "Mostly cloudy. High near 48, with temperatures falling to around 39 in the afternoon. West wind 0 to 5 mph."
+    "text": "A chance of rain before 10am, then rain and patchy fog between 10am and 4pm, then areas of fog and rain and snow between 4pm and 5pm, then areas of fog and rain and snow. Cloudy. High near 49, with temperatures falling to around 32 in the afternoon. Northwest wind 5 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible."
   }
 }
