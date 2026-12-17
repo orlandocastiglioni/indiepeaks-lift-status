@@ -1,24 +1,45 @@
 {
-  "fetchedAt": "2026-12-17T12:30:27Z",
+  "fetchedAt": "2026-12-17T16:30:24Z",
   "href": "https://www.les7laux.com/hiver/",
   "id": "les-7-laux",
   "lifts": {
     "reportedAt": "2026-12-17T12:01:00.000Z",
     "stats": {
-      "closed": 0,
+      "closed": 18,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 81.8,
+        "hold": 0,
+        "open": 18.1,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {},
-    "suppressed": "offseason",
-    "suppressedDate": "2026-12-17T12:01:00.000Z"
+    "status": {
+      "TK Ardoisi\u00e8re": "closed",
+      "TK Blanchons": "closed",
+      "TK Ecureuil": "closed",
+      "TK Lac": "closed",
+      "TK Loups": "closed",
+      "TK Marcassins": "closed",
+      "TK Marmottons": "closed",
+      "TK P'tits Loups": "closed",
+      "TK Piscine": "closed",
+      "TK Plan": "closed",
+      "TK Soleil": "closed",
+      "TK T\u00e9tras": "closed",
+      "TSD Aigle": "closed",
+      "TSD Bouquetins": "closed",
+      "TSD Chamois": "closed",
+      "TSD Gypa\u00e8te": "open",
+      "TSD Oursi\u00e8re": "open",
+      "TSDC Grand Cerf": "open",
+      "TSF Eterlou": "open",
+      "TSF Lac": "closed",
+      "TSF Pincerie": "closed",
+      "Tapis Pleynet": "closed"
+    }
   },
   "ll": [
     5.9945,
@@ -26,22 +47,433 @@
   ],
   "name": "Les 7 Laux",
   "timestamp": {
-    "lifts": 1797509733372,
-    "opening": 1797508840029,
-    "trails": 1797509733372,
+    "lifts": 1797524137356,
+    "opening": 1797521451523,
+    "trails": 1797524137355,
     "weather": 0,
-    "webcams": 1797509720549
+    "webcams": 1797524123932
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Wiz luge (Pleynet)",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Domaine nordique de Beldina - Prapoutel",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Myrtillette (2.2 km)",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "La carabistouille (4.3 km)",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Pr\u00e9 de l'arc (5 km)",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Beldina (6 km)",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Combe de B\u00e9dina",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Faucons",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Lagop\u00e8de",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Le Pas du Chien",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Noisette",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Plagnes",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Variante",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Parcours de la taupe",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Parcours de l'\u00e9cureuil",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Blanchons",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Chanterelle Pipay",
+        "status": "open"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Marcassins",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Charbonni\u00e8re",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "La Biche",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Mataru inf\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Mataru sup\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Balcon",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Chanterelle Pleynet verte",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Oursons",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Coulemelle inf\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Coulemelle sup\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Cr\u00eat Granier",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Oursi\u00e8re",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Plan du Pra inf\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Ros\u00e9e des pr\u00e9s",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Chanterelle Pleynet rouge",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Oursi\u00e8re inf\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Oursi\u00e8re sup\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Plan du Pra sup\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Roche noire",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "L'\u00e9v\u00eaque",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Plan du Pra",
+        "status": "open"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Vallons du Pra",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Chanterelle Prapoutel",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "P'tits Loups",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Plan",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "Souchette inf\u00e9rieure",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Cabris",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "C\u00e8pe",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Girolle inf\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Russule",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Souchette sup\u00e9rieure",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Ardoisi\u00e8re",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Armillaire inf\u00e9rieure",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Armillaire sup\u00e9rieure",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Bolet",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Chamois inf\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Chamois Sup\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Clapierre inf\u00e9rieure",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Clapierre sup\u00e9rieure",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Girolle sup\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Jas du li\u00e8vre",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Lac",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "Pouta inf\u00e9rieure",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "B\u00e9dina",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Jasse",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Pouta sup\u00e9rieure",
+        "status": "open"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "Rhodos",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "terrainPark",
+        "name": "Ligne Snowpark Verte",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "terrainPark",
+        "name": "Ligne Snowpark Bleue",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "terrainPark",
+        "name": "Ligne Snowpark Rouge",
+        "status": "closed"
+      },
+      {
+        "name": "Boardercross",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "Voie Blanche (3.5 km)",
+        "status": "closed"
+      }
+    ],
     "reportedAt": "2026-12-17T12:01:00.000Z",
     "stats": {
-      "closed": 0,
+      "closed": 50,
       "hold": 0,
-      "open": 0,
+      "open": 19,
       "scheduled": 0
-    },
-    "suppressed": "offseason",
-    "suppressedDate": "2026-12-17T12:01:00.000Z"
+    }
   }
 }
