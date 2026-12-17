@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-17T18:15:59Z",
+  "fetchedAt": "2026-12-17T20:00:04Z",
   "href": "https://www.nordicvalley.ski/nordic-valley-weather-conditions-webcams/",
   "id": "nordic-valley",
   "lifts": {
     "stats": {
       "closed": 1,
-      "hold": 1,
-      "open": 2,
+      "hold": 0,
+      "open": 3,
       "percentage": {
         "closed": 25,
-        "hold": 25,
-        "open": 50,
+        "hold": 0,
+        "open": 75,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Apollo": "open",
       "Bridger": "closed",
       "Cub": "open",
-      "Nordic Express": "hold"
+      "Nordic Express": "open"
     }
   },
   "ll": [
@@ -28,11 +28,11 @@
   ],
   "name": "Nordic Valley Ski Resort",
   "timestamp": {
-    "lifts": 1797530425408,
-    "opening": 1797529559518,
-    "trails": 1797530425408,
+    "lifts": 1797536773072,
+    "opening": 1797534053368,
+    "trails": 1797536773072,
     "weather": 0,
-    "webcams": 1797530410599
+    "webcams": 1797536755852
   },
   "trails": {
     "list": [
@@ -139,27 +139,27 @@
       {
         "level": "green",
         "name": "Lolly Lolly Lolly",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Bifrost",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Viking Highway",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Wasatch",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Hiccup",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -179,12 +179,12 @@
       {
         "level": "blue",
         "name": "Valkyrie",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Nimby",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -194,7 +194,7 @@
       {
         "level": "black",
         "name": "Righty Tighty",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -209,7 +209,7 @@
       {
         "level": "black",
         "name": "Flying Squirrel",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -219,7 +219,7 @@
       {
         "level": "black",
         "name": "My Backyard",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -239,13 +239,13 @@
       {
         "level": "doubleBlack",
         "name": "Show Me",
-        "status": "closed"
+        "status": "open"
       }
     ],
     "stats": {
-      "closed": 35,
+      "closed": 24,
       "hold": 0,
-      "open": 6,
+      "open": 17,
       "scheduled": 0
     }
   }
