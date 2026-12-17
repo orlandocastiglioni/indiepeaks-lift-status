@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T17:00:07Z",
+  "fetchedAt": "2026-12-17T17:30:32Z",
   "href": "https://www.powderhorn.com/conditions/",
   "id": "powderhorn",
   "lifts": {
@@ -29,14 +29,19 @@
   ],
   "name": "Powderhorn",
   "timestamp": {
-    "lifts": 1797525936503,
+    "lifts": 1797527758988,
     "opening": 1797525915764,
-    "trails": 1797525936503,
+    "trails": 1797527758988,
     "weather": 0,
-    "webcams": 1797525915764
+    "webcams": 1797526816327
   },
   "trails": {
     "list": [
+      {
+        "level": "green",
+        "name": "Far Side",
+        "status": "closed"
+      },
       {
         "level": "green",
         "name": "Lower Peacemaker",
@@ -45,7 +50,7 @@
       {
         "level": "green",
         "name": "E\u2013Z",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -54,12 +59,17 @@
       },
       {
         "level": "green",
-        "name": "Lower Dude",
+        "name": "Stagecoach",
         "status": "closed"
       },
       {
         "level": "green",
-        "name": "Stagecoach",
+        "name": "Lower Dude",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Bottom's Up",
         "status": "closed"
       },
       {
@@ -79,11 +89,6 @@
       },
       {
         "level": "green",
-        "name": "Bottom's Up",
-        "status": "closed"
-      },
-      {
-        "level": "green",
         "name": "Boardwalk",
         "status": "closed"
       },
@@ -93,14 +98,14 @@
         "status": "closed"
       },
       {
-        "level": "green",
-        "name": "Lower Peace Park",
-        "status": "open"
-      },
-      {
         "level": "blue",
         "name": "Upper Peace Park",
         "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Lower Peace Park",
+        "status": "open"
       },
       {
         "level": "black",
@@ -319,9 +324,9 @@
       }
     ],
     "stats": {
-      "closed": 53,
+      "closed": 52,
       "hold": 0,
-      "open": 3,
+      "open": 5,
       "scheduled": 0
     }
   }
