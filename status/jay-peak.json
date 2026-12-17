@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-16T22:15:17Z",
+  "fetchedAt": "2026-12-17T15:45:37Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 7,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 77.7,
         "hold": 0,
-        "open": 0,
+        "open": 22.2,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Aerial Tram": "closed",
-      "Bonaventure Quad": "closed",
+      "Bonaventure Quad": "open",
       "Flyer Quad": "closed",
-      "Jet Triple": "closed",
+      "Jet Triple": "open",
       "Metro Quad": "closed",
       "Stateside Carpet": "closed",
       "Taxi Quad": "closed",
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1797458459528,
-    "opening": 1797458452046,
-    "trails": 1797458459528,
-    "weather": 1797458458007,
-    "webcams": 1797458452046
+    "lifts": 1797521456805,
+    "opening": 1797521451523,
+    "trails": 1797521456804,
+    "weather": 1797520577687,
+    "webcams": 1797521451523
   },
   "trails": {
     "list": [
@@ -525,11 +525,11 @@
     }
   },
   "weather": {
-    "conditions": "Heavy Snow",
-    "date": "2026-12-16",
+    "conditions": "Sunny",
+    "date": "2026-12-17",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 33
+      "max": 24
     },
-    "text": "Snow. Cloudy. High near 33, with temperatures falling to around 25 in the afternoon. Northwest wind 14 to 22 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible."
+    "text": "Sunny, with a high near 24. Southwest wind 1 to 5 mph."
   }
 }
