@@ -1,21 +1,32 @@
 {
-  "fetchedAt": "2026-12-17T07:45:51Z",
+  "fetchedAt": "2026-12-17T08:00:06Z",
   "href": "https://www.glencoemountain.co.uk/snow-report/",
   "id": "glencoe",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 9,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 90,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 10
       },
-      "scheduled": 0
+      "scheduled": 1
     },
-    "status": {}
+    "status": {
+      "Access Chairlift": "scheduled",
+      "Cliffhanger Chairlift": "closed",
+      "Coire Pollach Tow": "closed",
+      "Dry Slope Magic Carpet": "closed",
+      "Main Basin T-Bar Tow": "closed",
+      "Plateau Poma": "closed",
+      "Rannoch Button Tow": "closed",
+      "Rannoch Chairlift": "closed",
+      "Sledging Magic Carpet": "closed",
+      "The Wall T-Bar": "closed"
+    }
   },
   "ll": [
     -4.8253,
@@ -23,16 +34,121 @@
   ],
   "name": "Glencoe Mountain",
   "timestamp": {
-    "lifts": 1797492667953,
+    "lifts": 1797493571113,
     "opening": 1797490833021,
-    "trails": 1797492667953,
+    "trails": 1797493571112,
     "weather": 0,
-    "webcams": 1797492654985
+    "webcams": 1797493555609
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Plateau Run",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "The Low Road",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Access Return",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Mugs Alley",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Bunny Run",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "The High Road",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Thrombosis",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Canyon",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "The Wall",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Wall Crossover",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Etive Glades",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Happy Valley",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Main Basin",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Rannoch Glades",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Spring Run",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Fly Paper",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Beginners Run",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Rankins Return",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Coire Pollach Run",
+        "status": "closed"
+      },
+      {
+        "name": "Sledging Area",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Old Mugs Alley",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 21,
       "hold": 0,
       "open": 0,
       "scheduled": 0
