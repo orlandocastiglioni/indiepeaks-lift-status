@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-17T11:30:07Z",
+  "fetchedAt": "2026-12-17T14:00:22Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
       "closed": 9,
-      "hold": 3,
-      "open": 0,
+      "hold": 2,
+      "open": 1,
       "percentage": {
         "closed": 75,
-        "hold": 25,
-        "open": 0,
+        "hold": 16.6,
+        "open": 8.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Cloudsplitter Gondola": "hold",
-      "Cloudsplitter Gondola Ride | Winter": "hold",
+      "Cloudsplitter Gondola Ride | Winter": "open",
       "Coyote Carpet": "closed",
       "Cub Carpet": "closed",
       "Face Lift": "hold",
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1797506360381,
-    "opening": 1797504356132,
-    "trails": 1797506360381,
-    "weather": 1797501697681,
-    "webcams": 1797506127630
+    "lifts": 1797515374583,
+    "opening": 1797513383548,
+    "trails": 1797515374582,
+    "weather": 1797509727274,
+    "webcams": 1797515125711
   },
   "trails": {
     "list": [
@@ -553,11 +553,11 @@
     }
   },
   "weather": {
-    "conditions": "Partly Cloudy",
+    "conditions": "Sunny",
     "date": "2026-12-17",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.356506&lon=-73.870613",
@@ -566,8 +566,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 17
+      "max": 33
     },
-    "text": "Partly cloudy, with a low around 17. West wind 9 to 14 mph, with gusts as high as 37 mph."
+    "text": "Sunny, with a high near 33. Southwest wind 1 to 6 mph."
   }
 }
