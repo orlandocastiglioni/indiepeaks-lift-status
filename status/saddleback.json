@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-16T21:15:22Z",
+  "fetchedAt": "2026-12-17T12:15:09Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 0,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 16.6,
+        "closed": 0,
         "hold": 0,
         "open": 0,
-        "scheduled": 83.3
+        "scheduled": 100
       },
-      "scheduled": 5
+      "scheduled": 6
     },
     "status": {
       "Cupsuptic": "scheduled",
-      "Kennebago": "closed",
+      "Kennebago": "scheduled",
       "Molly Chunkamunk": "scheduled",
       "Rangeley": "scheduled",
       "Sandy": "scheduled",
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1797454843371,
-    "opening": 1797454828214,
-    "trails": 1797454843360,
-    "weather": 1797454844423,
-    "webcams": 1797454828214
+    "lifts": 1797508854399,
+    "opening": 1797508840031,
+    "trails": 1797508854408,
+    "weather": 1797501675558,
+    "webcams": 1797508840031
   },
   "trails": {
     "list": [
@@ -296,12 +296,12 @@
       {
         "level": "blue",
         "name": "Mickey Finn",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Tri Color",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -592,18 +592,18 @@
       }
     ],
     "stats": {
-      "closed": 3,
+      "closed": 1,
       "hold": 0,
-      "open": 7,
+      "open": 9,
       "scheduled": 101
     }
   },
   "weather": {
-    "conditions": "Rain And Snow",
-    "date": "2026-12-16",
+    "conditions": "Partly Cloudy",
+    "date": "2026-12-17",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.983387&lon=-70.632965",
@@ -612,8 +612,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 40
+      "max": 17
     },
-    "text": "Rain and snow. Cloudy. High near 40, with temperatures falling to around 33 in the afternoon. North wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible."
+    "text": "Partly cloudy, with a low around 17. West wind around 15 mph, with gusts as high as 30 mph."
   }
 }
