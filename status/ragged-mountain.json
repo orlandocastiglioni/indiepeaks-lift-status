@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-13T23:45:23Z",
+  "fetchedAt": "2026-12-18T12:45:02Z",
   "href": "https://www.raggedmountainresort.com/mountain-report-cams/",
   "id": "ragged-mountain",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 5,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 100,
+        "closed": 83.3,
         "hold": 0,
-        "open": 0,
+        "open": 16.6,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,7 +18,7 @@
     "status": {
       "Barnyard Triple": "closed",
       "Meadows Carpet": "closed",
-      "Spear Mountain Express": "closed",
+      "Spear Mountain Express": "open",
       "Summit Six Express": "closed",
       "Uphill Route": "closed",
       "Wanna Be Wild Carpet": "closed"
@@ -30,23 +30,23 @@
   ],
   "name": "Ragged Mountain",
   "timestamp": {
-    "lifts": 1797204624131,
-    "opening": 1797201055300,
-    "trails": 1797204624131,
-    "weather": 1797197458098,
-    "webcams": 1797204609388
+    "lifts": 1797597050105,
+    "opening": 1797597035524,
+    "trails": 1797597050105,
+    "weather": 1797596112181,
+    "webcams": 1797597035524
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Blueberry Patch",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Lower Chute",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -61,7 +61,7 @@
       {
         "level": "green",
         "name": "Ragged Andy",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -76,12 +76,12 @@
       {
         "level": "green",
         "name": "Upper Chute",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Village Green",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -330,15 +330,15 @@
       }
     ],
     "stats": {
-      "closed": 58,
+      "closed": 53,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-12-13",
+    "conditions": "Mostly Sunny",
+    "date": "2026-12-18",
     "icon": [
       "icon-cloud",
       "icon-sunny"
@@ -350,8 +350,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 44
+      "max": 39
     },
-    "text": "Partly sunny, with a high near 44. South wind 0 to 5 mph."
+    "text": "Mostly sunny, with a high near 39. West wind 0 to 5 mph."
   }
 }
