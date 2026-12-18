@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-18T15:45:07Z",
+  "fetchedAt": "2026-12-18T16:00:40Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 5,
       "hold": 0,
-      "open": 6,
+      "open": 0,
       "percentage": {
         "closed": 13.1,
         "hold": 0,
-        "open": 15.7,
-        "scheduled": 71
+        "open": 0,
+        "scheduled": 86.8
       },
-      "scheduled": 27
+      "scheduled": 33
     },
     "status": {
-      "Tapis de pr\u00e9 la joux": "open",
+      "Tapis de pr\u00e9 la joux": "scheduled",
       "Tapis super-ch\u00e2tel": "scheduled",
       "Tc super-ch\u00e2tel": "scheduled",
       "Tk chalet neuf 1": "scheduled",
@@ -34,7 +34,7 @@
       "Tk des poussins": "scheduled",
       "Tk du douanier": "scheduled",
       "Tk du lac": "scheduled",
-      "Tk du queyset": "open",
+      "Tk du queyset": "scheduled",
       "Tk du rubis": "closed",
       "Tk du stade": "closed",
       "Tk onnaz": "scheduled",
@@ -45,13 +45,13 @@
       "Tsd chaux des ros\u00e9es": "scheduled",
       "Tsd conche": "scheduled",
       "Tsd de cornebois": "scheduled",
-      "Tsd de l'echo alpin": "open",
-      "Tsd de pierre longue": "open",
+      "Tsd de l'echo alpin": "scheduled",
+      "Tsd de pierre longue": "scheduled",
       "Tsd de pr\u00e9 la joux": "scheduled",
-      "Tsd des rochassons": "open",
+      "Tsd des rochassons": "scheduled",
       "Tsd du linga": "scheduled",
       "Tsd gabelou": "scheduled",
-      "Tsd les combes": "open",
+      "Tsd les combes": "scheduled",
       "Tsd morclan": "scheduled",
       "Tsd portes du soleil": "scheduled"
     }
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797607871108,
-    "opening": 1797604263268,
-    "trails": 1797607871108,
+    "lifts": 1797608731148,
+    "opening": 1797608716943,
+    "trails": 1797608731148,
     "weather": 0,
-    "webcams": 1797607856373
+    "webcams": 1797608716943
   },
   "trails": {
     "list": [
@@ -224,7 +224,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La leiche",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -236,7 +236,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Le linga superieure",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -260,7 +260,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Le linga intermediaire",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -272,7 +272,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Le stade de la forgne",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -510,7 +510,7 @@
       },
       {
         "name": "La serpentine",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "name": "Happy valley",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 56,
+      "closed": 60,
       "hold": 0,
-      "open": 20,
-      "scheduled": 0
+      "open": 15,
+      "scheduled": 1
     }
   }
 }

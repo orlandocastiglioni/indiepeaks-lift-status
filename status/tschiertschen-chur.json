@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-17T17:45:51Z",
+  "fetchedAt": "2026-12-18T16:00:40Z",
   "href": "https://www.siscontrol.ch/report/tschiertschen",
   "id": "tschiertschen-chur",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "percentage": {
         "closed": 16.6,
         "hold": 0,
-        "open": 0,
-        "scheduled": 83.3
+        "open": 83.3,
+        "scheduled": 0
       },
-      "scheduled": 5
+      "scheduled": 0
     },
     "status": {
-      "A Waldstafel": "scheduled",
-      "B H\u00fcenerch\u00f6pf": "scheduled",
+      "A Waldstafel": "open",
+      "B H\u00fcenerch\u00f6pf": "open",
       "C G\u00fcrgaletsch": "closed",
-      "D Jochalp": "scheduled",
-      "Ponylift": "scheduled",
-      "Zauberteppich": "scheduled"
+      "D Jochalp": "open",
+      "Ponylift": "open",
+      "Zauberteppich": "open"
     }
   },
   "ll": [
@@ -30,11 +30,11 @@
   ],
   "name": "Tschiertschen - Chur",
   "timestamp": {
-    "lifts": 1797528797915,
-    "opening": 1797525915766,
-    "trails": 1797528797914,
+    "lifts": 1797608848112,
+    "opening": 1797605163806,
+    "trails": 1797608848112,
     "weather": 0,
-    "webcams": 1797528638442
+    "webcams": 1797608716959
   },
   "trails": {
     "list": [
@@ -42,19 +42,19 @@
         "grade": "blau",
         "level": "blue",
         "name": "4 Gruoba",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "blau",
         "level": "blue",
         "name": "1a H\u00fcenerch\u00f6pf (Easy Way)",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "blau",
         "level": "blue",
         "name": "5 Jochalp",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rot",
@@ -66,7 +66,7 @@
         "grade": "blau",
         "level": "blue",
         "name": "1b Furgglis (Easy Way)",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "schwarz",
@@ -84,7 +84,7 @@
         "grade": "rot",
         "level": "black",
         "name": "2a Spinezman",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rot",
@@ -131,8 +131,8 @@
     "stats": {
       "closed": 10,
       "hold": 0,
-      "open": 0,
-      "scheduled": 5
+      "open": 5,
+      "scheduled": 0
     }
   }
 }
