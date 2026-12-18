@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T01:15:38Z",
+  "fetchedAt": "2026-12-18T14:45:57Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
@@ -35,27 +35,32 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797555659986,
-    "opening": 1797555653276,
-    "trails": 1797555661276,
-    "weather": 1797552969067,
-    "webcams": 1797555653276
+    "lifts": 1797604269546,
+    "opening": 1797604263272,
+    "trails": 1797604271126,
+    "weather": 1797600626153,
+    "webcams": 1797604263272
   },
   "trails": {
     "list": [
       {
         "level": "green",
-        "name": "HRM Meadows",
-        "status": "closed"
-      },
-      {
-        "level": "green",
         "name": "Meadows Creek",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Sahalie Falls Road",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Hanel Loop",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "HRM Meadows",
         "status": "closed"
       },
       {
@@ -91,11 +96,6 @@
       {
         "level": "blue",
         "name": "Lower HRM Lodge Access",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Lower Hanel Loop",
         "status": "closed"
       },
       {
@@ -205,15 +205,15 @@
       }
     ],
     "stats": {
-      "closed": 26,
+      "closed": 23,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "scheduled": 6
     }
   },
   "weather": {
-    "conditions": "Slight Chance Light Snow",
-    "date": "2026-12-17",
+    "conditions": "Rain And Snow",
+    "date": "2026-12-18",
     "icon": [
       "basecloud",
       "icon-snowy"
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 36
+      "max": 32
     },
-    "text": "A slight chance of snow after 5pm. Mostly cloudy. High near 36, with temperatures falling to around 34 in the afternoon. South wind around 3 mph. Chance of precipitation is 20%."
+    "text": "Rain and snow. Cloudy. Low around 32, with temperatures rising to around 34 overnight. West southwest wind around 20 mph, with gusts as high as 52 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible."
   }
 }
