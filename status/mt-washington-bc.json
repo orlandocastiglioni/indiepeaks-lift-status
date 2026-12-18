@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T16:15:22Z",
+  "fetchedAt": "2026-12-18T17:00:29Z",
   "href": "https://www.mountwashington.ca/the-mountain/snow-report/",
   "id": "mt-washington-bc",
   "lifts": {
@@ -34,11 +34,11 @@
   ],
   "name": "Mt. Washington Alpine Resort",
   "timestamp": {
-    "lifts": 1797609670434,
-    "opening": 1797608716957,
-    "trails": 1797609670434,
+    "lifts": 1797612341625,
+    "opening": 1797612320712,
+    "trails": 1797612341625,
     "weather": 0,
-    "webcams": 1797609647719
+    "webcams": 1797612320712
   },
   "trails": {
     "list": [
@@ -249,20 +249,20 @@
       {
         "grade": "green",
         "level": "green",
-        "name": "Jacks",
-        "status": "closed"
-      },
-      {
-        "grade": "green",
-        "level": "green",
         "name": "Sunset",
         "status": "closed"
       },
       {
         "grade": "green",
         "level": "green",
+        "name": "Jacks",
+        "status": "open"
+      },
+      {
+        "grade": "green",
+        "level": "green",
         "name": "Westerly Lower",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "blue",
@@ -275,12 +275,6 @@
         "level": "blue",
         "name": "Berries",
         "status": "open"
-      },
-      {
-        "grade": "blue",
-        "level": "blue",
-        "name": "Easy Rider",
-        "status": "closed"
       },
       {
         "grade": "blue",
@@ -299,6 +293,12 @@
         "level": "blue",
         "name": "Short Shot",
         "status": "closed"
+      },
+      {
+        "grade": "blue",
+        "level": "blue",
+        "name": "Easy Rider",
+        "status": "open"
       },
       {
         "grade": "blue",
@@ -626,9 +626,9 @@
       }
     ],
     "stats": {
-      "closed": 65,
+      "closed": 62,
       "hold": 0,
-      "open": 32,
+      "open": 35,
       "scheduled": 0
     }
   }
