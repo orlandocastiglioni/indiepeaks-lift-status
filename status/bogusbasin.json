@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-16T17:00:53Z",
+  "fetchedAt": "2026-12-18T14:00:32Z",
   "href": "https://bogusbasin.org/your-mountain/trails-grooming/",
   "id": "bogusbasin",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 2,
       "hold": 0,
-      "open": 5,
+      "open": 8,
       "percentage": {
-        "closed": 50,
+        "closed": 20,
         "hold": 0,
-        "open": 50,
+        "open": 80,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Bitterroot Chair": "closed",
+      "Bitterroot Chair": "open",
       "Coach Chairlift": "open",
       "Deer Point Express": "open",
       "Discovery Carpet": "open",
       "Easy Rider Carpet": "open",
       "Explorer Carpet": "closed",
       "Morning Star Express": "open",
-      "Pine Creek Express": "closed",
+      "Pine Creek Express": "open",
       "Showcase Chair": "closed",
-      "Superior Express": "closed"
+      "Superior Express": "open"
     }
   },
   "ll": [
@@ -34,11 +34,11 @@
   ],
   "name": "Bogus Basin",
   "timestamp": {
-    "lifts": 1797439535653,
-    "opening": 1797438643702,
-    "trails": 1797439535653,
-    "weather": 1797435929327,
-    "webcams": 1797439524508
+    "lifts": 1797601541625,
+    "opening": 1797599738690,
+    "trails": 1797601541625,
+    "weather": 1797600626517,
+    "webcams": 1797601530424
   },
   "trails": {
     "list": [
@@ -511,11 +511,11 @@
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-12-16",
+    "conditions": "Chance Light Snow",
+    "date": "2026-12-18",
     "icon": [
-      "basenone",
-      "icon-sun"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.764&lon=-116.104",
@@ -524,8 +524,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 30
+      "max": 34
     },
-    "text": "Sunny, with a high near 30. East southeast wind 8 to 14 mph."
+    "text": "A chance of snow. Mostly cloudy, with a high near 34. South southwest wind 5 to 8 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible."
   }
 }
