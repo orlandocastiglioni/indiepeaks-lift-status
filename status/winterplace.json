@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-11-10T17:30:28Z",
+  "fetchedAt": "2026-12-18T15:45:07Z",
   "href": "https://winterplace.com/real-time-snow-report-mountain-conditions-winterplace",
   "id": "winterplace",
   "lifts": {
     "stats": {
-      "closed": 11,
+      "closed": 9,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 81.8,
         "hold": 0,
-        "open": 0,
+        "open": 18.1,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "#1 Double Chairlift": "closed",
+      "#1 Double Chairlift": "open",
       "#10 Tubing Carpet": "closed",
       "#11 Tubing Carpet": "closed",
       "#12 Ski-Wee Carpet": "closed",
       "#2 Triple Chairlift": "closed",
       "#3 Triple Chairlift": "closed",
       "#4 Triple Chairlift": "closed",
-      "#5 Double Chairlift": "closed",
+      "#5 Double Chairlift": "open",
       "#6 Carpet Lift": "closed",
       "#8 Quad Chairlift": "closed",
       "#9 Quad Chairlift": "closed"
@@ -35,11 +35,11 @@
   ],
   "name": "Winterplace",
   "timestamp": {
-    "lifts": 1794330947597,
-    "opening": 1794328235943,
-    "trails": 1794330940196,
-    "weather": 1794324617631,
-    "webcams": 1794330947477
+    "lifts": 1797607866215,
+    "opening": 1797605163806,
+    "trails": 1797607866215,
+    "weather": 1797603328163,
+    "webcams": 1797607856377
   },
   "trails": {
     "list": [
@@ -106,7 +106,7 @@
       {
         "level": "green",
         "name": "Wanderer",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -176,7 +176,7 @@
       {
         "level": "terrainPark",
         "name": "Heaven Holler",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "terrainPark",
@@ -185,18 +185,18 @@
       }
     ],
     "stats": {
-      "closed": 28,
+      "closed": 26,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-11-10",
+    "conditions": "Slight Chance Light Snow then Cloudy",
+    "date": "2026-12-18",
     "icon": [
       "basenone",
-      "icon-sun"
+      "icon-cloud"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.59594&lon=-81.11824",
@@ -205,8 +205,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 59
+      "max": 31
     },
-    "text": "Sunny. High near 59, with temperatures falling to around 54 in the afternoon. West wind 7 to 10 mph."
+    "text": "A slight chance of snow between 8am and 11am. Cloudy, with a high near 31. West wind 7 to 12 mph, with gusts as high as 23 mph. Chance of precipitation is 20%."
   }
 }
