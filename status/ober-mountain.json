@@ -1,21 +1,25 @@
 {
-  "fetchedAt": "2026-12-18T03:00:47Z",
+  "fetchedAt": "2026-12-18T03:15:59Z",
   "href": "https://www.obergatlinburg.com/slope-report",
   "id": "ober-mountain",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 33.3,
+        "hold": 0,
+        "open": 66.6,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Mighty Carpet": "open",
+      "Ober Challenge (Quad)": "closed",
+      "Ober Easy": "open"
+    }
   },
   "ll": [
     -83.55778,
@@ -23,18 +27,74 @@
   ],
   "name": "Ober Mountain",
   "timestamp": {
-    "lifts": 1797561959853,
+    "lifts": 1797562861036,
     "opening": 1797560167603,
-    "trails": 1797561959852,
+    "trails": 1797562861035,
     "weather": 0,
-    "webcams": 1797561949167
+    "webcams": 1797562850166
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Ski School",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Cub Way",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Lower Castle",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Castle",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Bear",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Bear",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Ober Chute",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Yeti's Run",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Mogul Ridge",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Grizzly",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "Terrain Park",
+        "status": "open"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 6,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "scheduled": 0
     }
   }
