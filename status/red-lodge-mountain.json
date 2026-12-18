@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-17T19:45:44Z",
+  "fetchedAt": "2026-12-18T23:15:52Z",
   "href": "https://www.redlodgemountain.com/mountain/snow-report/",
   "id": "red-lodge-mountain",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 4,
+      "open": 3,
       "percentage": {
         "closed": 42.8,
         "hold": 0,
-        "open": 57.1,
-        "scheduled": 0
+        "open": 42.8,
+        "scheduled": 14.2
       },
-      "scheduled": 0
+      "scheduled": 1
     },
     "status": {
       "Cole Creek": "closed",
@@ -21,7 +21,7 @@
       "Magic Carpet": "open",
       "Palisades": "closed",
       "The Stache Express": "open",
-      "Triple Chair": "open",
+      "Triple Chair": "scheduled",
       "Willow Creek": "open"
     }
   },
@@ -31,11 +31,11 @@
   ],
   "name": "Red Lodge Mountain",
   "timestamp": {
-    "lifts": 1797535861408,
-    "opening": 1797534053369,
-    "trails": 1797535861408,
-    "weather": 1797532277233,
-    "webcams": 1797535844986
+    "lifts": 1797634839345,
+    "opening": 1797634822511,
+    "trails": 1797634839345,
+    "weather": 1797634829309,
+    "webcams": 1797634822511
   },
   "trails": {
     "list": [
@@ -403,11 +403,11 @@
     }
   },
   "weather": {
-    "conditions": "Partly Sunny then Chance Light Snow",
-    "date": "2026-12-17",
+    "conditions": "Partly Sunny",
+    "date": "2026-12-18",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.191021&lon=-109.335037",
@@ -416,8 +416,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 29
+      "max": 36
     },
-    "text": "A chance of snow between noon and 2pm. Partly sunny. High near 29, with temperatures falling to around 24 in the afternoon. West northwest wind 13 to 16 mph. Chance of precipitation is 30%."
+    "text": "Partly sunny. High near 36, with temperatures falling to around 34 in the afternoon. West wind around 15 mph."
   }
 }
