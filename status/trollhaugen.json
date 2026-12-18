@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-17T15:30:49Z",
+  "fetchedAt": "2026-12-18T15:00:14Z",
   "href": "https://trollhaugen.com/snow-report/",
   "id": "trollhaugen",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 1,
       "hold": 0,
-      "open": 4,
+      "open": 7,
       "percentage": {
-        "closed": 50,
+        "closed": 12.5,
         "hold": 0,
-        "open": 50,
+        "open": 87.5,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Chair 1": "closed",
-      "Chair 2": "closed",
+      "Chair 2": "open",
       "Chair 3": "open",
       "Chair 4": "open",
-      "Mickebakken Rope": "closed",
+      "Mickebakken Rope": "open",
       "Minibakken Rope": "open",
       "Tomtebakken Rope": "open",
-      "Valhalla Rope": "closed"
+      "Valhalla Rope": "open"
     }
   },
   "ll": [
@@ -32,11 +32,11 @@
   ],
   "name": "Trollhaugen",
   "timestamp": {
-    "lifts": 1797520755147,
-    "opening": 1797517848925,
-    "trails": 1797520755146,
+    "lifts": 1797605348196,
+    "opening": 1797605163806,
+    "trails": 1797605348195,
     "weather": 0,
-    "webcams": 1797520570959
+    "webcams": 1797604263275
   },
   "trails": {
     "list": [
@@ -113,7 +113,7 @@
       {
         "level": "green",
         "name": "Mickebakken",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -183,12 +183,12 @@
       {
         "level": "terrainPark",
         "name": "Valhalla",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "terrainPark",
         "name": "Valgrind",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "terrainPark",
@@ -197,9 +197,9 @@
       }
     ],
     "stats": {
-      "closed": 23,
+      "closed": 20,
       "hold": 0,
-      "open": 8,
+      "open": 11,
       "scheduled": 0
     }
   }
