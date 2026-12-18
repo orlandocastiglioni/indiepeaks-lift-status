@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-18T17:45:22Z",
+  "fetchedAt": "2026-12-18T22:00:17Z",
   "href": "https://www.canaanresort.com/trail-report",
   "id": "canaan-valley",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 100,
+        "closed": 33.3,
         "hold": 0,
-        "open": 0,
+        "open": 66.6,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "\"A\" Lift": "closed",
-      "\"B\" Lift": "closed",
-      "\"C\" Lift": "closed",
-      "Magic Carpet": "closed",
-      "Tubing Lift": "closed",
+      "\"B\" Lift": "open",
+      "\"C\" Lift": "open",
+      "Magic Carpet": "open",
+      "Tubing Lift": "open",
       "Tubing Lift 2": "closed"
     }
   },
@@ -30,50 +30,50 @@
   ],
   "name": "Canaan Valley",
   "timestamp": {
-    "lifts": 1797615039845,
-    "opening": 1797612320708,
-    "trails": 1797615039845,
+    "lifts": 1797630355128,
+    "opening": 1797628515277,
+    "trails": 1797630355128,
     "weather": 0,
-    "webcams": 1797615032643
+    "webcams": 1797630347179
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "B Slope",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Sissy Schuss",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Bunny Buster",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Critters Crawl",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Canaan Spruce Run",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Meadows 1",
-        "status": "scheduled"
+        "status": "open"
       }
     ],
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
-      "scheduled": 6
+      "open": 6,
+      "scheduled": 0
     }
   }
 }
