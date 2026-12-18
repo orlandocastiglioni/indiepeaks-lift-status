@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-17T19:00:47Z",
+  "fetchedAt": "2026-12-18T01:00:44Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 6,
       "hold": 0,
-      "open": 5,
+      "open": 0,
       "percentage": {
         "closed": 54.5,
         "hold": 0,
-        "open": 45.4,
-        "scheduled": 0
+        "open": 0,
+        "scheduled": 45.4
       },
-      "scheduled": 0
+      "scheduled": 5
     },
     "status": {
-      "Ballroom Carpet": "open",
-      "Buttercup": "open",
+      "Ballroom Carpet": "scheduled",
+      "Buttercup": "scheduled",
       "Cascade Express": "closed",
       "Daisy": "closed",
-      "Easy Rider": "open",
+      "Easy Rider": "scheduled",
       "Heather": "closed",
       "Hood River Express": "closed",
-      "Mt. Hood Express": "open",
-      "Shooting Star Express": "open",
+      "Mt. Hood Express": "scheduled",
+      "Shooting Star Express": "scheduled",
       "Stadium Express": "closed",
       "Vista Express": "closed"
     }
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797533161114,
-    "opening": 1797529559518,
-    "trails": 1797533163055,
-    "weather": 1797528644994,
-    "webcams": 1797533152665
+    "lifts": 1797554759956,
+    "opening": 1797551169396,
+    "trails": 1797554761823,
+    "weather": 1797552969067,
+    "webcams": 1797554752679
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
+    "conditions": "Slight Chance Light Snow",
     "date": "2026-12-17",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 36
     },
-    "text": "Mostly cloudy. High near 36, with temperatures falling to around 33 in the afternoon. West wind 0 to 3 mph. Little or no snow accumulation expected."
+    "text": "A slight chance of snow after 5pm. Mostly cloudy. High near 36, with temperatures falling to around 34 in the afternoon. South wind around 3 mph. Chance of precipitation is 20%."
   }
 }
