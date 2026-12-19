@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T01:15:16Z",
+  "fetchedAt": "2026-12-19T13:15:07Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
@@ -35,14 +35,39 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797642057221,
-    "opening": 1797640249905,
-    "trails": 1797642058923,
-    "weather": 1797640257221,
-    "webcams": 1797642051420
+    "lifts": 1797685220273,
+    "opening": 1797681640773,
+    "trails": 1797685221593,
+    "weather": 1797679875991,
+    "webcams": 1797685214219
   },
   "trails": {
     "list": [
+      {
+        "level": "green",
+        "name": "Sahalie Falls Road",
+        "status": "scheduled"
+      },
+      {
+        "level": "green",
+        "name": "Stump Lane",
+        "status": "scheduled"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Hanel Loop",
+        "status": "scheduled"
+      },
+      {
+        "level": "blue",
+        "name": "Raven Way",
+        "status": "scheduled"
+      },
+      {
+        "level": "black",
+        "name": "Inner Cheeseroll",
+        "status": "scheduled"
+      },
       {
         "level": "green",
         "name": "HRM Meadows",
@@ -55,17 +80,7 @@
       },
       {
         "level": "green",
-        "name": "Sahalie Falls Road",
-        "status": "closed"
-      },
-      {
-        "level": "green",
         "name": "Sprint Loop",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Stump Lane",
         "status": "closed"
       },
       {
@@ -95,22 +110,7 @@
       },
       {
         "level": "blue",
-        "name": "Lower Hanel Loop",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Raven Way",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
         "name": "Upper Hanel Loop",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Inner Cheeseroll",
         "status": "closed"
       },
       {
@@ -205,15 +205,15 @@
       }
     ],
     "stats": {
-      "closed": 26,
+      "closed": 21,
       "hold": 0,
       "open": 0,
-      "scheduled": 6
+      "scheduled": 11
     }
   },
   "weather": {
-    "conditions": "Light Snow Likely",
-    "date": "2026-12-18",
+    "conditions": "Snow",
+    "date": "2026-12-19",
     "icon": [
       "basecloud",
       "icon-snowy"
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 37
+      "max": 29
     },
-    "text": "Snow likely. Mostly cloudy. High near 37, with temperatures falling to around 34 in the afternoon. West wind around 16 mph, with gusts as high as 43 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible."
+    "text": "Snow. Cloudy. Low around 29, with temperatures rising to around 31 overnight. West southwest wind 10 to 16 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New snow accumulation of 6 to 10 inches possible."
   }
 }
