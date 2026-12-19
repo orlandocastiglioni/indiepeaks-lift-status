@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-17T19:15:07Z",
+  "fetchedAt": "2026-12-19T12:00:29Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
-      "closed": 8,
-      "hold": 0,
+      "closed": 6,
+      "hold": 2,
       "open": 4,
       "percentage": {
-        "closed": 66.6,
-        "hold": 0,
+        "closed": 50,
+        "hold": 16.6,
         "open": 33.3,
         "scheduled": 0
       },
@@ -18,10 +18,10 @@
     "status": {
       "Cloudsplitter Gondola": "open",
       "Cloudsplitter Gondola Ride | Winter": "open",
-      "Coyote Carpet": "closed",
+      "Coyote Carpet": "hold",
       "Cub Carpet": "closed",
       "Face Lift": "open",
-      "Falcon Flyer": "closed",
+      "Falcon Flyer": "hold",
       "Freeway": "closed",
       "Little Whiteface": "closed",
       "Lookout Mountain": "closed",
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1797534296903,
-    "opening": 1797534053371,
-    "trails": 1797534296903,
-    "weather": 1797532277241,
-    "webcams": 1797534053371
+    "lifts": 1797680948613,
+    "opening": 1797677156043,
+    "trails": 1797680948613,
+    "weather": 1797673561495,
+    "webcams": 1797680709564
   },
   "trails": {
     "list": [
@@ -187,7 +187,7 @@
       {
         "level": "green",
         "name": "Bobcat Chute",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -197,7 +197,7 @@
       {
         "level": "green",
         "name": "Loon",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -212,12 +212,12 @@
       {
         "level": "green",
         "name": "Otter",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Porcupine Pass",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -546,18 +546,18 @@
       }
     ],
     "stats": {
-      "closed": 88,
+      "closed": 84,
       "hold": 0,
-      "open": 12,
+      "open": 16,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-12-17",
+    "conditions": "Slight Chance Snow Showers",
+    "date": "2026-12-19",
     "icon": [
-      "basenone",
-      "icon-sun"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.356506&lon=-73.870613",
@@ -566,8 +566,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 33
+      "max": 22
     },
-    "text": "Sunny, with a high near 33. Southwest wind around 3 mph."
+    "text": "A slight chance of snow showers. Cloudy, with a low around 22. West wind around 8 mph, with gusts as high as 28 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible."
   }
 }

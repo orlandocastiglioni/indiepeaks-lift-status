@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T22:30:47Z",
+  "fetchedAt": "2026-12-19T12:00:29Z",
   "href": "https://www.skiburke.com/the-mountain/weather-conditions",
   "id": "burke-mountain",
   "lifts": {
@@ -23,11 +23,11 @@
   ],
   "name": "Burke Mountain",
   "timestamp": {
-    "lifts": 1797200158124,
-    "opening": 1797197451233,
-    "trails": 1797200158124,
-    "weather": 1797200153076,
-    "webcams": 1797200145098
+    "lifts": 1797680719936,
+    "opening": 1797677156034,
+    "trails": 1797680719936,
+    "weather": 1797679875865,
+    "webcams": 1797680709559
   },
   "trails": {
     "list": [
@@ -79,7 +79,7 @@
       {
         "level": "blue",
         "name": "Graham Slam",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -99,7 +99,7 @@
       {
         "level": "blue",
         "name": "Lower Bear Den",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -159,7 +159,7 @@
       {
         "level": "blue",
         "name": "Upper Willoughby",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -317,18 +317,18 @@
       }
     ],
     "stats": {
-      "closed": 58,
+      "closed": 55,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-13",
+    "conditions": "Cloudy",
+    "date": "2026-12-19",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basenone",
+      "icon-cloud"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.587898&lon=-71.91745",
@@ -337,8 +337,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 41
+      "max": 27
     },
-    "text": "Mostly cloudy, with a high near 41. Southeast wind around 6 mph."
+    "text": "Cloudy, with a high near 27. West wind around 3 mph. New snow accumulation of less than half an inch possible."
   }
 }
