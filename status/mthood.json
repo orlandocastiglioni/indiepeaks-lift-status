@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T01:00:44Z",
+  "fetchedAt": "2026-12-19T01:15:16Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
@@ -35,32 +35,27 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797641157932,
+    "lifts": 1797642057221,
     "opening": 1797640249905,
-    "trails": 1797641159835,
+    "trails": 1797642058923,
     "weather": 1797640257221,
-    "webcams": 1797641150447
+    "webcams": 1797642051420
   },
   "trails": {
     "list": [
       {
         "level": "green",
+        "name": "HRM Meadows",
+        "status": "closed"
+      },
+      {
+        "level": "green",
         "name": "Meadows Creek",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Sahalie Falls Road",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Lower Hanel Loop",
-        "status": "open"
-      },
-      {
-        "level": "green",
-        "name": "HRM Meadows",
         "status": "closed"
       },
       {
@@ -96,6 +91,11 @@
       {
         "level": "blue",
         "name": "Lower HRM Lodge Access",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Hanel Loop",
         "status": "closed"
       },
       {
@@ -205,9 +205,9 @@
       }
     ],
     "stats": {
-      "closed": 23,
+      "closed": 26,
       "hold": 0,
-      "open": 3,
+      "open": 0,
       "scheduled": 6
     }
   },
