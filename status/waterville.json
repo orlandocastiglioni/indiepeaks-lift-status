@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-18T16:45:14Z",
+  "fetchedAt": "2026-12-19T11:15:14Z",
   "href": "https://www.waterville.com/snow-report-maps",
   "id": "waterville",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 6,
       "hold": 0,
-      "open": 3,
+      "open": 4,
       "percentage": {
-        "closed": 70,
+        "closed": 60,
         "hold": 0,
-        "open": 30,
+        "open": 40,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Exhibition T-Bar": "closed",
       "Green Peak Triple": "closed",
       "High Country": "open",
-      "Lower Meadows": "closed",
+      "Lower Meadows": "open",
       "Lower Pasture Carpet": "closed",
       "Northside": "open",
       "Sunny Side": "closed",
@@ -34,18 +34,18 @@
   ],
   "name": "Waterville Valley",
   "timestamp": {
-    "lifts": 1797611427943,
-    "opening": 1797609647723,
-    "trails": 1797611427943,
-    "weather": 1797611426660,
-    "webcams": 1797611419787
+    "lifts": 1797678077039,
+    "opening": 1797677156042,
+    "trails": 1797678077039,
+    "weather": 1797673561889,
+    "webcams": 1797678076289
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Baseway",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -65,12 +65,12 @@
       {
         "level": "green",
         "name": "Leroy's Loop",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Revelation",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -150,7 +150,7 @@
       {
         "level": "blue",
         "name": "Lower Tippy",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -370,22 +370,22 @@
       {
         "level": "terrainPark",
         "name": "Palmer's Way Park",
-        "status": "closed"
+        "status": "open"
       }
     ],
     "stats": {
-      "closed": 48,
+      "closed": 43,
       "hold": 0,
-      "open": 18,
+      "open": 23,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
-    "date": "2026-12-18",
+    "conditions": "Partly Cloudy",
+    "date": "2026-12-19",
     "icon": [
       "icon-cloud",
-      "icon-sunny"
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.961613&lon=-71.519989",
@@ -394,8 +394,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 32
+      "max": 21
     },
-    "text": "Mostly sunny, with a high near 32. West wind 0 to 5 mph."
+    "text": "Partly cloudy, with a low around 21. West wind around 5 mph."
   }
 }
