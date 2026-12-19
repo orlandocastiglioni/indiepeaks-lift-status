@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-14T17:30:27Z",
+  "fetchedAt": "2026-12-19T05:15:40Z",
   "href": "https://www.bearvalley.com/lift-and-trail-status",
   "id": "bear-valley",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 7,
       "percentage": {
-        "closed": 100,
+        "closed": 22.2,
         "hold": 0,
-        "open": 0,
+        "open": 77.7,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "CUB": "closed",
+      "CUB": "open",
       "GRIZZLY": "closed",
-      "KOALA": "closed",
-      "LIFT - LITTLE CUB CARPET": "closed",
-      "MOKELUMNE EXPRESS": "closed",
-      "PANDA": "closed",
-      "POLAR EXPRESS": "closed",
+      "KOALA": "open",
+      "LIFT - LITTLE CUB CARPET": "open",
+      "MOKELUMNE EXPRESS": "open",
+      "PANDA": "open",
+      "POLAR EXPRESS": "open",
       "POOH CHAIR": "closed",
-      "SUPER CUB": "closed"
+      "SUPER CUB": "open"
     }
   },
   "ll": [
@@ -33,23 +33,38 @@
   ],
   "name": "Bear Valley",
   "timestamp": {
-    "lifts": 1797268522124,
-    "opening": 1797266753559,
-    "trails": 1797268530669,
+    "lifts": 1797656453337,
+    "opening": 1797656445689,
+    "trails": 1797656462039,
     "weather": 0,
-    "webcams": 1797268515314
+    "webcams": 1797656445689
   },
   "trails": {
     "list": [
       {
         "level": "blue",
         "name": "Bear Boogie",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Big John",
-        "status": "closed"
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Burgess Bridge",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Goldilocks",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Grouse Connection",
+        "status": "open"
       },
       {
         "level": "black",
@@ -57,23 +72,8 @@
         "status": "closed"
       },
       {
-        "level": "blue",
-        "name": "Burgess Bridge",
-        "status": "closed"
-      },
-      {
         "level": "black",
         "name": "Corral Ridge",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Goldilocks",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Grouse Connection",
         "status": "closed"
       },
       {
@@ -122,6 +122,21 @@
         "status": "closed"
       },
       {
+        "level": "green",
+        "name": "Cub Meadow",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Ego Alley",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Enchanted Forest",
+        "status": "open"
+      },
+      {
         "level": "black",
         "name": "Australia Street",
         "status": "closed"
@@ -129,21 +144,6 @@
       {
         "level": "black",
         "name": "Cliff Run",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Cub Meadow",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Ego Alley",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Enchanted Forest",
         "status": "closed"
       },
       {
@@ -219,7 +219,17 @@
       {
         "level": "blue",
         "name": "Bono's Alley",
-        "status": "closed"
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Feather Duster",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Hog Back",
+        "status": "open"
       },
       {
         "level": "black",
@@ -228,17 +238,7 @@
       },
       {
         "level": "black",
-        "name": "Feather Duster",
-        "status": "closed"
-      },
-      {
-        "level": "black",
         "name": "Hank's",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Hog Back",
         "status": "closed"
       },
       {
@@ -274,6 +274,106 @@
       {
         "level": "blue",
         "name": "Water Tank",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "East Bowl",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Applebonkers East",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Applebonkers West",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Bruce's Run",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "East Ridge",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Greg's Way",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Home Run",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Inner Space",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lunch Run",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Mayan Ruins",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Outer Space",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Patty's Way",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Schimke's",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "School House Ridge",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Sea Hunt",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Sea of Holes",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Single Tree Slot",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Sunrise",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "West Finger",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Wild Wild West",
         "status": "closed"
       },
       {
@@ -455,112 +555,12 @@
         "level": "black",
         "name": "Waterfall",
         "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Applebonkers East",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Applebonkers West",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Bruce's Run",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "East Bowl",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "East Ridge",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Greg's Way",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Home Run",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Inner Space",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Lunch Run",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Mayan Ruins",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Outer Space",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Patty's Way",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Schimke's",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "School House Ridge",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Sea Hunt",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Sea of Holes",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Single Tree Slot",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Sunrise",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "West Finger",
-        "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Wild Wild West",
-        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 103,
+      "closed": 91,
       "hold": 0,
-      "open": 0,
+      "open": 12,
       "scheduled": 0
     }
   }
