@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T13:15:07Z",
+  "fetchedAt": "2026-12-19T16:00:44Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
@@ -35,38 +35,43 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797685220273,
-    "opening": 1797681640773,
-    "trails": 1797685221593,
-    "weather": 1797679875991,
-    "webcams": 1797685214219
+    "lifts": 1797695160307,
+    "opening": 1797693371246,
+    "trails": 1797695162041,
+    "weather": 1797687964339,
+    "webcams": 1797695152811
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Sahalie Falls Road",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Stump Lane",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Lower Hanel Loop",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Raven Way",
-        "status": "scheduled"
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Hanel Loop",
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Inner Cheeseroll",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "green",
@@ -106,11 +111,6 @@
       {
         "level": "blue",
         "name": "Lower HRM Lodge Access",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Upper Hanel Loop",
         "status": "closed"
       },
       {
@@ -205,10 +205,10 @@
       }
     ],
     "stats": {
-      "closed": 21,
+      "closed": 20,
       "hold": 0,
-      "open": 0,
-      "scheduled": 11
+      "open": 6,
+      "scheduled": 6
     }
   },
   "weather": {
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 29
     },
-    "text": "Snow. Cloudy. Low around 29, with temperatures rising to around 31 overnight. West southwest wind 10 to 16 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New snow accumulation of 6 to 10 inches possible."
+    "text": "Snow. Cloudy. Low around 29, with temperatures rising to around 31 overnight. West wind around 10 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible."
   }
 }
