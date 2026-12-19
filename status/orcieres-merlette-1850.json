@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-19T08:15:22Z",
+  "fetchedAt": "2026-12-19T08:30:44Z",
   "href": "https://www.orcieres.com/en/live/resort-openings/",
   "id": "orcieres-merlette-1850",
   "lifts": {
-    "reportedAt": "2026-12-19T02:01:00.000Z",
+    "reportedAt": "2026-12-19T02:16:00.000Z",
     "stats": {
-      "closed": 19,
+      "closed": 10,
       "hold": 0,
-      "open": 8,
+      "open": 19,
       "percentage": {
-        "closed": 70.3,
+        "closed": 34.4,
         "hold": 0,
-        "open": 29.6,
+        "open": 65.5,
         "scheduled": 0
       },
       "scheduled": 0
@@ -23,27 +23,29 @@
       "TAPIS ESF": "open",
       "TAPIS ETOILE": "open",
       "TAPIS LUTIN": "closed",
-      "TELECORDE": "closed",
+      "TELECORDE": "open",
       "TK BABY": "closed",
       "TK BOTTE CROZE": "closed",
-      "TK DE MANROUSE": "closed",
+      "TK CHARPENET": "open",
+      "TK DE MANROUSE": "open",
       "TK DE MEOLLION 1": "closed",
       "TK DE MEOLLION 2": "closed",
-      "TK DU TORRENT": "closed",
+      "TK DES MARCHES": "open",
+      "TK DU TORRENT": "open",
       "TK JARDIN": "open",
       "TK ROCHER": "closed",
-      "TK SCHUSSEIS 1": "closed",
-      "TK SCHUSSEIS 2": "closed",
-      "TK SNOW PARK": "closed",
+      "TK SCHUSSEIS 1": "open",
+      "TK SCHUSSEIS 2": "open",
+      "TK SNOW PARK": "open",
       "TK TRAIT D' UNION": "closed",
       "TMX DROUVET 1": "open",
-      "TMX DROUVET 2": "closed",
+      "TMX DROUVET 2": "open",
       "TMX ROCHEROUSSE": "open",
-      "TS CROZE DES HOMMES": "closed",
+      "TS CROZE DES HOMMES": "open",
       "TS DU SOLEIL": "open",
       "TS GNOUROU": "closed",
       "TSD DE LA MUANDE": "open",
-      "TSD DES ESTARIS": "closed"
+      "TSD DES ESTARIS": "open"
     }
   },
   "ll": [
@@ -52,9 +54,9 @@
   ],
   "name": "Orci\u00e8res Merlette 1850",
   "timestamp": {
-    "lifts": 1797667360556,
+    "lifts": 1797668224341,
     "opening": 1797666316074,
-    "trails": 1797667360556,
+    "trails": 1797668224341,
     "weather": 0,
     "webcams": 1797667266830
   },
@@ -73,10 +75,22 @@
         "status": "open"
       },
       {
+        "grade": "verte",
+        "level": "terrainPark",
+        "name": "SNOW PARK XS",
+        "status": "open"
+      },
+      {
         "grade": "bleue",
         "level": "terrainPark",
         "name": "ZONE BLEUE S MOYEN",
         "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "terrainPark",
+        "name": "BOARDERCROSS XS",
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -100,7 +114,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES LAUZIERES",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -125,6 +139,18 @@
         "level": "black",
         "name": "JARTOUX",
         "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "ESPACE DEBUTANT ROCHEROUSSE FONTAINON",
+        "status": "open"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "TORRENT",
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -213,8 +239,20 @@
       {
         "grade": "noire",
         "level": "doubleBlack",
+        "name": "SIRAC",
+        "status": "open"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
         "name": "PIERRE NOIRE",
         "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "ROCHER BLANC",
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -269,6 +307,18 @@
         "level": "blue",
         "name": "BOTTE CROZE",
         "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "CHARDONNETS",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "LES BANIOLS",
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -367,11 +417,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-19T02:01:00.000Z",
+    "reportedAt": "2026-12-19T02:16:00.000Z",
     "stats": {
-      "closed": 29,
+      "closed": 28,
       "hold": 0,
-      "open": 22,
+      "open": 31,
       "scheduled": 0
     }
   }
