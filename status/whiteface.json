@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-19T12:00:29Z",
+  "fetchedAt": "2026-12-19T12:45:37Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
       "closed": 6,
-      "hold": 2,
-      "open": 4,
+      "hold": 0,
+      "open": 6,
       "percentage": {
         "closed": 50,
-        "hold": 16.6,
-        "open": 33.3,
+        "hold": 0,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,10 +18,10 @@
     "status": {
       "Cloudsplitter Gondola": "open",
       "Cloudsplitter Gondola Ride | Winter": "open",
-      "Coyote Carpet": "hold",
+      "Coyote Carpet": "open",
       "Cub Carpet": "closed",
       "Face Lift": "open",
-      "Falcon Flyer": "hold",
+      "Falcon Flyer": "open",
       "Freeway": "closed",
       "Little Whiteface": "closed",
       "Lookout Mountain": "closed",
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1797680948613,
-    "opening": 1797677156043,
-    "trails": 1797680948613,
-    "weather": 1797673561495,
-    "webcams": 1797680709564
+    "lifts": 1797683655512,
+    "opening": 1797681640787,
+    "trails": 1797683655512,
+    "weather": 1797681651214,
+    "webcams": 1797683412564
   },
   "trails": {
     "list": [
@@ -553,11 +553,11 @@
     }
   },
   "weather": {
-    "conditions": "Slight Chance Snow Showers",
+    "conditions": "Mostly Cloudy",
     "date": "2026-12-19",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.356506&lon=-73.870613",
@@ -566,8 +566,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 22
+      "max": 27
     },
-    "text": "A slight chance of snow showers. Cloudy, with a low around 22. West wind around 8 mph, with gusts as high as 28 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible."
+    "text": "Mostly cloudy, with a high near 27. West wind 1 to 8 mph, with gusts as high as 21 mph."
   }
 }
