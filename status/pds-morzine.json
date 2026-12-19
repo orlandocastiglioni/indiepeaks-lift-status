@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-19T16:30:47Z",
+  "fetchedAt": "2026-12-19T16:45:35Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/morzine/",
   "id": "pds-morzine",
   "lifts": {
     "stats": {
-      "closed": 18,
+      "closed": 9,
       "hold": 0,
       "open": 2,
       "percentage": {
-        "closed": 90,
+        "closed": 45,
         "hold": 0,
         "open": 10,
-        "scheduled": 0
+        "scheduled": 45
       },
-      "scheduled": 0
+      "scheduled": 9
     },
     "status": {
       "Tapis de l'aiglon": "closed",
-      "Tapis de nabor": "closed",
-      "Tapis viking": "closed",
+      "Tapis de nabor": "scheduled",
+      "Tapis viking": "scheduled",
       "Tc du pleney": "open",
       "Tk bouchet": "closed",
       "Tk du poireau 1": "closed",
@@ -26,16 +26,16 @@
       "Tk mas verjus": "closed",
       "Tph de nyon": "open",
       "Ts de la crusaz": "closed",
-      "Ts de nabor": "closed",
+      "Ts de nabor": "scheduled",
       "Ts des fys": "closed",
       "Ts des mouilles": "closed",
-      "Ts des raverettes": "closed",
+      "Ts des raverettes": "scheduled",
       "Ts du pr\u00e9 favre": "closed",
-      "Ts les t\u00eates": "closed",
-      "Ts pointe de nyon": "closed",
-      "Tsd belv\u00e9d\u00e8re": "closed",
-      "Tsd chamossi\u00e8re": "closed",
-      "Tsd les troncs": "closed"
+      "Ts les t\u00eates": "scheduled",
+      "Ts pointe de nyon": "scheduled",
+      "Tsd belv\u00e9d\u00e8re": "scheduled",
+      "Tsd chamossi\u00e8re": "scheduled",
+      "Tsd les troncs": "scheduled"
     }
   },
   "ll": [
@@ -44,11 +44,11 @@
   ],
   "name": "Morzine (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797696981144,
+    "lifts": 1797697869212,
     "opening": 1797695152811,
-    "trails": 1797696981144,
+    "trails": 1797697869212,
     "weather": 0,
-    "webcams": 1797696964430
+    "webcams": 1797697855297
   },
   "trails": {
     "list": [
@@ -74,19 +74,19 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les freux",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les granges",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les paquerages",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -98,7 +98,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les raverettes",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -110,7 +110,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "L'aigle rouge",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -278,13 +278,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le t\u00e9tras",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les choucas",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -302,13 +302,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les arbis",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Les blanchots",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -324,10 +324,10 @@
       }
     ],
     "stats": {
-      "closed": 41,
+      "closed": 32,
       "hold": 0,
       "open": 0,
-      "scheduled": 4
+      "scheduled": 13
     }
   }
 }
