@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-18T21:30:49Z",
+  "fetchedAt": "2026-12-19T12:30:04Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 9,
-      "hold": 0,
-      "open": 0,
+      "closed": 5,
+      "hold": 2,
+      "open": 2,
       "percentage": {
-        "closed": 100,
-        "hold": 0,
-        "open": 0,
+        "closed": 55.5,
+        "hold": 22.2,
+        "open": 22.2,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Aerial Tram": "closed",
-      "Bonaventure Quad": "closed",
+      "Bonaventure Quad": "hold",
       "Flyer Quad": "closed",
-      "Jet Triple": "closed",
+      "Jet Triple": "open",
       "Metro Quad": "closed",
-      "Stateside Carpet": "closed",
-      "Taxi Quad": "closed",
+      "Stateside Carpet": "open",
+      "Taxi Quad": "hold",
       "Tramside Carpet": "closed",
       "Village Double": "closed"
     }
@@ -33,18 +33,18 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1797628522373,
-    "opening": 1797628515279,
-    "trails": 1797628522373,
-    "weather": 1797624060140,
-    "webcams": 1797628515279
+    "lifts": 1797682538588,
+    "opening": 1797681640771,
+    "trails": 1797682538588,
+    "weather": 1797679875896,
+    "webcams": 1797682531452
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Chalet Meadow",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -89,7 +89,7 @@
       {
         "level": "green",
         "name": "Queen's Highway",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -379,7 +379,7 @@
       {
         "level": "terrainPark",
         "name": "Shakedown Park",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "terrainPark",
@@ -518,18 +518,18 @@
       }
     ],
     "stats": {
-      "closed": 87,
+      "closed": 84,
       "hold": 0,
-      "open": 8,
+      "open": 11,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Chance Snow Showers",
-    "date": "2026-12-18",
+    "conditions": "Chance Snow Showers then Mostly Cloudy",
+    "date": "2026-12-19",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 28
+      "max": 22
     },
-    "text": "A chance of snow showers after 5pm. Mostly cloudy, with a high near 28. Southwest wind 7 to 10 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "A chance of snow showers before 7am, then a slight chance of snow between 7am and 9am. Mostly cloudy, with a high near 22. West wind 2 to 15 mph, with gusts as high as 28 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible."
   }
 }
