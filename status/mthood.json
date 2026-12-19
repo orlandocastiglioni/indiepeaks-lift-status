@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-19T18:00:07Z",
+  "fetchedAt": "2026-12-19T23:45:51Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 5,
+      "open": 6,
       "percentage": {
         "closed": 36.3,
         "hold": 0,
-        "open": 45.4,
-        "scheduled": 18.1
+        "open": 54.5,
+        "scheduled": 9
       },
-      "scheduled": 2
+      "scheduled": 1
     },
     "status": {
       "Ballroom Carpet": "open",
@@ -22,7 +22,7 @@
       "Daisy": "scheduled",
       "Easy Rider": "open",
       "Heather": "closed",
-      "Hood River Express": "scheduled",
+      "Hood River Express": "open",
       "Mt. Hood Express": "open",
       "Shooting Star Express": "open",
       "Stadium Express": "closed",
@@ -35,44 +35,14 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797702336139,
-    "opening": 1797702329248,
-    "trails": 1797702337507,
-    "weather": 1797696065438,
-    "webcams": 1797702329248
+    "lifts": 1797723034282,
+    "opening": 1797721255592,
+    "trails": 1797723036061,
+    "weather": 1797719432906,
+    "webcams": 1797723027516
   },
   "trails": {
     "list": [
-      {
-        "level": "green",
-        "name": "Sahalie Falls Road",
-        "status": "open"
-      },
-      {
-        "level": "green",
-        "name": "Stump Lane",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Lower Hanel Loop",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Raven Way",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Upper Hanel Loop",
-        "status": "open"
-      },
-      {
-        "level": "black",
-        "name": "Inner Cheeseroll",
-        "status": "open"
-      },
       {
         "level": "green",
         "name": "HRM Meadows",
@@ -85,7 +55,17 @@
       },
       {
         "level": "green",
+        "name": "Sahalie Falls Road",
+        "status": "closed"
+      },
+      {
+        "level": "green",
         "name": "Sprint Loop",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Stump Lane",
         "status": "closed"
       },
       {
@@ -111,6 +91,26 @@
       {
         "level": "blue",
         "name": "Lower HRM Lodge Access",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Hanel Loop",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Raven Way",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Hanel Loop",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Inner Cheeseroll",
         "status": "closed"
       },
       {
@@ -205,14 +205,14 @@
       }
     ],
     "stats": {
-      "closed": 20,
+      "closed": 26,
       "hold": 0,
-      "open": 6,
+      "open": 0,
       "scheduled": 6
     }
   },
   "weather": {
-    "conditions": "Snow",
+    "conditions": "Light Snow",
     "date": "2026-12-19",
     "icon": [
       "basecloud",
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 32
     },
-    "text": "Snow before 3pm, then snow and patchy fog. Cloudy. High near 32, with temperatures falling to around 28 in the afternoon. East southeast wind 0 to 5 mph. Chance of precipitation is 100%. New snow accumulation of 9 to 13 inches possible."
+    "text": "Snow. Cloudy. High near 32, with temperatures falling to around 27 in the afternoon. Northeast wind around 3 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 6 inches possible."
   }
 }
