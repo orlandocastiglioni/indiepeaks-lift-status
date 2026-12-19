@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-19T01:15:16Z",
+  "fetchedAt": "2026-12-19T06:15:22Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 8,
       "hold": 0,
-      "open": 3,
+      "open": 0,
       "percentage": {
         "closed": 61.5,
         "hold": 0,
-        "open": 23,
-        "scheduled": 15.3
+        "open": 0,
+        "scheduled": 38.4
       },
-      "scheduled": 2
+      "scheduled": 5
     },
     "status": {
-      "Blue Ridge Express": "open",
+      "Blue Ridge Express": "scheduled",
       "Competition": "closed",
       "Conquest": "closed",
-      "Coyote": "open",
+      "Coyote": "scheduled",
       "Discovery": "closed",
       "Easy Rider": "closed",
       "Exhibition": "closed",
       "Mountain High Express": "closed",
       "Moving Carpet East": "closed",
-      "Moving Carpet West Long": "open",
+      "Moving Carpet West Long": "scheduled",
       "Moving Carpet West Short": "scheduled",
       "Roadrunner": "closed",
       "Snowflake": "scheduled"
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1797642059901,
-    "opening": 1797640249904,
-    "trails": 1797642059901,
-    "weather": 1797642063307,
-    "webcams": 1797642051420
+    "lifts": 1797660077389,
+    "opening": 1797660069338,
+    "trails": 1797660077388,
+    "weather": 1797657354031,
+    "webcams": 1797660069338
   },
   "trails": {
     "list": [
@@ -304,11 +304,11 @@
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-12-18",
+    "conditions": "Mostly Clear",
+    "date": "2026-12-19",
     "icon": [
       "basenone",
-      "icon-sun"
+      "icon-moon"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -317,8 +317,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 59
+      "max": 44
     },
-    "text": "Sunny, with a high near 59. Northeast wind around 5 mph."
+    "text": "Mostly clear, with a low around 44. Northeast wind around 5 mph."
   }
 }
