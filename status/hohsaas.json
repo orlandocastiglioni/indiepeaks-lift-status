@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-19T07:30:32Z",
+  "fetchedAt": "2026-12-19T07:45:12Z",
   "href": "https://www.hohsaas.ch",
   "id": "hohsaas",
   "lifts": {
-    "reportedAt": "2026-12-19T07:15:00.000Z",
+    "reportedAt": "2026-12-19T07:30:00.000Z",
     "stats": {
-      "closed": 9,
+      "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "percentage": {
-        "closed": 100,
+        "closed": 33.3,
         "hold": 0,
-        "open": 0,
+        "open": 66.6,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Bodu (Saas-Balen)": "closed",
-      "F\u00f6rderband Kinderland": "closed",
-      "F\u00f6rderband Pipo": "closed",
+      "F\u00f6rderband Kinderland": "open",
+      "F\u00f6rderband Pipo": "open",
       "Kreuzboden": "closed",
-      "Kreuzboden - Hohsaas": "closed",
-      "Saas-Grund - Kreuzboden": "closed",
-      "Sandiger Boden": "closed",
+      "Kreuzboden - Hohsaas": "open",
+      "Saas-Grund - Kreuzboden": "open",
+      "Sandiger Boden": "open",
       "Ziebel (Dorflift)": "closed",
-      "Zwischenstation Trift": "closed"
+      "Zwischenstation Trift": "open"
     }
   },
   "ll": [
@@ -34,11 +34,11 @@
   ],
   "name": "Hohsaas",
   "timestamp": {
-    "lifts": 1797664539482,
+    "lifts": 1797665444226,
     "opening": 1797664533702,
-    "trails": 1797664539481,
+    "trails": 1797665444226,
     "weather": 0,
-    "webcams": 1797664533702
+    "webcams": 1797665435366
   },
   "trails": {
     "list": [
@@ -58,13 +58,13 @@
         "grade": "rot",
         "level": "black",
         "name": "2 Weissmiespiste",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rot",
         "level": "black",
         "name": "2a T\u00e4lli",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rot",
@@ -76,19 +76,19 @@
         "grade": "blau",
         "level": "blue",
         "name": "4 Sandiger Boden",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "blau",
         "level": "blue",
         "name": "5 Snowland",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rot",
         "level": "black",
         "name": "6 Trift",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rot",
@@ -119,11 +119,11 @@
         "status": "scheduled"
       }
     ],
-    "reportedAt": "2026-12-19T07:15:00.000Z",
+    "reportedAt": "2026-12-19T07:30:00.000Z",
     "stats": {
-      "closed": 12,
+      "closed": 7,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "scheduled": 1
     }
   }
