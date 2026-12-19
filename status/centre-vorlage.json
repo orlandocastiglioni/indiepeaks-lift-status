@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-17T19:00:47Z",
+  "fetchedAt": "2026-12-19T18:15:24Z",
   "href": "https://conditions.centrevorlage.ca/",
   "id": "centre-vorlage",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 100,
+        "closed": 75,
         "hold": 0,
-        "open": 0,
+        "open": 25,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Birch": "closed",
+      "Birch": "open",
       "Magic Carpet": "closed",
       "North": "closed",
       "Pente Douce": "closed"
@@ -28,11 +28,11 @@
   ],
   "name": "Centre Vorlage",
   "timestamp": {
-    "lifts": 1797533162717,
-    "opening": 1797529559514,
-    "trails": 1797533162717,
+    "lifts": 1797703216887,
+    "opening": 1797702329244,
+    "trails": 1797703216887,
     "weather": 0,
-    "webcams": 1797533152663
+    "webcams": 1797703210209
   },
   "trails": {
     "list": [
@@ -44,7 +44,7 @@
       {
         "level": "blue",
         "name": "Birch Valley",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -138,9 +138,9 @@
       }
     ],
     "stats": {
-      "closed": 20,
+      "closed": 19,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "scheduled": 0
     }
   }
