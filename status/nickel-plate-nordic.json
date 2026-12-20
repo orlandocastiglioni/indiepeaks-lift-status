@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T15:15:02Z",
+  "fetchedAt": "2026-12-20T15:30:09Z",
   "href": "https://nickelplatenordic.org/",
   "id": "nickel-plate-nordic",
   "ll": [
@@ -10,9 +10,9 @@
   "timestamp": {
     "lifts": 0,
     "opening": 1797778835036,
-    "trails": 1797778862199,
+    "trails": 1797779735929,
     "weather": 0,
-    "webcams": 1797778835036
+    "webcams": 1797779705730
   },
   "trails": {
     "hazards": {
@@ -23,9 +23,12 @@
       "K-9": true,
       "Mumby's Loop": true,
       "Panorama Ridge": true,
+      "Reimer's East": true,
+      "Reimer's Reach": true,
       "Silverside": true,
       "Upper Meadow": true,
       "Vindicator": true,
+      "Winter's": true,
       "Winter's Creek Road": true,
       "Winter's Meadows": true
     },
@@ -58,12 +61,12 @@
       {
         "level": "black",
         "name": "Reimer's Reach",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "Winter's",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -168,7 +171,7 @@
       {
         "level": "black",
         "name": "Reimer's East",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -191,10 +194,10 @@
         "status": "hold"
       }
     ],
-    "reportedAt": "2026-12-20T14:45:19.000Z",
+    "reportedAt": "2026-12-20T14:55:12.000Z",
     "stats": {
-      "closed": 5,
-      "hold": 12,
+      "closed": 2,
+      "hold": 15,
       "open": 15,
       "scheduled": 0
     }
