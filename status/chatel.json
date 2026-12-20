@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-20T07:45:14Z",
+  "fetchedAt": "2026-12-20T08:00:01Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 7.8,
         "hold": 0,
-        "open": 0,
-        "scheduled": 92.1
+        "open": 2.6,
+        "scheduled": 89.4
       },
-      "scheduled": 35
+      "scheduled": 34
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "scheduled",
       "Tapis super-ch\u00e2tel": "scheduled",
-      "Tc super-ch\u00e2tel": "scheduled",
+      "Tc super-ch\u00e2tel": "open",
       "Tk chalet neuf 1": "scheduled",
       "Tk chalet neuf 2": "scheduled",
       "Tk chermeu": "closed",
@@ -62,9 +62,9 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797751863659,
+    "lifts": 1797752734389,
     "opening": 1797749156697,
-    "trails": 1797751863659,
+    "trails": 1797752734389,
     "weather": 0,
     "webcams": 1797751848827
   },
@@ -128,7 +128,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le boude superieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -146,7 +146,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le boude inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
       "open": 1,
-      "scheduled": 75
+      "scheduled": 73
     }
   }
 }
