@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-20T08:00:01Z",
+  "fetchedAt": "2026-12-20T08:15:49Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 1,
+      "open": 4,
       "percentage": {
         "closed": 7.8,
         "hold": 0,
-        "open": 2.6,
-        "scheduled": 89.4
+        "open": 10.5,
+        "scheduled": 81.5
       },
-      "scheduled": 34
+      "scheduled": 31
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "scheduled",
@@ -49,11 +49,11 @@
       "Tsd de pierre longue": "scheduled",
       "Tsd de pr\u00e9 la joux": "scheduled",
       "Tsd des rochassons": "scheduled",
-      "Tsd du linga": "scheduled",
-      "Tsd gabelou": "scheduled",
+      "Tsd du linga": "open",
+      "Tsd gabelou": "open",
       "Tsd les combes": "scheduled",
       "Tsd morclan": "scheduled",
-      "Tsd portes du soleil": "scheduled"
+      "Tsd portes du soleil": "open"
     }
   },
   "ll": [
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797752734389,
-    "opening": 1797749156697,
-    "trails": 1797752734389,
+    "lifts": 1797753626397,
+    "opening": 1797753610550,
+    "trails": 1797753626397,
     "weather": 0,
-    "webcams": 1797751848827
+    "webcams": 1797753610550
   },
   "trails": {
     "list": [
@@ -74,25 +74,25 @@
         "grade": "verte",
         "level": "green",
         "name": "Coquelet",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "D\u00e9butant",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Poussin",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Tapis super",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -110,7 +110,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Chanterelle",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -140,7 +140,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Maxime",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -158,7 +158,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Chermillon bleu",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -194,19 +194,19 @@
         "grade": "rouge",
         "level": "black",
         "name": "La variante",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Barbossine",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Ombrieux",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -338,31 +338,31 @@
         "grade": "verte",
         "level": "green",
         "name": "La belette superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Les covagnys",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Les rubis",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Tapis",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "La belette inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -398,7 +398,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les rennes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -416,7 +416,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La casse-noisette inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -452,7 +452,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Les rhododendrons inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
@@ -464,7 +464,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Les rhododendrons superieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 2,
+      "closed": 9,
       "hold": 0,
-      "open": 1,
-      "scheduled": 73
+      "open": 13,
+      "scheduled": 54
     }
   }
 }

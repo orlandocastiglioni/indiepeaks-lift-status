@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-19T17:45:27Z",
+  "fetchedAt": "2026-12-20T08:15:49Z",
   "href": "https://www.orcieres.com/en/live/resort-openings/",
   "id": "orcieres-merlette-1850",
   "lifts": {
-    "reportedAt": "2026-12-19T10:11:00.000Z",
+    "reportedAt": "2026-12-20T02:01:00.000Z",
     "stats": {
-      "closed": 29,
+      "closed": 22,
       "hold": 0,
-      "open": 0,
+      "open": 7,
       "percentage": {
-        "closed": 100,
+        "closed": 75.8,
         "hold": 0,
-        "open": 0,
+        "open": 24.1,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,9 +19,9 @@
     "status": {
       "LA CROIX DU LOURET": "closed",
       "LE LOURET": "closed",
-      "TAPIS DU CLOT": "closed",
-      "TAPIS ESF": "closed",
-      "TAPIS ETOILE": "closed",
+      "TAPIS DU CLOT": "open",
+      "TAPIS ESF": "open",
+      "TAPIS ETOILE": "open",
       "TAPIS LUTIN": "closed",
       "TELECORDE": "closed",
       "TK BABY": "closed",
@@ -32,19 +32,19 @@
       "TK DE MEOLLION 2": "closed",
       "TK DES MARCHES": "closed",
       "TK DU TORRENT": "closed",
-      "TK JARDIN": "closed",
+      "TK JARDIN": "open",
       "TK ROCHER": "closed",
       "TK SCHUSSEIS 1": "closed",
       "TK SCHUSSEIS 2": "closed",
       "TK SNOW PARK": "closed",
       "TK TRAIT D' UNION": "closed",
-      "TMX DROUVET 1": "closed",
+      "TMX DROUVET 1": "open",
       "TMX DROUVET 2": "closed",
       "TMX ROCHEROUSSE": "closed",
       "TS CROZE DES HOMMES": "closed",
-      "TS DU SOLEIL": "closed",
+      "TS DU SOLEIL": "open",
       "TS GNOUROU": "closed",
-      "TSD DE LA MUANDE": "closed",
+      "TSD DE LA MUANDE": "open",
       "TSD DES ESTARIS": "closed"
     }
   },
@@ -54,11 +54,11 @@
   ],
   "name": "Orci\u00e8res Merlette 1850",
   "timestamp": {
-    "lifts": 1797701509199,
-    "opening": 1797699667126,
-    "trails": 1797701509198,
+    "lifts": 1797753707090,
+    "opening": 1797753610554,
+    "trails": 1797753707090,
     "weather": 0,
-    "webcams": 1797701438708
+    "webcams": 1797753610554
   },
   "trails": {
     "list": [
@@ -66,13 +66,13 @@
         "grade": "verte",
         "level": "terrainPark",
         "name": "JARDIN",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "terrainPark",
         "name": "PIOUPIOU",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -123,10 +123,46 @@
         "status": "closed"
       },
       {
+        "grade": "verte",
+        "level": "green",
+        "name": "SCHUSSEIS 1",
+        "status": "open"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "SCHUSSEIS 2",
+        "status": "open"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "CHARPENET",
+        "status": "open"
+      },
+      {
         "grade": "bleue",
         "level": "blue",
         "name": "PY MARTY",
         "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "LES CLOTS",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "MEOLLION",
+        "status": "open"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "LES GENDARMES",
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -149,8 +185,20 @@
       {
         "grade": "verte",
         "level": "green",
+        "name": "ROCHER",
+        "status": "open"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
         "name": "ROCHEBRUNE",
         "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "MARMOTTE",
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -231,11 +279,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-19T10:11:00.000Z",
+    "reportedAt": "2026-12-20T02:01:00.000Z",
     "stats": {
-      "closed": 28,
+      "closed": 26,
       "hold": 0,
-      "open": 0,
+      "open": 10,
       "scheduled": 0
     }
   }
