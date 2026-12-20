@@ -1,21 +1,26 @@
 {
-  "fetchedAt": "2026-12-03T09:01:09Z",
-  "href": "https://www.ok-bergbahnen.com/skigebiete/status-anlagen-pisten-wege/",
+  "fetchedAt": "2026-12-20T22:30:14Z",
+  "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "ifen",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 0,
+        "hold": 0,
+        "open": 100,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Gaisb\u00fchllift": "open",
+      "Ifen I": "open",
+      "Ifen II": "open",
+      "Olympiabahn": "open"
+    }
   },
   "ll": [
     10.108,
@@ -23,18 +28,89 @@
   ],
   "name": "Ifen (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1796288447495,
-    "opening": 1796288442147,
-    "trails": 1796288447493,
+    "lifts": 1797805053775,
+    "opening": 1797805499045,
+    "trails": 1797805053773,
     "weather": 0,
     "webcams": 0
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Hahnenk\u00f6pfle-Abfahrt (obere Sektion)",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Hahnenk\u00f6pfle-Abfahrt (untere Sektion)",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Sch\u00e4falp-Abfahrt (blau)",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Ski-Gleitweg K\u00fcren",
+        "status": "open"
+      },
+      {
+        "name": "Gaisb\u00fchl-Pisten",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Ifen-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Olympiaabfahrt & Olympiahang",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Kellerloch-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Ski-Gleitweg Gottesacker",
+        "status": "closed"
+      },
+      {
+        "grade": "Route Schwer",
+        "level": "doubleBlack",
+        "name": "Route Kellerloch",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Sch\u00e4falp-Abfahrt (rot)",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Ifenh\u00fctte-Abfahrt",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 7,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "scheduled": 0
     }
   }

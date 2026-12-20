@@ -1,21 +1,29 @@
 {
-  "fetchedAt": "2026-12-03T09:01:09Z",
-  "href": "https://www.ok-bergbahnen.com/skigebiete/status-anlagen-pisten-wege/",
+  "fetchedAt": "2026-12-20T22:30:14Z",
+  "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "soellereck",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 14.2,
+        "hold": 0,
+        "open": 85.7,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "H\u00f6llwieslift": "open",
+      "Ochsenh\u00f6flelift": "open",
+      "Schrattenwangbahn": "open",
+      "S\u00f6llereckbahn": "open",
+      "S\u00f6llis Winterwelt 1": "open",
+      "S\u00f6llis Winterwelt 2": "open",
+      "Wannenk\u00f6pflelift": "closed"
+    }
   },
   "ll": [
     10.254,
@@ -23,18 +31,97 @@
   ],
   "name": "S\u00f6llereck (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1796288447495,
-    "opening": 1796288442161,
-    "trails": 1796288447493,
+    "lifts": 1797805053775,
+    "opening": 1797805499048,
+    "trails": 1797805053774,
     "weather": 0,
     "webcams": 0
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Familienabfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Schrattenwang",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "H\u00f6llenritt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Panoramahang",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Hexenschuss",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Slalomhang",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "S\u00f6llis Winterwelt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Zauberwald",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Dr\u00fcckeberger",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Ochsenh\u00f6fle",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Himmelfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Wannebe",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "S\u00f6llis Home-Run",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 6,
       "hold": 0,
-      "open": 0,
+      "open": 7,
       "scheduled": 0
     }
   }

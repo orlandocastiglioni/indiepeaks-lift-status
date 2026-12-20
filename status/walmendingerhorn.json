@@ -1,21 +1,28 @@
 {
-  "fetchedAt": "2026-12-03T09:01:09Z",
-  "href": "https://www.ok-bergbahnen.com/skigebiete/status-anlagen-pisten-wege/",
+  "fetchedAt": "2026-12-20T22:30:14Z",
+  "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "walmendingerhorn",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 6,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Doppelsessellift Walmendingerhorn": "closed",
+      "Jedermannlift": "closed",
+      "Mooslift": "closed",
+      "Muttelberg": "closed",
+      "Walmendingerhornbahn": "closed",
+      "Wildentallift": "closed"
+    }
   },
   "ll": [
     10.145,
@@ -23,16 +30,103 @@
   ],
   "name": "Walmendingerhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1796288447495,
-    "opening": 1796288442162,
-    "trails": 1796288447493,
+    "lifts": 1797805053775,
+    "opening": 1797805499049,
+    "trails": 1797805053774,
     "weather": 0,
     "webcams": 0
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Jedermannpiste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Walmendingerhorn-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Talabfahrt Walmendingerhorn",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Doppelsessellift-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Muttelberg-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Route Schwer",
+        "level": "doubleBlack",
+        "name": "Route Muttelberg",
+        "status": "closed"
+      },
+      {
+        "grade": "Route Schwer",
+        "level": "doubleBlack",
+        "name": "Route Steilhang",
+        "status": "closed"
+      },
+      {
+        "grade": "Route",
+        "level": "black",
+        "name": "Route L\u00fcchlemulde",
+        "status": "closed"
+      },
+      {
+        "name": "Skiweg Mais\u00e4ss-Moos",
+        "status": "closed"
+      },
+      {
+        "grade": "Route Schwer",
+        "level": "doubleBlack",
+        "name": "Route B\u00fchlalpe - Heudohle",
+        "status": "closed"
+      },
+      {
+        "name": "Moosliftpiste",
+        "status": "closed"
+      },
+      {
+        "name": "Skiweg Moos-Jedermann",
+        "status": "closed"
+      },
+      {
+        "name": "Spur Moos-Zaferna",
+        "status": "closed"
+      },
+      {
+        "name": "Skiweg Zaferna-Moos",
+        "status": "closed"
+      },
+      {
+        "name": "Wildental-Piste",
+        "status": "closed"
+      },
+      {
+        "name": "Wildental Waldabfahrt",
+        "status": "closed"
+      },
+      {
+        "name": "Wildental Panoramaabfahrt",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 17,
       "hold": 0,
       "open": 0,
       "scheduled": 0

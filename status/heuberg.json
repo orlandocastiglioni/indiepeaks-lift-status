@@ -1,21 +1,31 @@
 {
-  "fetchedAt": "2026-12-03T09:01:09Z",
-  "href": "https://www.ok-bergbahnen.com/skigebiete/status-anlagen-pisten-wege/",
+  "fetchedAt": "2026-12-20T22:30:14Z",
+  "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "heuberg",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 7,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 22.2,
+        "hold": 0,
+        "open": 77.7,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Doppelsessellift Zaferna": "open",
+      "F\u00f6rderband Sch\u00fctzab\u00fchl": "open",
+      "Heubergbahn": "open",
+      "Heubergmuldelift": "open",
+      "Hubertuslift": "closed",
+      "Parsennbahn": "open",
+      "Schl\u00f6\u00dflelift": "closed",
+      "Sch\u00f6ntallift": "open",
+      "Skikuli Parsenn": "open"
+    }
   },
   "ll": [
     10.174,
@@ -23,18 +33,105 @@
   ],
   "name": "Heuberg (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1796288447495,
-    "opening": 1796288442143,
-    "trails": 1796288447493,
+    "lifts": 1797805053775,
+    "opening": 1797805499045,
+    "trails": 1797805053773,
     "weather": 0,
     "webcams": 0
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Parsenn-Abfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Heubergmulde-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Sch\u00f6ntal-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Heuberg-Parsenn-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Parsenn-Heuberg-Piste",
+        "status": "open"
+      },
+      {
+        "name": "Skikulipiste",
+        "status": "open"
+      },
+      {
+        "name": "Zaferna Waldabfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Sonnenhang-Piste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Hubertus-Piste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Heuberg-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Burmi-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Hirschegg-Mittelberg-Gleitweg",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Mittelberg-Hirschegg Gleitweg",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Luggi-Leitner-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Schl\u00f6ssle Abfahrt",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 9,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "scheduled": 0
     }
   }

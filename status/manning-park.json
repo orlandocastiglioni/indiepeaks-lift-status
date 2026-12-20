@@ -1,21 +1,28 @@
 {
-  "fetchedAt": "2026-12-07T19:00:23Z",
+  "fetchedAt": "2026-12-20T22:30:14Z",
   "href": "https://manningpark.com/weather-webcams-trail-stats/",
   "id": "manning-park",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 16.6,
+        "hold": 0,
+        "open": 83.3,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Bear Chair": "open",
+      "Blue Chair": "open",
+      "Handle Tow": "open",
+      "Polar Coaster": "closed",
+      "T-Bar": "open",
+      "Whiskey Jack Carpet": "open"
+    }
   },
   "ll": [
     -120.91434120055804,
@@ -23,18 +30,235 @@
   ],
   "name": "Manning Park",
   "timestamp": {
-    "lifts": 1796669136319,
-    "opening": 1796666468933,
-    "trails": 1796669136319,
+    "lifts": 1797805051965,
+    "opening": 1797805499046,
+    "trails": 1797805052135,
     "weather": 0,
-    "webcams": 1796669121156
+    "webcams": 0
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "grade": "Beginner",
+        "level": "green",
+        "name": "Wagon Trail",
+        "status": "open"
+      },
+      {
+        "grade": "Beginner",
+        "level": "green",
+        "name": "Old Wagon Trail",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Back Bowl",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Munchers Delight",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Blue Streak",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Race Course",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Blue Face",
+        "status": "open"
+      },
+      {
+        "grade": "Beginner",
+        "level": "green",
+        "name": "Horseshoe",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Hokey's Hollow",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Tree Well",
+        "status": "open"
+      },
+      {
+        "grade": "Beginner",
+        "level": "green",
+        "name": "Loop",
+        "status": "open"
+      },
+      {
+        "grade": "Beginner",
+        "level": "green",
+        "name": "Cross Over",
+        "status": "open"
+      },
+      {
+        "grade": "Beginner",
+        "level": "green",
+        "name": "Junction",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Chit-Chat",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Gravity Bowl",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Big Spruce",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Gully",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Orange Streak",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Tower Six",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Mogul Hill",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Featherstone",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Featherstone Special",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Shadow",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Coming Home",
+        "status": "open"
+      },
+      {
+        "grade": "Intermediate",
+        "level": "blue",
+        "name": "Fool Hen",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Timber Cruise",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Snag",
+        "status": "open"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Lower Snag",
+        "status": "closed"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Sun Step Traverse",
+        "status": "closed"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Sun Step",
+        "status": "closed"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Apple Bowl",
+        "status": "closed"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Out Apple Bowl",
+        "status": "closed"
+      },
+      {
+        "grade": "Advanced",
+        "level": "black",
+        "name": "Apple Bowl Hike",
+        "status": "closed"
+      },
+      {
+        "grade": "Beginner",
+        "level": "green",
+        "name": "Handle Tow",
+        "status": "open"
+      },
+      {
+        "grade": "Beginner",
+        "level": "green",
+        "name": "T-Bar",
+        "status": "open"
+      },
+      {
+        "grade": "Beginner",
+        "level": "green",
+        "name": "Whiskey Jack Carpet",
+        "status": "open"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 6,
       "hold": 0,
-      "open": 0,
+      "open": 30,
       "scheduled": 0
     }
   }
