@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T16:45:35Z",
+  "fetchedAt": "2026-12-20T12:45:49Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1797698105279,
-    "opening": 1797697855301,
-    "trails": 1797698105279,
-    "weather": 1797696971121,
-    "webcams": 1797697855301
+    "lifts": 1797770102811,
+    "opening": 1797769856881,
+    "trails": 1797770102810,
+    "weather": 1797768035331,
+    "webcams": 1797769856881
   },
   "trails": {
     "list": [
@@ -187,7 +187,7 @@
       {
         "level": "green",
         "name": "Bobcat Chute",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -546,18 +546,18 @@
       }
     ],
     "stats": {
-      "closed": 83,
+      "closed": 84,
       "hold": 0,
-      "open": 17,
+      "open": 16,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-19",
+    "conditions": "Chance Light Snow",
+    "date": "2026-12-20",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.356506&lon=-73.870613",
@@ -566,8 +566,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 27
+      "max": 32
     },
-    "text": "Mostly cloudy, with a high near 27. West wind 1 to 8 mph, with gusts as high as 21 mph."
+    "text": "A chance of snow after 10am. Mostly cloudy, with a high near 32. Southwest wind around 3 mph. Chance of precipitation is 40%."
   }
 }
