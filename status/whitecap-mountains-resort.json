@@ -1,21 +1,27 @@
 {
-  "fetchedAt": "2026-11-17T22:00:47Z",
+  "fetchedAt": "2026-12-20T16:45:32Z",
   "href": "https://whitecapresort.com/winter/snow-report",
   "id": "whitecap-mountains-resort",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 80,
+        "hold": 0,
+        "open": 20,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Long Chair": "closed",
+      "Magic Carpet": "closed",
+      "Main Chair": "closed",
+      "Midway Chair": "open",
+      "Triple Chair": "closed"
+    }
   },
   "ll": [
     -90.3969777,
@@ -23,16 +29,242 @@
   ],
   "name": "Whitecap Mountains",
   "timestamp": {
-    "lifts": 1794952228561,
-    "opening": 1794952033876,
-    "trails": 1794952228560,
+    "lifts": 1797784262156,
+    "opening": 1797782468766,
+    "trails": 1797784262156,
     "weather": 0,
-    "webcams": 1794952074498
+    "webcams": 1797784250485
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "LECH",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "SUD BOWL",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "LAXX",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "ACH",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "ARLBERG",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "COURCHEVEL",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "JENNER PASS",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "NAVIGATOR",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "DAVOS",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "SUNDANCE",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "GSTAAD",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "HINTERTUX",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "COURCHEVEL SWITCHBACK",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "NAVIGATOR CROSSOVER",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "SOUTH POLE SLIDE",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "ST. MORITZ",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "CHARMONIZ",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "GRINDENWALD",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "ZURS",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "EDELWEISS",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "TYROL",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "INNSBRUCK",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "GREY EAGLE",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "ALPINE JUNCTION",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "BAD GASTEIN",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "CORTINA",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "NASTAR",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "SCHATZYS",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "GRENOBLE",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "KILIMANJARO",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "ZERMATT",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "MATTERHORN",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "MARY'S MISTAKE",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "LA SIALA",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "VAL DISERE",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "KITZBUEHL",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "GARMISCH",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "SCHWARTZWALD",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "BALZANO",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "SNOWBOARD",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "DRAGON",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "STAR DUST",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "ST. GEORGE",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "DAGGER",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "ORE SHOOT",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 45,
       "hold": 0,
       "open": 0,
       "scheduled": 0

@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-20T12:45:49Z",
+  "fetchedAt": "2026-12-20T16:45:32Z",
   "href": "https://www.raggedmountainresort.com/mountain-report-cams/",
   "id": "ragged-mountain",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 4,
       "hold": 0,
-      "open": 1,
+      "open": 2,
       "percentage": {
-        "closed": 83.3,
+        "closed": 66.6,
         "hold": 0,
-        "open": 16.6,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Barnyard Triple": "closed",
-      "Meadows Carpet": "closed",
+      "Meadows Carpet": "open",
       "Spear Mountain Express": "closed",
       "Summit Six Express": "open",
       "Uphill Route": "closed",
@@ -30,11 +30,11 @@
   ],
   "name": "Ragged Mountain",
   "timestamp": {
-    "lifts": 1797769871268,
-    "opening": 1797769856880,
-    "trails": 1797769871268,
-    "weather": 1797768033346,
-    "webcams": 1797769856880
+    "lifts": 1797784265403,
+    "opening": 1797782468762,
+    "trails": 1797784265402,
+    "weather": 1797783337018,
+    "webcams": 1797784250483
   },
   "trails": {
     "list": [
@@ -337,11 +337,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
+    "conditions": "Partly Sunny then Chance Snow Showers",
     "date": "2026-12-20",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.486305&lon=-71.842003",
@@ -352,6 +352,6 @@
     "temperature": {
       "max": 34
     },
-    "text": "Mostly sunny. High near 34, with temperatures falling to around 28 in the afternoon. Southwest wind 0 to 5 mph."
+    "text": "A chance of snow showers after 3pm. Partly sunny. High near 34, with temperatures falling to around 28 in the afternoon. West wind 0 to 5 mph."
   }
 }
