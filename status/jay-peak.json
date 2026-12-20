@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T18:45:30Z",
+  "fetchedAt": "2026-12-20T21:15:07Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1797791424328,
-    "opening": 1797790577334,
-    "trails": 1797791424328,
-    "weather": 1797790583622,
-    "webcams": 1797791417968
+    "lifts": 1797800464058,
+    "opening": 1797799535925,
+    "trails": 1797800464058,
+    "weather": 1797798632437,
+    "webcams": 1797800456779
   },
   "trails": {
     "list": [
@@ -118,6 +118,11 @@
       },
       {
         "level": "blue",
+        "name": "Angel's Wiggle",
+        "status": "open"
+      },
+      {
+        "level": "blue",
         "name": "Cat Walk",
         "status": "open"
       },
@@ -178,8 +183,18 @@
       },
       {
         "level": "blue",
+        "name": "Middle Northway",
+        "status": "open"
+      },
+      {
+        "level": "blue",
         "name": "Mont L'Entrepide",
         "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Montrealer",
+        "status": "open"
       },
       {
         "level": "blue",
@@ -258,11 +273,6 @@
       },
       {
         "level": "black",
-        "name": "Angel's Wiggle",
-        "status": "open"
-      },
-      {
-        "level": "black",
         "name": "Green Beret",
         "status": "closed"
       },
@@ -308,18 +318,8 @@
       },
       {
         "level": "black",
-        "name": "Middle Northway",
-        "status": "open"
-      },
-      {
-        "level": "black",
         "name": "Middle Northwest Passage",
         "status": "closed"
-      },
-      {
-        "level": "black",
-        "name": "Montrealer",
-        "status": "open"
       },
       {
         "level": "black",
@@ -525,11 +525,11 @@
     }
   },
   "weather": {
-    "conditions": "Partly Sunny then Slight Chance Light Snow",
+    "conditions": "Mostly Cloudy",
     "date": "2026-12-20",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -540,6 +540,6 @@
     "temperature": {
       "max": 26
     },
-    "text": "A slight chance of snow after 5pm. Partly sunny, with a high near 26. South wind around 3 mph. Chance of precipitation is 20%."
+    "text": "Mostly cloudy, with a high near 26. Southwest wind around 8 mph."
   }
 }
