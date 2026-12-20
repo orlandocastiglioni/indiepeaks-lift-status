@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T19:15:52Z",
+  "fetchedAt": "2026-12-20T15:45:51Z",
   "href": "https://www.lostvalleyski.com/trails-conditions/",
   "id": "lost-valley",
   "ll": [
@@ -9,19 +9,39 @@
   "name": "Lost Valley",
   "timestamp": {
     "lifts": 0,
-    "opening": 1795806934690,
-    "trails": 1795806946516,
+    "opening": 1797778835035,
+    "trails": 1797780625511,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1797780617013
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Learning Area w/Cub Carpet",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Pine Grove",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Deer Run",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Big Buck",
+        "status": "open"
+      }
+    ],
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "scheduled": 0
-    },
-    "suppressed": "noneOpen"
+    }
   }
 }
