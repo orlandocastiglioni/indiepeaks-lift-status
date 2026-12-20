@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-20T08:45:40Z",
+  "fetchedAt": "2026-12-20T09:00:57Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 3,
       "hold": 0,
-      "open": 22,
+      "open": 26,
       "percentage": {
-        "closed": 17.1,
+        "closed": 8.5,
         "hold": 0,
-        "open": 62.8,
-        "scheduled": 20
+        "open": 74.2,
+        "scheduled": 17.1
       },
-      "scheduled": 7
+      "scheduled": 6
     },
     "status": {
       "Td4 choucas": "closed",
@@ -21,14 +21,14 @@
       "Td4 mossettes": "scheduled",
       "Td4 zore": "open",
       "Td6 brochaux": "open",
-      "Td6 cases": "closed",
+      "Td6 cases": "open",
       "Td6 chaux fleurie": "open",
       "Td6 fornet": "scheduled",
       "Td6 grandes combes": "open",
       "Td6 lac-intrets": "open",
-      "Td6 lechere": "closed",
+      "Td6 lechere": "open",
       "Td6 proclou": "open",
-      "Td6 prolays": "scheduled",
+      "Td6 prolays": "open",
       "Td6 seraussaix": "open",
       "Tk arare 2": "open",
       "Tk arare1": "closed",
@@ -37,7 +37,7 @@
       "Tk chapelle": "open",
       "Tk chavanette 1": "scheduled",
       "Tk chavanette 2": "scheduled",
-      "Tk des trashers": "closed",
+      "Tk des trashers": "open",
       "Tk dromonts 1": "open",
       "Tk dromonts 2": "open",
       "Tk ecoles 1": "open",
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797755476505,
+    "lifts": 1797756357199,
     "opening": 1797753610548,
-    "trails": 1797755476505,
+    "trails": 1797756357199,
     "weather": 0,
-    "webcams": 1797755462224
+    "webcams": 1797756342910
   },
   "trails": {
     "list": [
@@ -137,13 +137,13 @@
         "grade": "verte",
         "level": "green",
         "name": "Lecherette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Abricotine",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -233,13 +233,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Vautna",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Frontaliere snowcross",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "name": "Snowpark stash",
@@ -247,7 +247,7 @@
       },
       {
         "name": "Rando choco-peaux",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Rando meurianne",
@@ -343,7 +343,7 @@
       },
       {
         "name": "Snowpark chapelle",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -379,7 +379,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Bleue snowpark",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -415,7 +415,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Combe du machon",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 10,
+      "closed": 12,
       "hold": 0,
-      "open": 39,
-      "scheduled": 18
+      "open": 45,
+      "scheduled": 10
     }
   }
 }
