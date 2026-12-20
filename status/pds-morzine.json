@@ -1,38 +1,38 @@
 {
-  "fetchedAt": "2026-12-20T08:30:59Z",
+  "fetchedAt": "2026-12-20T08:45:40Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/morzine/",
   "id": "pds-morzine",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 8,
       "hold": 0,
-      "open": 4,
+      "open": 8,
       "percentage": {
-        "closed": 20,
+        "closed": 40,
         "hold": 0,
-        "open": 20,
-        "scheduled": 60
+        "open": 40,
+        "scheduled": 20
       },
-      "scheduled": 12
+      "scheduled": 4
     },
     "status": {
-      "Tapis de l'aiglon": "scheduled",
+      "Tapis de l'aiglon": "closed",
       "Tapis de nabor": "open",
       "Tapis viking": "open",
       "Tc du pleney": "open",
       "Tk bouchet": "closed",
-      "Tk du poireau 1": "scheduled",
-      "Tk du poireau 2": "scheduled",
+      "Tk du poireau 1": "closed",
+      "Tk du poireau 2": "closed",
       "Tk mas verjus": "closed",
-      "Tph de nyon": "scheduled",
+      "Tph de nyon": "open",
       "Ts de la crusaz": "closed",
-      "Ts de nabor": "scheduled",
+      "Ts de nabor": "open",
       "Ts des fys": "scheduled",
       "Ts des mouilles": "closed",
-      "Ts des raverettes": "scheduled",
-      "Ts du pr\u00e9 favre": "scheduled",
+      "Ts des raverettes": "open",
+      "Ts du pr\u00e9 favre": "closed",
       "Ts les t\u00eates": "scheduled",
-      "Ts pointe de nyon": "scheduled",
+      "Ts pointe de nyon": "open",
       "Tsd belv\u00e9d\u00e8re": "open",
       "Tsd chamossi\u00e8re": "scheduled",
       "Tsd les troncs": "scheduled"
@@ -44,11 +44,11 @@
   ],
   "name": "Morzine (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797754580441,
+    "lifts": 1797755476131,
     "opening": 1797753610554,
-    "trails": 1797754580441,
+    "trails": 1797755476131,
     "weather": 0,
-    "webcams": 1797753610554
+    "webcams": 1797755462234
   },
   "trails": {
     "list": [
@@ -110,7 +110,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "L'aigle rouge",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -326,8 +326,8 @@
     "stats": {
       "closed": 32,
       "hold": 0,
-      "open": 3,
-      "scheduled": 10
+      "open": 4,
+      "scheduled": 9
     }
   }
 }
