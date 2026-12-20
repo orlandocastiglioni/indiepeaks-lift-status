@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-20T05:30:22Z",
+  "fetchedAt": "2026-12-20T07:15:17Z",
   "href": "https://www.baqueira.es/es/estado-de-la-estacion",
   "id": "baqueira-beret",
   "lifts": {
     "stats": {
       "closed": 20,
       "hold": 0,
-      "open": 0,
+      "open": 16,
       "percentage": {
         "closed": 55.5,
         "hold": 0,
-        "open": 0,
-        "scheduled": 44.4
+        "open": 44.4,
+        "scheduled": 0
       },
-      "scheduled": 16
+      "scheduled": 0
     },
     "status": {
-      "CT Bosque": "scheduled",
-      "CT Carreretes": "scheduled",
+      "CT Bosque": "open",
+      "CT Carreretes": "open",
       "CT Era Escaleta 1": "closed",
       "CT Era Escaleta 2": "closed",
       "CT Parc Infantil (Baqueira)": "closed",
       "CT Parc Infantil (Beret)": "closed",
       "CT Pastors": "closed",
       "CT Rabad\u00e0": "closed",
-      "TC Baqueira": "scheduled",
+      "TC Baqueira": "open",
       "TCD Dossau": "closed",
       "TCD Saboredo": "closed",
       "TQ Baciver": "closed",
@@ -34,24 +34,24 @@
       "TQ Saumet": "closed",
       "TQ Tuc de la Llan\u00e7a 1": "closed",
       "TQ Tuc de la Llan\u00e7a 2": "closed",
-      "TS Argulls": "scheduled",
+      "TS Argulls": "open",
       "TS Cap del Port": "closed",
-      "TS Esquir\u00f3s": "scheduled",
-      "TS Manaud": "scheduled",
+      "TS Esquir\u00f3s": "open",
+      "TS Manaud": "open",
       "TS Solei": "closed",
       "TS Teso dera Mina": "closed",
-      "TSD Blanhiblar": "scheduled",
-      "TSD Bonaigua": "scheduled",
-      "TSD Bosque": "scheduled",
-      "TSD Cl\u00f2t der Os": "scheduled",
-      "TSD Dera Reina": "scheduled",
+      "TSD Blanhiblar": "open",
+      "TSD Bonaigua": "open",
+      "TSD Bosque": "open",
+      "TSD Cl\u00f2t der Os": "open",
+      "TSD Dera Reina": "open",
       "TSD Dossau": "closed",
-      "TSD Era Cabana": "scheduled",
-      "TSD Jes\u00fas Serra": "scheduled",
-      "TSD Jorge Jordana": "scheduled",
+      "TSD Era Cabana": "open",
+      "TSD Jes\u00fas Serra": "open",
+      "TSD Jorge Jordana": "open",
       "TSD La Pe\u00fclla": "closed",
-      "TSD Mirador": "scheduled",
-      "TSD Pla de Baqueira": "scheduled"
+      "TSD Mirador": "open",
+      "TSD Pla de Baqueira": "open"
     }
   },
   "ll": [
@@ -60,11 +60,11 @@
   ],
   "name": "Baqueira Beret",
   "timestamp": {
-    "lifts": 1797743742585,
-    "opening": 1797741907895,
-    "trails": 1797743742585,
+    "lifts": 1797750036377,
+    "opening": 1797749156695,
+    "trails": 1797750036377,
     "weather": 0,
-    "webcams": 1797743730449
+    "webcams": 1797750027611
   },
   "trails": {
     "list": [
@@ -78,7 +78,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Antigua Solei",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -102,13 +102,13 @@
         "grade": "azul",
         "level": "blue",
         "name": "Cara Nord",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Carg\u00f2lh",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -120,7 +120,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Dera Cascada",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "itinerario",
@@ -131,13 +131,13 @@
         "grade": "azul",
         "level": "blue",
         "name": "Era Cabana",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verde",
         "level": "green",
         "name": "Era Coma",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "itinerario",
@@ -166,7 +166,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Horat deth Bo",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -178,13 +178,13 @@
         "grade": "negra",
         "level": "doubleBlack",
         "name": "Luis Arias",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Mirador",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -196,7 +196,7 @@
         "grade": "negra",
         "level": "doubleBlack",
         "name": "Pales der Arias",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -231,13 +231,13 @@
         "grade": "azul",
         "level": "blue",
         "name": "Pla de Baqueira 1",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Pla de Baqueira 2",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verde",
@@ -249,37 +249,37 @@
         "grade": "azul",
         "level": "blue",
         "name": "Salida Cara Nord",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Stadium",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Ta Argulls 1",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Ta Argulls 2",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Tamarro",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Ta Orri",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -332,7 +332,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Blanhiblar",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -344,7 +344,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Clot der Os",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -356,7 +356,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Comalada",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -368,13 +368,13 @@
         "grade": "azul",
         "level": "blue",
         "name": "Dera Reina 1",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Dera Reina 2",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -427,7 +427,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Marm\u00f2tes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -487,7 +487,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "R\u00f2ques d'en Maci\u00e0",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -517,25 +517,25 @@
         "grade": "azul",
         "level": "blue",
         "name": "Ta Baqueira 1",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Ta Baqueira 2",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Ta Beret 1",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Ta Beret 2",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -547,13 +547,13 @@
         "grade": "verde",
         "level": "green",
         "name": "Ta Debutants",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Ta Dossau",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -677,7 +677,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Argulls",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -701,7 +701,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Bonaigua",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -827,7 +827,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Obaga",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "negra",
@@ -863,8 +863,8 @@
     "stats": {
       "closed": 99,
       "hold": 0,
-      "open": 0,
-      "scheduled": 34
+      "open": 34,
+      "scheduled": 0
     }
   }
 }
