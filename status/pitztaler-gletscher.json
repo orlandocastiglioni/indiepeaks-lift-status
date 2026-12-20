@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-20T09:45:41Z",
+  "fetchedAt": "2026-12-20T11:15:24Z",
   "href": "https://www.pitztaler-gletscher.at/pistenplan-und-liftstatus",
   "id": "pitztaler-gletscher",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 0,
       "hold": 0,
-      "open": 11,
+      "open": 12,
       "percentage": {
-        "closed": 8.3,
+        "closed": 0,
         "hold": 0,
-        "open": 91.6,
+        "open": 100,
         "scheduled": 0
       },
       "scheduled": 0
@@ -22,7 +22,7 @@
       "Grubenkopf": "open",
       "Hirschtal": "open",
       "Mittagskogel": "open",
-      "Mittelbergbahn": "closed",
+      "Mittelbergbahn": "open",
       "Muttenkopf": "open",
       "Rifflseebahn": "open",
       "Schlepplift Brunnenkogel": "open",
@@ -36,11 +36,11 @@
   ],
   "name": "Pitztaler Gletscher",
   "timestamp": {
-    "lifts": 1797759034396,
-    "opening": 1797757263969,
-    "trails": 1797759034396,
+    "lifts": 1797764429254,
+    "opening": 1797761728086,
+    "trails": 1797764429254,
     "weather": 0,
-    "webcams": 1797759025777
+    "webcams": 1797764420989
   },
   "trails": {
     "list": [
@@ -92,12 +92,12 @@
       {
         "level": "blue",
         "name": "33 Schweizer Weg",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "34 Hoher Rain",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -107,7 +107,7 @@
       {
         "level": "blue",
         "name": "36 Mittelberg",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -196,9 +196,9 @@
       }
     ],
     "stats": {
-      "closed": 10,
+      "closed": 7,
       "hold": 0,
-      "open": 20,
+      "open": 23,
       "scheduled": 0
     }
   }
