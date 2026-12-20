@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-20T01:00:24Z",
+  "fetchedAt": "2026-12-20T05:45:08Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 4,
+      "open": 0,
       "percentage": {
         "closed": 36.3,
         "hold": 0,
-        "open": 36.3,
-        "scheduled": 27.2
+        "open": 0,
+        "scheduled": 63.6
       },
-      "scheduled": 3
+      "scheduled": 7
     },
     "status": {
-      "Ballroom Carpet": "open",
-      "Buttercup": "open",
+      "Ballroom Carpet": "scheduled",
+      "Buttercup": "scheduled",
       "Cascade Express": "closed",
       "Daisy": "scheduled",
-      "Easy Rider": "open",
+      "Easy Rider": "scheduled",
       "Heather": "closed",
       "Hood River Express": "scheduled",
-      "Mt. Hood Express": "open",
+      "Mt. Hood Express": "scheduled",
       "Shooting Star Express": "scheduled",
       "Stadium Express": "closed",
       "Vista Express": "closed"
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797727549153,
-    "opening": 1797725759890,
-    "trails": 1797727550730,
-    "weather": 1797726657593,
-    "webcams": 1797727541886
+    "lifts": 1797744637538,
+    "opening": 1797741907901,
+    "trails": 1797744639119,
+    "weather": 1797742839522,
+    "webcams": 1797744631361
   },
   "trails": {
     "list": [
@@ -212,8 +212,8 @@
     }
   },
   "weather": {
-    "conditions": "Light Snow",
-    "date": "2026-12-19",
+    "conditions": "Heavy Snow",
+    "date": "2026-12-20",
     "icon": [
       "basecloud",
       "icon-snowy"
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 32
+      "max": 23
     },
-    "text": "Snow. Cloudy. High near 32, with temperatures falling to around 27 in the afternoon. Northeast wind around 2 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible."
+    "text": "Snow. Cloudy. Low around 23, with temperatures rising to around 25 overnight. North wind 0 to 8 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 16 inches possible."
   }
 }
