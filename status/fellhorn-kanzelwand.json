@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-21T07:45:37Z",
+  "fetchedAt": "2026-12-21T08:00:53Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 2,
+      "open": 4,
       "percentage": {
         "closed": 23,
         "hold": 0,
-        "open": 15.3,
-        "scheduled": 61.5
+        "open": 30.7,
+        "scheduled": 46.1
       },
-      "scheduled": 8
+      "scheduled": 6
     },
     "status": {
       "Fellhorn-Gipfelbahn": "scheduled",
       "Fellhornbahn I": "closed",
-      "Fellhornbahn II": "scheduled",
+      "Fellhornbahn II": "open",
       "Ideallift": "open",
       "Kanzelwandbahn": "scheduled",
       "Kesslerlift": "open",
       "M\u00f6serbahn": "scheduled",
       "Scheidtobel": "closed",
       "Schwandlift": "closed",
-      "See-Eck Bahn": "scheduled",
+      "See-Eck Bahn": "open",
       "Swisscord": "scheduled",
       "Zweil\u00e4nderbahn": "scheduled",
       "Zwerenalpbahn": "scheduled"
@@ -37,11 +37,11 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1797838282544,
+    "lifts": 1797839164891,
     "opening": 1797836429130,
-    "trails": 1797838282544,
+    "trails": 1797839164890,
     "weather": 0,
-    "webcams": 1797838261645
+    "webcams": 1797839142355
   },
   "trails": {
     "list": [
@@ -49,19 +49,19 @@
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Familienabfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Familienabfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Stieralp-Piste",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Mittel",
@@ -215,8 +215,8 @@
     "stats": {
       "closed": 14,
       "hold": 0,
-      "open": 2,
-      "scheduled": 12
+      "open": 5,
+      "scheduled": 9
     }
   }
 }

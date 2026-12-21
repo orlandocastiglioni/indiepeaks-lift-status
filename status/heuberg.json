@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T07:45:37Z",
+  "fetchedAt": "2026-12-21T08:00:53Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "heuberg",
   "lifts": {
@@ -33,11 +33,11 @@
   ],
   "name": "Heuberg (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1797838282544,
+    "lifts": 1797839164891,
     "opening": 1797836429130,
-    "trails": 1797838282544,
+    "trails": 1797839164890,
     "weather": 0,
-    "webcams": 1797838261645
+    "webcams": 1797839142355
   },
   "trails": {
     "list": [
@@ -45,6 +45,18 @@
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Parsenn-Abfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Heuberg-Parsenn-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Parsenn-Heuberg-Piste",
         "status": "open"
       },
       {
@@ -57,18 +69,6 @@
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Sch\u00f6ntal-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Heuberg-Parsenn-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Parsenn-Heuberg-Piste",
         "status": "scheduled"
       },
       {
@@ -131,8 +131,8 @@
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 1,
-      "scheduled": 5
+      "open": 3,
+      "scheduled": 3
     }
   }
 }
