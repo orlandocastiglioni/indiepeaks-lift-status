@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-21T14:30:14Z",
+  "fetchedAt": "2026-12-21T16:15:22Z",
   "href": "https://www.orcieres.com/en/live/resort-openings/",
   "id": "orcieres-merlette-1850",
   "lifts": {
-    "reportedAt": "2026-12-21T08:00:00.000Z",
+    "reportedAt": "2026-12-21T10:01:00.000Z",
     "stats": {
-      "closed": 9,
+      "closed": 29,
       "hold": 0,
-      "open": 20,
+      "open": 0,
       "percentage": {
-        "closed": 31,
+        "closed": 100,
         "hold": 0,
-        "open": 68.9,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,33 +19,33 @@
     "status": {
       "LA CROIX DU LOURET": "closed",
       "LE LOURET": "closed",
-      "TAPIS DU CLOT": "open",
-      "TAPIS ESF": "open",
-      "TAPIS ETOILE": "open",
-      "TAPIS LUTIN": "open",
-      "TELECORDE": "open",
+      "TAPIS DU CLOT": "closed",
+      "TAPIS ESF": "closed",
+      "TAPIS ETOILE": "closed",
+      "TAPIS LUTIN": "closed",
+      "TELECORDE": "closed",
       "TK BABY": "closed",
       "TK BOTTE CROZE": "closed",
-      "TK CHARPENET": "open",
-      "TK DE MANROUSE": "open",
+      "TK CHARPENET": "closed",
+      "TK DE MANROUSE": "closed",
       "TK DE MEOLLION 1": "closed",
       "TK DE MEOLLION 2": "closed",
-      "TK DES MARCHES": "open",
-      "TK DU TORRENT": "open",
-      "TK JARDIN": "open",
+      "TK DES MARCHES": "closed",
+      "TK DU TORRENT": "closed",
+      "TK JARDIN": "closed",
       "TK ROCHER": "closed",
-      "TK SCHUSSEIS 1": "open",
-      "TK SCHUSSEIS 2": "open",
-      "TK SNOW PARK": "open",
+      "TK SCHUSSEIS 1": "closed",
+      "TK SCHUSSEIS 2": "closed",
+      "TK SNOW PARK": "closed",
       "TK TRAIT D' UNION": "closed",
-      "TMX DROUVET 1": "open",
-      "TMX DROUVET 2": "open",
-      "TMX ROCHEROUSSE": "open",
-      "TS CROZE DES HOMMES": "open",
+      "TMX DROUVET 1": "closed",
+      "TMX DROUVET 2": "closed",
+      "TMX ROCHEROUSSE": "closed",
+      "TS CROZE DES HOMMES": "closed",
       "TS DU SOLEIL": "closed",
-      "TS GNOUROU": "open",
-      "TSD DE LA MUANDE": "open",
-      "TSD DES ESTARIS": "open"
+      "TS GNOUROU": "closed",
+      "TSD DE LA MUANDE": "closed",
+      "TSD DES ESTARIS": "closed"
     }
   },
   "ll": [
@@ -54,11 +54,11 @@
   ],
   "name": "Orci\u00e8res Merlette 1850",
   "timestamp": {
-    "lifts": 1797862643317,
-    "opening": 1797860732857,
-    "trails": 1797862643317,
+    "lifts": 1797868934304,
+    "opening": 1797867961207,
+    "trails": 1797868934304,
     "weather": 0,
-    "webcams": 1797862555132
+    "webcams": 1797868842302
   },
   "trails": {
     "list": [
@@ -66,19 +66,19 @@
         "grade": "verte",
         "level": "terrainPark",
         "name": "JARDIN",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "verte",
         "level": "terrainPark",
         "name": "PIOUPIOU",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "verte",
         "level": "terrainPark",
         "name": "SNOW PARK XS",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -90,7 +90,7 @@
         "grade": "verte",
         "level": "terrainPark",
         "name": "BOARDERCROSS XS",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -108,19 +108,19 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES PROVENCAUX",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LES LAUZIERES",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "CAMILE RICOU",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -144,25 +144,25 @@
         "grade": "verte",
         "level": "green",
         "name": "ESPACE DEBUTANT ROCHEROUSSE FONTAINON",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "TORRENT",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "SIRENES",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "ROCHASSON",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -171,28 +171,34 @@
         "status": "closed"
       },
       {
+        "grade": "rouge",
+        "level": "black",
+        "name": "STADE DE ROCHASSON",
+        "status": "scheduled"
+      },
+      {
         "grade": "bleue",
         "level": "blue",
         "name": "FREISSINIERES",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "CHEMIN DES LACS",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "GNOUROU",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "PRELLES",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -240,7 +246,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "LES BOUQUETINS",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -252,13 +258,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES CLOTS",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "MEOLLION",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -270,7 +276,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES GENDARMES",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "noire",
@@ -282,19 +288,19 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "PIERRE NOIRE",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "ROCHER BLANC",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "LES PORTETTES",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "verte",
@@ -324,7 +330,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "LES PEPES",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -366,25 +372,25 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES CRETES",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "MANROUSE",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "BARTAVELLE",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "LES HOMMES",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -459,12 +465,12 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-21T08:00:00.000Z",
+    "reportedAt": "2026-12-21T10:01:00.000Z",
     "stats": {
-      "closed": 23,
+      "closed": 25,
       "hold": 0,
-      "open": 41,
-      "scheduled": 2
+      "open": 14,
+      "scheduled": 28
     }
   }
 }
