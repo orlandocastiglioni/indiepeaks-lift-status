@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-20T21:30:37Z",
+  "fetchedAt": "2026-12-21T12:15:47Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 5,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 100,
+        "closed": 55.5,
         "hold": 0,
-        "open": 0,
+        "open": 44.4,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Aerial Tram": "closed",
-      "Bonaventure Quad": "closed",
+      "Bonaventure Quad": "open",
       "Flyer Quad": "closed",
-      "Jet Triple": "closed",
+      "Jet Triple": "open",
       "Metro Quad": "closed",
-      "Stateside Carpet": "closed",
-      "Taxi Quad": "closed",
+      "Stateside Carpet": "open",
+      "Taxi Quad": "open",
       "Tramside Carpet": "closed",
       "Village Double": "closed"
     }
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1797801324502,
-    "opening": 1797799535925,
-    "trails": 1797801324502,
-    "weather": 1797798632437,
-    "webcams": 1797801317328
+    "lifts": 1797854453767,
+    "opening": 1797852624965,
+    "trails": 1797854453767,
+    "weather": 1797854450066,
+    "webcams": 1797854446351
   },
   "trails": {
     "list": [
@@ -523,23 +523,5 @@
       "open": 11,
       "scheduled": 0
     }
-  },
-  "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-20",
-    "icon": [
-      "icon-cloud",
-      "icon-sunny"
-    ],
-    "notice": {
-      "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
-      "img": "/img/noaa-logo.svg",
-      "site": "noaa.gov",
-      "width": 72
-    },
-    "temperature": {
-      "max": 26
-    },
-    "text": "Mostly cloudy, with a high near 26. Southwest wind around 8 mph."
   }
 }
