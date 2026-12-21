@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-20T14:45:37Z",
+  "fetchedAt": "2026-12-21T13:15:32Z",
   "href": "https://goremountain.com/the-mountain/conditions/",
   "id": "gore-mountain",
   "lifts": {
     "stats": {
-      "closed": 11,
-      "hold": 0,
+      "closed": 10,
+      "hold": 1,
       "open": 4,
       "percentage": {
-        "closed": 73.3,
-        "hold": 0,
+        "closed": 66.6,
+        "hold": 6.6,
         "open": 26.6,
         "scheduled": 0
       },
@@ -22,7 +22,7 @@
       "Greenway Conveyor": "closed",
       "High Peaks Quad": "closed",
       "Hudson Chair": "closed",
-      "J-Bar": "closed",
+      "J-Bar": "hold",
       "North Quad": "open",
       "Northwoods Gondola": "open",
       "Straight Brook Quad": "closed",
@@ -39,11 +39,11 @@
   ],
   "name": "Gore Mountain",
   "timestamp": {
-    "lifts": 1797777202790,
-    "opening": 1797774350631,
-    "trails": 1797777202790,
-    "weather": 1797774357731,
-    "webcams": 1797777062995
+    "lifts": 1797858199064,
+    "opening": 1797856237934,
+    "trails": 1797858199063,
+    "weather": 1797852631835,
+    "webcams": 1797858029848
   },
   "trails": {
     "list": [
@@ -636,11 +636,11 @@
     }
   },
   "weather": {
-    "conditions": "Chance Light Snow",
-    "date": "2026-12-20",
+    "conditions": "Chance Light Snow then Mostly Sunny",
+    "date": "2026-12-21",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.672653&lon=-74.007172",
@@ -649,8 +649,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 30
+      "max": 35
     },
-    "text": "A chance of snow after 10am. Partly sunny, with a high near 30. Southwest wind around 6 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible."
+    "text": "A chance of snow before 7am. Mostly sunny, with a high near 35. West wind 14 to 18 mph, with gusts as high as 36 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible."
   }
 }
