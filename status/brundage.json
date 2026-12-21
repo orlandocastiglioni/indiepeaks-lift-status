@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-21T16:00:37Z",
+  "fetchedAt": "2026-12-21T17:15:14Z",
   "href": "https://brundage.com/grooming-report/",
   "id": "brundage",
   "lifts": {
     "stats": {
       "closed": 0,
-      "hold": 7,
-      "open": 0,
+      "hold": 5,
+      "open": 2,
       "percentage": {
         "closed": 0,
-        "hold": 100,
-        "open": 0,
+        "hold": 71.4,
+        "open": 28.5,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Bear Chair": "hold",
+      "Bear Chair": "open",
       "Blue Bird Express": "hold",
       "Centennial Express": "hold",
       "Easy Rider Conveyor": "hold",
-      "Easy Street Triple Chair Lift": "hold",
+      "Easy Street Triple Chair Lift": "open",
       "Hidden Valley": "hold",
       "Lakeview Triple": "hold"
     }
@@ -31,119 +31,14 @@
   ],
   "name": "Brundage Mountain Resort",
   "timestamp": {
-    "lifts": 1797868088846,
-    "opening": 1797867961202,
-    "trails": 1797868088846,
+    "lifts": 1797872566947,
+    "opening": 1797872456048,
+    "trails": 1797872566947,
     "weather": 0,
-    "webcams": 1797867961202
+    "webcams": 1797871534623
   },
   "trails": {
     "list": [
-      {
-        "level": "green",
-        "name": "Bear",
-        "status": "hold"
-      },
-      {
-        "level": "terrainPark",
-        "name": "Bear Terrain Park",
-        "status": "hold"
-      },
-      {
-        "level": "terrainPark",
-        "name": "Jammer Terrain Park",
-        "status": "hold"
-      },
-      {
-        "level": "blue",
-        "name": "Badger",
-        "status": "hold"
-      },
-      {
-        "level": "green",
-        "name": "Griz",
-        "status": "hold"
-      },
-      {
-        "level": "green",
-        "name": "Red Fox",
-        "status": "hold"
-      },
-      {
-        "level": "green",
-        "name": "Chipmunk",
-        "status": "hold"
-      },
-      {
-        "level": "black",
-        "name": "Race Course",
-        "status": "hold"
-      },
-      {
-        "level": "blue",
-        "name": "Slot Car",
-        "status": "hold"
-      },
-      {
-        "level": "black",
-        "name": "Rappel",
-        "status": "hold"
-      },
-      {
-        "level": "black",
-        "name": "Skidaddle",
-        "status": "hold"
-      },
-      {
-        "level": "green",
-        "name": "Easy Street",
-        "status": "hold"
-      },
-      {
-        "level": "green",
-        "name": "Tater Tot",
-        "status": "hold"
-      },
-      {
-        "level": "green",
-        "name": "French Fry",
-        "status": "hold"
-      },
-      {
-        "level": "green",
-        "name": "Pizza Pie",
-        "status": "hold"
-      },
-      {
-        "level": "terrainPark",
-        "name": "Roller Coaster Terrain Park",
-        "status": "hold"
-      },
-      {
-        "level": "blue",
-        "name": "Kickback",
-        "status": "hold"
-      },
-      {
-        "level": "blue",
-        "name": "Springboard",
-        "status": "hold"
-      },
-      {
-        "level": "blue",
-        "name": "Hot Shot",
-        "status": "hold"
-      },
-      {
-        "level": "blue",
-        "name": "Dropline",
-        "status": "hold"
-      },
-      {
-        "level": "black",
-        "name": "Dobber's Dream",
-        "status": "hold"
-      },
       {
         "level": "black",
         "name": "The Ridge \u2013 Upper Hidden Road",
@@ -393,12 +288,117 @@
         "level": "black",
         "name": "Valley Girl",
         "status": "hold"
+      },
+      {
+        "level": "green",
+        "name": "Bear",
+        "status": "open"
+      },
+      {
+        "level": "terrainPark",
+        "name": "Bear Terrain Park",
+        "status": "open"
+      },
+      {
+        "level": "terrainPark",
+        "name": "Jammer Terrain Park",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Badger",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Griz",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Red Fox",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Chipmunk",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Race Course",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Slot Car",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Rappel",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Skidaddle",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Easy Street",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Tater Tot",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "French Fry",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Pizza Pie",
+        "status": "open"
+      },
+      {
+        "level": "terrainPark",
+        "name": "Roller Coaster Terrain Park",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Kickback",
+        "status": "hold"
+      },
+      {
+        "level": "blue",
+        "name": "Springboard",
+        "status": "hold"
+      },
+      {
+        "level": "blue",
+        "name": "Hot Shot",
+        "status": "hold"
+      },
+      {
+        "level": "blue",
+        "name": "Dropline",
+        "status": "hold"
+      },
+      {
+        "level": "black",
+        "name": "Dobber's Dream",
+        "status": "hold"
       }
     ],
     "stats": {
-      "closed": 0,
-      "hold": 71,
-      "open": 0,
+      "closed": 3,
+      "hold": 55,
+      "open": 13,
       "scheduled": 0
     }
   }
