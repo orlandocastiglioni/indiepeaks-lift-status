@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-21T08:45:17Z",
+  "fetchedAt": "2026-12-21T09:15:42Z",
   "href": "https://www.baqueira.es/es/estado-de-la-estacion",
   "id": "baqueira-beret",
   "lifts": {
     "stats": {
       "closed": 17,
       "hold": 0,
-      "open": 14,
+      "open": 18,
       "percentage": {
         "closed": 47.2,
         "hold": 0,
-        "open": 38.8,
-        "scheduled": 13.8
+        "open": 50,
+        "scheduled": 2.7
       },
-      "scheduled": 5
+      "scheduled": 1
     },
     "status": {
       "CT Bosque": "open",
@@ -40,7 +40,7 @@
       "TS Manaud": "closed",
       "TS Solei": "open",
       "TS Teso dera Mina": "closed",
-      "TSD Blanhiblar": "scheduled",
+      "TSD Blanhiblar": "open",
       "TSD Bonaigua": "open",
       "TSD Bosque": "open",
       "TSD Cl\u00f2t der Os": "open",
@@ -48,10 +48,10 @@
       "TSD Dossau": "closed",
       "TSD Era Cabana": "open",
       "TSD Jes\u00fas Serra": "open",
-      "TSD Jorge Jordana": "scheduled",
+      "TSD Jorge Jordana": "open",
       "TSD La Pe\u00fclla": "closed",
-      "TSD Mirador": "scheduled",
-      "TSD Pla de Baqueira": "scheduled"
+      "TSD Mirador": "open",
+      "TSD Pla de Baqueira": "open"
     }
   },
   "ll": [
@@ -60,11 +60,11 @@
   ],
   "name": "Baqueira Beret",
   "timestamp": {
-    "lifts": 1797841865349,
+    "lifts": 1797843667042,
     "opening": 1797840062947,
-    "trails": 1797841865349,
+    "trails": 1797843667042,
     "weather": 0,
-    "webcams": 1797841855180
+    "webcams": 1797843657176
   },
   "trails": {
     "list": [
@@ -96,7 +96,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Bosque",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -190,7 +190,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Os",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "negra",
@@ -213,13 +213,13 @@
         "grade": "verde",
         "level": "green",
         "name": "Pastors",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Perdiu Blanca",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "roja",
@@ -243,7 +243,7 @@
         "grade": "verde",
         "level": "green",
         "name": "Rabada",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -297,13 +297,13 @@
         "grade": "azul",
         "level": "blue",
         "name": "Vista Ruda",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Arrianglo",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "azul",
@@ -321,7 +321,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Aud\u00e8th",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "itinerario",
@@ -338,7 +338,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Boardercross",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -410,7 +410,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Gargolha",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "verde",
@@ -475,7 +475,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Poric",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "roja",
@@ -505,13 +505,13 @@
         "grade": "roja",
         "level": "black",
         "name": "Stadium 2",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Stadium Fdez. Ochoa",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "azul",
@@ -565,7 +565,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Torn de Baciver",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "azul",
@@ -577,7 +577,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Triton",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "roja",
@@ -861,10 +861,10 @@
       }
     ],
     "stats": {
-      "closed": 95,
+      "closed": 82,
       "hold": 0,
-      "open": 38,
-      "scheduled": 0
+      "open": 42,
+      "scheduled": 9
     }
   }
 }
