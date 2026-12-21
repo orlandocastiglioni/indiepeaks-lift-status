@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:30:04Z",
+  "fetchedAt": "2026-12-21T13:30:04Z",
   "href": "https://bogusbasin.org/your-mountain/trails-grooming/",
   "id": "bogusbasin",
   "lifts": {
@@ -20,8 +20,8 @@
       "Coach Chairlift": "open",
       "Deer Point Express": "open",
       "Discovery Carpet": "open",
-      "Easy Rider Carpet": "open",
-      "Explorer Carpet": "closed",
+      "Easy Rider Carpet": "closed",
+      "Explorer Carpet": "open",
       "Morning Star Express": "open",
       "Pine Creek Express": "closed",
       "Showcase Chair": "closed",
@@ -34,11 +34,11 @@
   ],
   "name": "Bogus Basin",
   "timestamp": {
-    "lifts": 1797812139398,
-    "opening": 1797810544448,
-    "trails": 1797812139398,
-    "weather": 1797806738923,
-    "webcams": 1797812127173
+    "lifts": 1797858954023,
+    "opening": 1797856237933,
+    "trails": 1797858954023,
+    "weather": 1797854458385,
+    "webcams": 1797858940747
   },
   "trails": {
     "list": [
@@ -225,7 +225,7 @@
       {
         "level": "black",
         "name": "Corn Patch",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -504,18 +504,18 @@
       }
     ],
     "stats": {
-      "closed": 64,
+      "closed": 65,
       "hold": 0,
-      "open": 28,
+      "open": 27,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-20",
+    "conditions": "Isolated Snow Showers",
+    "date": "2026-12-21",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.764&lon=-116.104",
@@ -524,8 +524,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 42
+      "max": 22
     },
-    "text": "Mostly cloudy, with a high near 42. South southeast wind 12 to 16 mph, with gusts as high as 25 mph."
+    "text": "Isolated snow showers. Mostly cloudy. Low around 22, with temperatures rising to around 26 overnight. West southwest wind 31 to 35 mph, with gusts as high as 52 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible."
   }
 }
