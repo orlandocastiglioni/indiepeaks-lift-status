@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-18T15:45:07Z",
+  "fetchedAt": "2026-12-21T12:45:37Z",
   "href": "https://winterplace.com/real-time-snow-report-mountain-conditions-winterplace",
   "id": "winterplace",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 6,
       "hold": 0,
-      "open": 2,
+      "open": 5,
       "percentage": {
-        "closed": 81.8,
+        "closed": 54.5,
         "hold": 0,
-        "open": 18.1,
+        "open": 45.4,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,12 +19,12 @@
       "#1 Double Chairlift": "open",
       "#10 Tubing Carpet": "closed",
       "#11 Tubing Carpet": "closed",
-      "#12 Ski-Wee Carpet": "closed",
-      "#2 Triple Chairlift": "closed",
+      "#12 Ski-Wee Carpet": "open",
+      "#2 Triple Chairlift": "open",
       "#3 Triple Chairlift": "closed",
       "#4 Triple Chairlift": "closed",
       "#5 Double Chairlift": "open",
-      "#6 Carpet Lift": "closed",
+      "#6 Carpet Lift": "open",
       "#8 Quad Chairlift": "closed",
       "#9 Quad Chairlift": "closed"
     }
@@ -35,11 +35,11 @@
   ],
   "name": "Winterplace",
   "timestamp": {
-    "lifts": 1797607866215,
-    "opening": 1797605163806,
-    "trails": 1797607866215,
-    "weather": 1797603328163,
-    "webcams": 1797607856377
+    "lifts": 1797856248470,
+    "opening": 1797856237939,
+    "trails": 1797856248470,
+    "weather": 1797854462521,
+    "webcams": 1797856237939
   },
   "trails": {
     "list": [
@@ -61,27 +61,27 @@
       {
         "level": "green",
         "name": "Easy Street",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Glades",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Last Chance",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Last Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Meadows",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -96,7 +96,7 @@
       {
         "level": "green",
         "name": "Panorama",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -141,7 +141,7 @@
       {
         "level": "blue",
         "name": "Cascade",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -161,7 +161,7 @@
       {
         "level": "blue",
         "name": "Rendezvous Too",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -185,18 +185,18 @@
       }
     ],
     "stats": {
-      "closed": 26,
+      "closed": 18,
       "hold": 0,
-      "open": 2,
+      "open": 10,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Slight Chance Light Snow then Cloudy",
-    "date": "2026-12-18",
+    "conditions": "Sunny",
+    "date": "2026-12-21",
     "icon": [
       "basenone",
-      "icon-cloud"
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.59594&lon=-81.11824",
@@ -205,8 +205,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 31
+      "max": 44
     },
-    "text": "A slight chance of snow between 8am and 11am. Cloudy, with a high near 31. West wind 7 to 12 mph, with gusts as high as 23 mph. Chance of precipitation is 20%."
+    "text": "Sunny, with a high near 44. West wind 5 to 14 mph, with gusts as high as 30 mph."
   }
 }
