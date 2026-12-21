@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T15:16:04Z",
+  "fetchedAt": "2026-12-21T16:45:27Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
@@ -35,14 +35,29 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1797865254849,
-    "opening": 1797864357115,
-    "trails": 1797865256725,
-    "weather": 1797862561626,
-    "webcams": 1797865248142
+    "lifts": 1797870651406,
+    "opening": 1797867961207,
+    "trails": 1797870652776,
+    "weather": 1797870651191,
+    "webcams": 1797870644305
   },
   "trails": {
     "list": [
+      {
+        "level": "green",
+        "name": "Sprint Loop",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Hanel Loop",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Hanel Loop",
+        "status": "open"
+      },
       {
         "level": "green",
         "name": "HRM Meadows",
@@ -56,11 +71,6 @@
       {
         "level": "green",
         "name": "Sahalie Falls Road",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Sprint Loop",
         "status": "closed"
       },
       {
@@ -95,17 +105,7 @@
       },
       {
         "level": "blue",
-        "name": "Lower Hanel Loop",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
         "name": "Raven Way",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Upper Hanel Loop",
         "status": "closed"
       },
       {
@@ -205,9 +205,9 @@
       }
     ],
     "stats": {
-      "closed": 26,
+      "closed": 23,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "scheduled": 6
     }
   },
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 23
     },
-    "text": "Snow showers. Cloudy, with a high near 23. Southwest wind 15 to 26 mph, with gusts as high as 56 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 14 inches possible."
+    "text": "Snow showers. Cloudy, with a high near 23. Southwest wind 15 to 25 mph, with gusts as high as 53 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 14 inches possible."
   }
 }
