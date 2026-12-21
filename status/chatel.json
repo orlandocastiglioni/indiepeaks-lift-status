@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-21T08:30:44Z",
+  "fetchedAt": "2026-12-21T08:45:17Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 22,
+      "open": 24,
       "percentage": {
         "closed": 7.8,
         "hold": 0,
-        "open": 57.8,
-        "scheduled": 34.2
+        "open": 63.1,
+        "scheduled": 28.9
       },
-      "scheduled": 13
+      "scheduled": 11
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "open",
@@ -23,7 +23,7 @@
       "Tk chalet neuf 2": "scheduled",
       "Tk chermeu": "closed",
       "Tk de chaux longe": "scheduled",
-      "Tk de covagnys": "open",
+      "Tk de covagnys": "scheduled",
       "Tk des bossons": "closed",
       "Tk des contrebandiers": "scheduled",
       "Tk des coqs 1": "open",
@@ -34,13 +34,13 @@
       "Tk des poussins": "open",
       "Tk du douanier": "scheduled",
       "Tk du lac": "open",
-      "Tk du queyset": "scheduled",
+      "Tk du queyset": "open",
       "Tk du rubis": "scheduled",
       "Tk du stade": "closed",
       "Tk onnaz": "scheduled",
       "Tk pre de la vieille": "scheduled",
       "Tk tour de don": "scheduled",
-      "Ts de barbossine": "scheduled",
+      "Ts de barbossine": "open",
       "Ts petit-ch\u00e2tel": "open",
       "Tsd chaux des ros\u00e9es": "open",
       "Tsd conche": "open",
@@ -52,7 +52,7 @@
       "Tsd du linga": "open",
       "Tsd gabelou": "open",
       "Tsd les combes": "open",
-      "Tsd morclan": "scheduled",
+      "Tsd morclan": "open",
       "Tsd portes du soleil": "open"
     }
   },
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797840950532,
+    "lifts": 1797841869246,
     "opening": 1797840062949,
-    "trails": 1797840950532,
+    "trails": 1797841869245,
     "weather": 0,
-    "webcams": 1797840062949
+    "webcams": 1797841855182
   },
   "trails": {
     "list": [
@@ -98,13 +98,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Bellevue",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Chalet neuf",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -116,7 +116,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Chermeu",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -134,7 +134,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le lac",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -182,7 +182,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Chermillon inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -194,25 +194,25 @@
         "grade": "rouge",
         "level": "black",
         "name": "La variante",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Barbossine",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Ombrieux",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "L'itin\u00e9raire superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -224,7 +224,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La leiche",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -236,7 +236,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Le linga superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -374,7 +374,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les blattins",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -494,7 +494,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Aire de luges super chatel",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "La franco suisse",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 8,
+      "closed": 10,
       "hold": 0,
-      "open": 25,
-      "scheduled": 43
+      "open": 36,
+      "scheduled": 30
     }
   }
 }
