@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-20T21:30:37Z",
+  "fetchedAt": "2026-12-21T14:30:14Z",
   "href": "https://berkshireeast.com/winter/mountain-conditions",
   "id": "berkshire-east",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 66.6,
         "hold": 0,
-        "open": 0,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,8 +19,8 @@
       "Bobcat Magic Carpet": "closed",
       "Green Dot Magic Carpet": "closed",
       "Summit Quad": "closed",
-      "T-Bar Express Quad": "closed",
-      "Top Notch Double": "closed",
+      "T-Bar Express Quad": "open",
+      "Top Notch Double": "open",
       "Wilderness Peak Quad": "closed"
     }
   },
@@ -30,11 +30,11 @@
   ],
   "name": "Berkshire East",
   "timestamp": {
-    "lifts": 1797801326918,
-    "opening": 1797799535922,
-    "trails": 1797801326913,
-    "weather": 1797798632419,
-    "webcams": 1797801317326
+    "lifts": 1797862566207,
+    "opening": 1797860732852,
+    "trails": 1797862566207,
+    "weather": 1797860739736,
+    "webcams": 1797862555129
   },
   "trails": {
     "list": [
@@ -267,11 +267,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
-    "date": "2026-12-20",
+    "conditions": "Light Snow Likely",
+    "date": "2026-12-21",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=42.62131426140839&lon=-72.87711354420584",
@@ -280,8 +280,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 33
+      "max": 38
     },
-    "text": "Mostly sunny, with a high near 33. West wind around 3 mph."
+    "text": "Snow likely before 5pm. Partly sunny, with a high near 38. West wind 7 to 17 mph, with gusts as high as 38 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible."
   }
 }
