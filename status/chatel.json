@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-21T08:00:53Z",
+  "fetchedAt": "2026-12-21T08:15:29Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 1,
+      "open": 4,
       "percentage": {
         "closed": 7.8,
         "hold": 0,
-        "open": 2.6,
-        "scheduled": 89.4
+        "open": 10.5,
+        "scheduled": 81.5
       },
-      "scheduled": 34
+      "scheduled": 31
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "scheduled",
@@ -49,11 +49,11 @@
       "Tsd de pierre longue": "scheduled",
       "Tsd de pr\u00e9 la joux": "scheduled",
       "Tsd des rochassons": "scheduled",
-      "Tsd du linga": "scheduled",
-      "Tsd gabelou": "scheduled",
+      "Tsd du linga": "open",
+      "Tsd gabelou": "open",
       "Tsd les combes": "scheduled",
       "Tsd morclan": "scheduled",
-      "Tsd portes du soleil": "scheduled"
+      "Tsd portes du soleil": "open"
     }
   },
   "ll": [
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797839157298,
-    "opening": 1797836429129,
-    "trails": 1797839157297,
+    "lifts": 1797840077515,
+    "opening": 1797840062949,
+    "trails": 1797840077515,
     "weather": 0,
-    "webcams": 1797839142354
+    "webcams": 1797840062949
   },
   "trails": {
     "list": [
@@ -74,25 +74,25 @@
         "grade": "verte",
         "level": "green",
         "name": "Coquelet",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "D\u00e9butant",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Poussin",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Tapis super",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -110,7 +110,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Chanterelle",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -128,7 +128,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le boude superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -140,13 +140,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Maxime",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Le boude inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -176,7 +176,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La combe superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -188,7 +188,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La combe inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -356,7 +356,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Tapis",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -422,7 +422,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La perdrix blanche inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 0,
-      "scheduled": 76
+      "open": 11,
+      "scheduled": 64
     }
   }
 }
