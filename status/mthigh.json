@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-21T06:15:17Z",
+  "fetchedAt": "2026-12-21T16:30:34Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 53.8,
         "hold": 0,
-        "open": 0,
-        "scheduled": 46.1
+        "open": 7.6,
+        "scheduled": 38.4
       },
-      "scheduled": 6
+      "scheduled": 5
     },
     "status": {
       "Blue Ridge Express": "scheduled",
@@ -25,7 +25,7 @@
       "Exhibition": "closed",
       "Mountain High Express": "closed",
       "Moving Carpet East": "scheduled",
-      "Moving Carpet West Long": "scheduled",
+      "Moving Carpet West Long": "open",
       "Moving Carpet West Short": "scheduled",
       "Roadrunner": "closed",
       "Snowflake": "scheduled"
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1797832845139,
-    "opening": 1797831944845,
-    "trails": 1797832845139,
-    "weather": 1797829272101,
-    "webcams": 1797832835812
+    "lifts": 1797869743391,
+    "opening": 1797867961207,
+    "trails": 1797869743391,
+    "weather": 1797868853464,
+    "webcams": 1797869732947
   },
   "trails": {
     "list": [
@@ -304,11 +304,11 @@
     }
   },
   "weather": {
-    "conditions": "Light Rain",
+    "conditions": "Light Snow then Partly Sunny",
     "date": "2026-12-21",
     "icon": [
-      "basecloud",
-      "icon-rainy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -317,8 +317,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 33
+      "max": 47
     },
-    "text": "Rain after 10pm. Mostly cloudy, with a low around 33. South southwest wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "Snow before 10am. Partly sunny, with a high near 47. Wind chill values as low as 11. West wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
   }
 }
