@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-20T21:15:07Z",
+  "fetchedAt": "2026-12-21T14:45:50Z",
   "href": "https://www.smuggs.com/conditions/winter-report/",
   "id": "smuggs",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 6,
       "hold": 0,
-      "open": 1,
+      "open": 2,
       "percentage": {
-        "closed": 87.5,
+        "closed": 75,
         "hold": 0,
-        "open": 12.5,
+        "open": 25,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,7 +18,7 @@
     "status": {
       "Madonna I Lift": "closed",
       "Madonna II Lift": "open",
-      "Mogul Mouse\u2019s Magic Lift": "closed",
+      "Mogul Mouse\u2019s Magic Lift": "open",
       "Morse Highlands Lift": "closed",
       "Sir Henry\u2019s Glider Lift": "closed",
       "Sterling Lift": "closed",
@@ -32,11 +32,11 @@
   ],
   "name": "Smugglers' Notch",
   "timestamp": {
-    "lifts": 1797800463827,
-    "opening": 1797800456780,
-    "trails": 1797800465212,
-    "weather": 1797798632550,
-    "webcams": 1797800456780
+    "lifts": 1797863437232,
+    "opening": 1797860732859,
+    "trails": 1797863437641,
+    "weather": 1797861634727,
+    "webcams": 1797863435515
   },
   "trails": {
     "list": [
@@ -464,11 +464,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-20",
+    "conditions": "Light Snow",
+    "date": "2026-12-21",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.589092&lon=-72.78833",
@@ -477,8 +477,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 31
+      "max": 32
     },
-    "text": "Mostly cloudy, with a high near 31. South wind around 6 mph."
+    "text": "Snow. Mostly cloudy, with a high near 32. West wind 8 to 15 mph, with gusts as high as 33 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible."
   }
 }
