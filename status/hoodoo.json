@@ -1,23 +1,28 @@
 {
-  "fetchedAt": "2026-11-27T19:15:52Z",
+  "fetchedAt": "2026-12-22T22:15:51Z",
   "href": "https://skihoodoo.com/the-mountain/mountain-lift-status/",
   "id": "hoodoo",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 16.6,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 83.3
       },
-      "scheduled": 0
+      "scheduled": 5
     },
-    "status": {},
-    "suppressed": "stale",
-    "suppressedDate": "2026-03-17T04:00:00.000Z"
+    "status": {
+      "BIG GREEN MACHINE": "scheduled",
+      "EASY RIDER": "scheduled",
+      "ED": "scheduled",
+      "HAROLD'S MAGIC CARPET": "scheduled",
+      "HODAG": "closed",
+      "MANZANITA": "scheduled"
+    }
   },
   "ll": [
     -121.871513,
@@ -25,21 +30,248 @@
   ],
   "name": "Hoodoo",
   "timestamp": {
-    "lifts": 1795806951734,
-    "opening": 1795806934690,
-    "trails": 1795806951734,
-    "weather": 0,
-    "webcams": 0
+    "lifts": 1797976825312,
+    "opening": 1797975948266,
+    "trails": 1797976825312,
+    "weather": 1797973249257,
+    "webcams": 1797976809620
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "OVER EASY, LOWER (Below top of Manzanita)",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "HESITATION",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "THREE CREEKS",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "BLUE VALLEY",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "FRANK'S FLIGHT",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "BIG DIPPER, LOWER (TOP OF THE WALL to BLUE VALLEY)",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "HEADWALL",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "TOP OF THE WALL",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "POWDER VALLEY 1",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "POWDER VALLEY 2",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "POWDER VALLEY 3",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "POWDER VALLEY ROAD",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "HOME RUN",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "RV ROW",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "OVER EASY, UPPER (Hoodoo Summit to RED ROAD)",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "IMPOSSIBLE DREAM, UPPER (Hoodoo Summit to OVER EASY)",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "MAMBO",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "DIVE",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "GRANDSTAND",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "FACE",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "OVER EASY, MIDDLE (RED ROAD to top of Manzanita)",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "BIG DIPPER, UPPER (RED ROAD to TOP OF THE WALL)",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "SCHUSS CHUTE",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "RED ROAD",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "MIDWAY FLATS",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "CHUCK'S BACKSIDE",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "CRATER",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "ART'S ALLEY",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "GRIPPER",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "ANGEL'S FLIGHT",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "DOOBA'S DESCENT",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "SLALOM COURSE",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "RED VALLEY",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "MIDWAY VALLEY",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "CATCHLINE",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "TINY TREAT",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "LEAP OF FAITH",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "HODAG'S HORN",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "DANTE'S VISION",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "IMPOSSIBLE DREAM, LOWER (below OVER EASY)",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "RABBIT RUN",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "HODAG'S TAIL",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 12,
       "hold": 0,
-      "open": 0,
+      "open": 30,
       "scheduled": 0
+    }
+  },
+  "weather": {
+    "conditions": "Mostly Cloudy",
+    "date": "2026-12-22",
+    "icon": [
+      "icon-cloud",
+      "icon-sunny"
+    ],
+    "notice": {
+      "href": "https://forecast.weather.gov/MapClick.php?lat=44.408646&lon=-121.871513",
+      "img": "/img/noaa-logo.svg",
+      "site": "noaa.gov",
+      "width": 72
     },
-    "suppressed": "stale",
-    "suppressedDate": "2026-03-17T04:00:00.000Z"
+    "temperature": {
+      "max": 25
+    },
+    "text": "Mostly cloudy, with a high near 25. West wind 6 to 10 mph, with gusts as high as 20 mph."
   }
 }
