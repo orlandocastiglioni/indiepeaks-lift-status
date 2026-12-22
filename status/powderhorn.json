@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T16:30:07Z",
+  "fetchedAt": "2026-12-22T19:00:14Z",
   "href": "https://www.powderhorn.com/conditions/",
   "id": "powderhorn",
   "lifts": {
@@ -29,11 +29,11 @@
   ],
   "name": "Powderhorn",
   "timestamp": {
-    "lifts": 1797956162712,
-    "opening": 1797955250039,
-    "trails": 1797956162712,
+    "lifts": 1797965182675,
+    "opening": 1797963328132,
+    "trails": 1797965182675,
     "weather": 0,
-    "webcams": 1797956140846
+    "webcams": 1797965159883
   },
   "trails": {
     "list": [
@@ -95,17 +95,17 @@
       {
         "level": "green",
         "name": "E\u2013Z Terrain Park",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Upper Peace Park",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Lower Peace Park",
         "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Peace Park",
+        "status": "closed"
       },
       {
         "level": "black",
@@ -130,17 +130,22 @@
       {
         "level": "blue",
         "name": "Lower Maverick",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Upper Maverick",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
         "name": "Cannonball",
         "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Looky Looky",
+        "status": "open"
       },
       {
         "level": "blue",
@@ -150,11 +155,6 @@
       {
         "level": "blue",
         "name": "Kiddie Keg",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Looky Looky",
         "status": "closed"
       },
       {
@@ -324,9 +324,9 @@
       }
     ],
     "stats": {
-      "closed": 49,
+      "closed": 45,
       "hold": 0,
-      "open": 8,
+      "open": 12,
       "scheduled": 0
     }
   }
