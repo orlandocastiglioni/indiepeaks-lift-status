@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-22T08:00:27Z",
+  "fetchedAt": "2026-12-22T08:15:14Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 1,
+      "open": 4,
       "percentage": {
         "closed": 7.8,
         "hold": 0,
-        "open": 2.6,
-        "scheduled": 89.4
+        "open": 10.5,
+        "scheduled": 81.5
       },
-      "scheduled": 34
+      "scheduled": 31
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "scheduled",
@@ -49,11 +49,11 @@
       "Tsd de pierre longue": "scheduled",
       "Tsd de pr\u00e9 la joux": "scheduled",
       "Tsd des rochassons": "scheduled",
-      "Tsd du linga": "scheduled",
-      "Tsd gabelou": "scheduled",
+      "Tsd du linga": "open",
+      "Tsd gabelou": "open",
       "Tsd les combes": "scheduled",
       "Tsd morclan": "scheduled",
-      "Tsd portes du soleil": "scheduled"
+      "Tsd portes du soleil": "open"
     }
   },
   "ll": [
@@ -62,9 +62,9 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797925558063,
+    "lifts": 1797926447228,
     "opening": 1797922848946,
-    "trails": 1797925558063,
+    "trails": 1797926447228,
     "weather": 0,
     "webcams": 1797925540643
   },
@@ -212,7 +212,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "L'itin\u00e9raire superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -230,13 +230,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "L'aity superieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Le linga superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -248,43 +248,43 @@
         "grade": "rouge",
         "level": "black",
         "name": "L'aity inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Le linga inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Le linga intermediaire",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Le stade du linga",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Le stade de la forgne",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "L'aity",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Francoise macchi",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "verte",
@@ -398,7 +398,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les rennes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -440,7 +440,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Pr\u00e9 la joux intermediaire",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 3,
+      "closed": 9,
       "hold": 0,
-      "open": 12,
-      "scheduled": 61
+      "open": 18,
+      "scheduled": 49
     }
   }
 }
