@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-22T06:15:51Z",
+  "fetchedAt": "2026-12-22T07:45:29Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 7,
+      "open": 2,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 100,
-        "scheduled": 0
+        "open": 28.5,
+        "scheduled": 71.4
       },
-      "scheduled": 0
+      "scheduled": 5
     },
     "status": {
-      "F\u00f6rderband Rodelpark": "open",
-      "Koblat": "open",
-      "Nebelhorn Gipfelbahn": "open",
+      "F\u00f6rderband Rodelpark": "scheduled",
+      "Koblat": "scheduled",
+      "Nebelhorn Gipfelbahn": "scheduled",
       "Nebelhornbahn I": "open",
       "Nebelhornbahn II": "open",
-      "Seealp-Lift": "open",
-      "Sonngehren": "open"
+      "Seealp-Lift": "scheduled",
+      "Sonngehren": "scheduled"
     }
   },
   "ll": [
@@ -31,11 +31,11 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1797919246005,
-    "opening": 1797919225108,
-    "trails": 1797919246005,
+    "lifts": 1797924680614,
+    "opening": 1797922848950,
+    "trails": 1797924680613,
     "weather": 0,
-    "webcams": 1797918323921
+    "webcams": 1797924660118
   },
   "trails": {
     "list": [
@@ -43,37 +43,37 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Nebelhorn-Gipfelskiweg",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Gipfelmulde",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Sonngehren",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Talabfahrt-Seealpe",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Seealp-Wintersportgel\u00e4nde",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Route",
         "level": "black",
         "name": "Talabfahrt Oberstdorf Skiroute",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Schwer",
@@ -115,8 +115,8 @@
     "stats": {
       "closed": 6,
       "hold": 0,
-      "open": 6,
-      "scheduled": 0
+      "open": 0,
+      "scheduled": 6
     }
   }
 }
