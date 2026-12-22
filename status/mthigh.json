@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-22T06:30:51Z",
+  "fetchedAt": "2026-12-22T16:30:07Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 53.8,
         "hold": 0,
-        "open": 0,
-        "scheduled": 46.1
+        "open": 7.6,
+        "scheduled": 38.4
       },
-      "scheduled": 6
+      "scheduled": 5
     },
     "status": {
       "Blue Ridge Express": "scheduled",
@@ -25,7 +25,7 @@
       "Exhibition": "closed",
       "Mountain High Express": "closed",
       "Moving Carpet East": "scheduled",
-      "Moving Carpet West Long": "scheduled",
+      "Moving Carpet West Long": "open",
       "Moving Carpet West Short": "scheduled",
       "Roadrunner": "closed",
       "Snowflake": "scheduled"
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1797920165538,
-    "opening": 1797919225108,
-    "trails": 1797920165538,
-    "weather": 1797916539250,
-    "webcams": 1797920155817
+    "lifts": 1797956150709,
+    "opening": 1797955250038,
+    "trails": 1797956150709,
+    "weather": 1797956148249,
+    "webcams": 1797956140845
   },
   "trails": {
     "list": [
@@ -304,11 +304,11 @@
     }
   },
   "weather": {
-    "conditions": "Chance Snow Showers",
+    "conditions": "Sunny",
     "date": "2026-12-22",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -317,8 +317,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 22
+      "max": 37
     },
-    "text": "A chance of snow showers before 4am. Partly cloudy, with a low around 22. Wind chill values as low as 7. Northwest wind 20 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible."
+    "text": "Sunny, with a high near 37. Wind chill values as low as 15. Northwest wind 10 to 20 mph, with gusts as high as 30 mph."
   }
 }
