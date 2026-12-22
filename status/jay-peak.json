@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-21T17:45:32Z",
+  "fetchedAt": "2026-12-22T12:00:12Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 5,
       "hold": 0,
-      "open": 3,
+      "open": 4,
       "percentage": {
-        "closed": 66.6,
+        "closed": 55.5,
         "hold": 0,
-        "open": 33.3,
+        "open": 44.4,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Aerial Tram": "closed",
-      "Bonaventure Quad": "open",
+      "Bonaventure Quad": "closed",
       "Flyer Quad": "closed",
-      "Jet Triple": "closed",
-      "Metro Quad": "closed",
+      "Jet Triple": "open",
+      "Metro Quad": "open",
       "Stateside Carpet": "open",
       "Taxi Quad": "open",
       "Tramside Carpet": "closed",
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1797874254135,
-    "opening": 1797872456049,
-    "trails": 1797874254135,
-    "weather": 1797870651109,
-    "webcams": 1797874247714
+    "lifts": 1797939922603,
+    "opening": 1797938173136,
+    "trails": 1797939922602,
+    "weather": 1797933675852,
+    "webcams": 1797939914519
   },
   "trails": {
     "list": [
@@ -119,7 +119,7 @@
       {
         "level": "blue",
         "name": "Angel's Wiggle",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -194,12 +194,12 @@
       {
         "level": "blue",
         "name": "Montrealer",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Paradise Meadows",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "blue",
@@ -518,15 +518,15 @@
       }
     ],
     "stats": {
-      "closed": 84,
+      "closed": 86,
       "hold": 0,
-      "open": 11,
-      "scheduled": 0
+      "open": 8,
+      "scheduled": 1
     }
   },
   "weather": {
-    "conditions": "Light Snow",
-    "date": "2026-12-21",
+    "conditions": "Slight Chance Snow Showers",
+    "date": "2026-12-22",
     "icon": [
       "basecloud",
       "icon-snowy"
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 29
+      "max": 18
     },
-    "text": "Snow. Cloudy, with a high near 29. West wind 5 to 14 mph, with gusts as high as 36 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible."
+    "text": "A slight chance of snow showers before 4am. Mostly cloudy, with a low around 18. Northwest wind 16 to 21 mph. Chance of precipitation is 30%."
   }
 }
