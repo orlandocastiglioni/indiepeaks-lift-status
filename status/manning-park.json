@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-22T12:00:12Z",
+  "fetchedAt": "2026-12-22T20:45:07Z",
   "href": "https://manningpark.com/weather-webcams-trail-stats/",
   "id": "manning-park",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 5,
+      "open": 4,
       "percentage": {
         "closed": 16.6,
         "hold": 0,
-        "open": 83.3,
-        "scheduled": 0
+        "open": 66.6,
+        "scheduled": 16.6
       },
-      "scheduled": 0
+      "scheduled": 1
     },
     "status": {
       "Bear Chair": "open",
       "Blue Chair": "open",
       "Handle Tow": "open",
       "Polar Coaster": "closed",
-      "T-Bar": "open",
+      "T-Bar": "scheduled",
       "Whiskey Jack Carpet": "open"
     }
   },
@@ -30,11 +30,11 @@
   ],
   "name": "Manning Park",
   "timestamp": {
-    "lifts": 1797939925028,
-    "opening": 1797938173137,
-    "trails": 1797939925039,
+    "lifts": 1797971456207,
+    "opening": 1797971445761,
+    "trails": 1797971456515,
     "weather": 0,
-    "webcams": 1797939914519
+    "webcams": 1797970524937
   },
   "trails": {
     "list": [
@@ -246,7 +246,7 @@
         "grade": "Beginner",
         "level": "green",
         "name": "T-Bar",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Beginner",
@@ -258,8 +258,8 @@
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 36,
-      "scheduled": 0
+      "open": 35,
+      "scheduled": 1
     }
   }
 }
