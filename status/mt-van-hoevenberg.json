@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T17:15:14Z",
+  "fetchedAt": "2026-12-22T13:30:07Z",
   "href": "https://mtvanhoevenberg.com/",
   "id": "mt-van-hoevenberg",
   "ll": [
@@ -9,12 +9,15 @@
   "name": "Mt Van Hoevenberg",
   "timestamp": {
     "lifts": 0,
-    "opening": 1797872456051,
-    "trails": 1797872480947,
+    "opening": 1797942616077,
+    "trails": 1797945370646,
     "weather": 0,
-    "webcams": 1797871534626
+    "webcams": 1797945339508
   },
   "trails": {
+    "hazards": {
+      "InnerLoopen": true
+    },
     "list": [
       {
         "level": "blue",
@@ -29,7 +32,7 @@
       {
         "level": "blue",
         "name": "InnerLoopen",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -59,7 +62,7 @@
       {
         "level": "blue",
         "name": "High Road Connector",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -157,10 +160,10 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-21T15:09:41.188Z",
+    "reportedAt": "2026-12-22T12:55:40.530Z",
     "stats": {
-      "closed": 24,
-      "hold": 0,
+      "closed": 23,
+      "hold": 1,
       "open": 4,
       "scheduled": 0
     }
