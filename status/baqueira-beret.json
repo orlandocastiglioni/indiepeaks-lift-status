@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-22T08:00:27Z",
+  "fetchedAt": "2026-12-22T08:45:10Z",
   "href": "https://www.baqueira.es/es/estado-de-la-estacion",
   "id": "baqueira-beret",
   "lifts": {
     "stats": {
-      "closed": 18,
+      "closed": 17,
       "hold": 0,
-      "open": 18,
+      "open": 14,
       "percentage": {
-        "closed": 50,
+        "closed": 47.2,
         "hold": 0,
-        "open": 50,
-        "scheduled": 0
+        "open": 38.8,
+        "scheduled": 13.8
       },
-      "scheduled": 0
+      "scheduled": 5
     },
     "status": {
       "CT Bosque": "open",
@@ -30,7 +30,7 @@
       "TQ Baciver": "closed",
       "TQ Costarj\u00e0s": "closed",
       "TQ Fern\u00e1ndez Ochoa": "closed",
-      "TQ Pla de Beret": "closed",
+      "TQ Pla de Beret": "open",
       "TQ Saumet": "closed",
       "TQ Tuc de la Llan\u00e7a 1": "closed",
       "TQ Tuc de la Llan\u00e7a 2": "closed",
@@ -40,18 +40,18 @@
       "TS Manaud": "closed",
       "TS Solei": "closed",
       "TS Teso dera Mina": "closed",
-      "TSD Blanhiblar": "open",
+      "TSD Blanhiblar": "scheduled",
       "TSD Bonaigua": "closed",
       "TSD Bosque": "open",
       "TSD Cl\u00f2t der Os": "open",
-      "TSD Dera Reina": "open",
+      "TSD Dera Reina": "scheduled",
       "TSD Dossau": "closed",
       "TSD Era Cabana": "open",
       "TSD Jes\u00fas Serra": "open",
-      "TSD Jorge Jordana": "open",
+      "TSD Jorge Jordana": "scheduled",
       "TSD La Pe\u00fclla": "closed",
-      "TSD Mirador": "open",
-      "TSD Pla de Baqueira": "open"
+      "TSD Mirador": "scheduled",
+      "TSD Pla de Baqueira": "scheduled"
     }
   },
   "ll": [
@@ -60,11 +60,11 @@
   ],
   "name": "Baqueira Beret",
   "timestamp": {
-    "lifts": 1797925552459,
-    "opening": 1797922848943,
-    "trails": 1797925552459,
+    "lifts": 1797928243925,
+    "opening": 1797927322840,
+    "trails": 1797928243925,
     "weather": 0,
-    "webcams": 1797925540641
+    "webcams": 1797928233496
   },
   "trails": {
     "list": [
@@ -427,7 +427,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Marm\u00f2tes",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -861,9 +861,9 @@
       }
     ],
     "stats": {
-      "closed": 83,
+      "closed": 84,
       "hold": 0,
-      "open": 50,
+      "open": 49,
       "scheduled": 0
     }
   }
