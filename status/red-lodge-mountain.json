@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-22T13:00:14Z",
+  "fetchedAt": "2026-12-22T16:15:32Z",
   "href": "https://www.redlodgemountain.com/mountain/snow-report/",
   "id": "red-lodge-mountain",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 4,
+      "open": 3,
       "percentage": {
         "closed": 42.8,
         "hold": 0,
-        "open": 57.1,
-        "scheduled": 0
+        "open": 42.8,
+        "scheduled": 14.2
       },
-      "scheduled": 0
+      "scheduled": 1
     },
     "status": {
       "Cole Creek": "closed",
       "Grizzly Peak": "closed",
       "Magic Carpet": "open",
       "Palisades": "closed",
-      "The Stache Express": "open",
+      "The Stache Express": "scheduled",
       "Triple Chair": "open",
       "Willow Creek": "open"
     }
@@ -31,11 +31,11 @@
   ],
   "name": "Red Lodge Mountain",
   "timestamp": {
-    "lifts": 1797943576790,
-    "opening": 1797942616078,
-    "trails": 1797943576790,
-    "weather": 1797941722756,
-    "webcams": 1797943556944
+    "lifts": 1797955268104,
+    "opening": 1797955250040,
+    "trails": 1797955268103,
+    "weather": 1797948949948,
+    "webcams": 1797955250040
   },
   "trails": {
     "list": [
@@ -403,11 +403,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Clear",
+    "conditions": "Chance Snow Showers",
     "date": "2026-12-22",
     "icon": [
       "basecloud",
-      "icon-frosty icon-night"
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.191021&lon=-109.335037",
@@ -416,8 +416,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 7
+      "max": 16
     },
-    "text": "Mostly clear. Low around 7, with temperatures rising to around 13 overnight. Wind chill values as low as -1. West wind around 13 mph. New snow accumulation of less than half an inch possible."
+    "text": "A chance of snow showers before 5pm. Mostly sunny. High near 16, with temperatures falling to around 10 in the afternoon. Wind chill values as low as -5. Northwest wind 9 to 14 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible."
   }
 }
