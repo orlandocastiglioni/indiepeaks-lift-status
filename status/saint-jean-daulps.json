@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-22T08:45:10Z",
+  "fetchedAt": "2026-12-22T09:00:19Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/saint-jean-daulps/",
   "id": "saint-jean-daulps",
   "lifts": {
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 4,
+      "open": 6,
       "percentage": {
         "closed": 60,
         "hold": 0,
-        "open": 26.6,
-        "scheduled": 13.3
+        "open": 40,
+        "scheduled": 0
       },
-      "scheduled": 2
+      "scheduled": 0
     },
     "status": {
       "Cabri": "closed",
@@ -28,9 +28,9 @@
       "Tk de la terchette": "open",
       "Tk du lac": "closed",
       "Tk lanches": "closed",
-      "Ts de graydon": "scheduled",
+      "Ts de graydon": "open",
       "Ts des tetes": "open",
-      "Ts du chargeau": "scheduled"
+      "Ts du chargeau": "open"
     }
   },
   "ll": [
@@ -39,11 +39,11 @@
   ],
   "name": "Saint-Jean d'Aulps (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797928247253,
+    "lifts": 1797929130237,
     "opening": 1797927322851,
-    "trails": 1797928247252,
+    "trails": 1797929130236,
     "weather": 0,
-    "webcams": 1797928233500
+    "webcams": 1797929114288
   },
   "trails": {
     "list": [
@@ -135,7 +135,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Les lanches verte",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -153,7 +153,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les lanches bleue",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -207,7 +207,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les lanches rouge",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -243,8 +243,8 @@
     "stats": {
       "closed": 21,
       "hold": 0,
-      "open": 4,
-      "scheduled": 7
+      "open": 7,
+      "scheduled": 4
     }
   }
 }
