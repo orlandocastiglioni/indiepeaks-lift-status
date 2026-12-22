@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-21T18:30:51Z",
+  "fetchedAt": "2026-12-22T00:30:29Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 6,
+      "open": 4,
       "percentage": {
         "closed": 53.8,
         "hold": 0,
-        "open": 46.1,
-        "scheduled": 0
+        "open": 30.7,
+        "scheduled": 15.3
       },
-      "scheduled": 0
+      "scheduled": 2
     },
     "status": {
       "Blue Ridge Express": "open",
@@ -24,9 +24,9 @@
       "Easy Rider": "closed",
       "Exhibition": "closed",
       "Mountain High Express": "closed",
-      "Moving Carpet East": "open",
+      "Moving Carpet East": "scheduled",
       "Moving Carpet West Long": "open",
-      "Moving Carpet West Short": "open",
+      "Moving Carpet West Short": "scheduled",
       "Roadrunner": "closed",
       "Snowflake": "open"
     }
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1797876951440,
-    "opening": 1797876940573,
-    "trails": 1797876951440,
-    "weather": 1797876948341,
-    "webcams": 1797876940573
+    "lifts": 1797898563011,
+    "opening": 1797898552486,
+    "trails": 1797898563011,
+    "weather": 1797892272779,
+    "webcams": 1797898552486
   },
   "trails": {
     "list": [
@@ -304,11 +304,11 @@
     }
   },
   "weather": {
-    "conditions": "Light Snow then Partly Sunny",
+    "conditions": "Chance Snow Showers",
     "date": "2026-12-21",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -319,6 +319,6 @@
     "temperature": {
       "max": 47
     },
-    "text": "Rain before 7am, then snow between 7am and 10am. Partly sunny, with a high near 47. Wind chill values as low as 11. West wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "A chance of snow showers. Mostly sunny, with a high near 47. Wind chill values as low as 9. West northwest wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible."
   }
 }
