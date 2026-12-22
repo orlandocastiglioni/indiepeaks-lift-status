@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-22T08:15:14Z",
+  "fetchedAt": "2026-12-22T08:30:24Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/abondance/",
   "id": "abondance",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 5,
       "hold": 0,
-      "open": 2,
+      "open": 4,
       "percentage": {
-        "closed": 44.4,
+        "closed": 55.5,
         "hold": 0,
-        "open": 22.2,
-        "scheduled": 33.3
+        "open": 44.4,
+        "scheduled": 0
       },
-      "scheduled": 3
+      "scheduled": 0
     },
     "status": {
       "Tapis des lutins": "closed",
       "Tc de l'essert": "open",
-      "Tk a corde du brion": "scheduled",
+      "Tk a corde du brion": "open",
       "Tk de covagny": "closed",
       "Tk follys": "closed",
-      "Tk grand fremoux": "scheduled",
-      "Tk la corne 2": "open",
+      "Tk grand fremoux": "open",
+      "Tk la corne 2": "closed",
       "Tk le lac": "closed",
-      "Tk petit fremoux": "scheduled"
+      "Tk petit fremoux": "open"
     }
   },
   "ll": [
@@ -33,11 +33,11 @@
   ],
   "name": "Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797926446423,
-    "opening": 1797922848943,
-    "trails": 1797926446422,
+    "lifts": 1797927336364,
+    "opening": 1797927322840,
+    "trails": 1797927336364,
     "weather": 0,
-    "webcams": 1797925540641
+    "webcams": 1797927322840
   },
   "trails": {
     "list": [
@@ -45,7 +45,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Brion",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -63,7 +63,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Petit fremoux",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -75,7 +75,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Grand fremoux",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -87,7 +87,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La chaux",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -117,13 +117,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Corne rouge",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Corne noire",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Friend's zone",
@@ -159,8 +159,8 @@
     "stats": {
       "closed": 12,
       "hold": 0,
-      "open": 1,
-      "scheduled": 7
+      "open": 7,
+      "scheduled": 1
     }
   }
 }
