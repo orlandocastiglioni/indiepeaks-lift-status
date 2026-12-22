@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-22T12:15:07Z",
+  "fetchedAt": "2026-12-22T12:45:49Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 9,
       "hold": 0,
-      "open": 4,
+      "open": 0,
       "percentage": {
-        "closed": 55.5,
+        "closed": 100,
         "hold": 0,
-        "open": 44.4,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,10 +19,10 @@
       "Aerial Tram": "closed",
       "Bonaventure Quad": "closed",
       "Flyer Quad": "closed",
-      "Jet Triple": "open",
-      "Metro Quad": "open",
-      "Stateside Carpet": "open",
-      "Taxi Quad": "open",
+      "Jet Triple": "closed",
+      "Metro Quad": "closed",
+      "Stateside Carpet": "closed",
+      "Taxi Quad": "closed",
       "Tramside Carpet": "closed",
       "Village Double": "closed"
     }
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1797940822632,
-    "opening": 1797938173136,
-    "trails": 1797940822632,
-    "weather": 1797933675852,
-    "webcams": 1797940815362
+    "lifts": 1797942623733,
+    "opening": 1797942616075,
+    "trails": 1797942623733,
+    "weather": 1797941722686,
+    "webcams": 1797942616075
   },
   "trails": {
     "list": [
@@ -119,12 +119,12 @@
       {
         "level": "blue",
         "name": "Angel's Wiggle",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Cat Walk",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -184,7 +184,7 @@
       {
         "level": "blue",
         "name": "Middle Northway",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -199,7 +199,7 @@
       {
         "level": "blue",
         "name": "Paradise Meadows",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -518,18 +518,18 @@
       }
     ],
     "stats": {
-      "closed": 84,
+      "closed": 88,
       "hold": 0,
-      "open": 10,
-      "scheduled": 1
+      "open": 7,
+      "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Slight Chance Snow Showers",
+    "conditions": "Mostly Cloudy",
     "date": "2026-12-22",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 18
+      "max": 25
     },
-    "text": "A slight chance of snow showers before 4am. Mostly cloudy, with a low around 18. Northwest wind 16 to 21 mph. Chance of precipitation is 30%."
+    "text": "Mostly cloudy. High near 25, with temperatures falling to around 19 in the afternoon. West wind 1 to 5 mph."
   }
 }
