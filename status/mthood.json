@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-23T16:15:22Z",
+  "fetchedAt": "2026-12-23T17:30:02Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "percentage": {
         "closed": 36.3,
         "hold": 0,
-        "open": 0,
-        "scheduled": 63.6
+        "open": 54.5,
+        "scheduled": 9
       },
-      "scheduled": 7
+      "scheduled": 1
     },
     "status": {
-      "Ballroom Carpet": "scheduled",
-      "Buttercup": "scheduled",
+      "Ballroom Carpet": "open",
+      "Buttercup": "open",
       "Cascade Express": "closed",
       "Daisy": "scheduled",
-      "Easy Rider": "scheduled",
+      "Easy Rider": "open",
       "Heather": "closed",
       "Hood River Express": "closed",
-      "Mt. Hood Express": "scheduled",
-      "Shooting Star Express": "scheduled",
-      "Stadium Express": "scheduled",
+      "Mt. Hood Express": "open",
+      "Shooting Star Express": "open",
+      "Stadium Express": "open",
       "Vista Express": "closed"
     }
   },
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798041666833,
-    "opening": 1798041660533,
-    "trails": 1798041668533,
-    "weather": 1798034464503,
-    "webcams": 1798041660533
+    "lifts": 1798046121004,
+    "opening": 1798046114402,
+    "trails": 1798046122883,
+    "weather": 1798042537834,
+    "webcams": 1798046114402
   },
   "trails": {
     "list": [
@@ -212,7 +212,7 @@
     }
   },
   "weather": {
-    "conditions": "Patchy Fog then Chance Light Snow",
+    "conditions": "Mostly Cloudy then Chance Light Snow",
     "date": "2026-12-23",
     "icon": [
       "basecloud",
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 31
     },
-    "text": "Patchy fog before 7am, then a chance of snow. Mostly cloudy. High near 31, with temperatures falling to around 28 in the afternoon. South wind around 2 mph. Chance of precipitation is 40%. Little or no snow accumulation expected."
+    "text": "A chance of snow after 4pm. Mostly cloudy. High near 31, with temperatures falling to around 28 in the afternoon. South wind around 2 mph. Chance of precipitation is 40%. Little or no snow accumulation expected."
   }
 }
