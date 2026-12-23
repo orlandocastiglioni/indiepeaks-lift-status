@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-23T09:46:00Z",
+  "fetchedAt": "2026-12-23T10:00:14Z",
   "href": "https://www.baqueira.es/es/estado-de-la-estacion",
   "id": "baqueira-beret",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 22,
+      "open": 24,
       "percentage": {
         "closed": 11.1,
         "hold": 0,
-        "open": 61.1,
-        "scheduled": 27.7
+        "open": 66.6,
+        "scheduled": 22.2
       },
-      "scheduled": 10
+      "scheduled": 8
     },
     "status": {
       "CT Bosque": "open",
@@ -26,7 +26,7 @@
       "CT Rabad\u00e0": "open",
       "TC Baqueira": "open",
       "TCD Dossau": "scheduled",
-      "TCD Saboredo": "scheduled",
+      "TCD Saboredo": "open",
       "TQ Baciver": "closed",
       "TQ Costarj\u00e0s": "scheduled",
       "TQ Fern\u00e1ndez Ochoa": "open",
@@ -38,7 +38,7 @@
       "TS Cap del Port": "open",
       "TS Esquir\u00f3s": "open",
       "TS Manaud": "scheduled",
-      "TS Solei": "scheduled",
+      "TS Solei": "open",
       "TS Teso dera Mina": "scheduled",
       "TSD Blanhiblar": "scheduled",
       "TSD Bonaigua": "open",
@@ -60,11 +60,11 @@
   ],
   "name": "Baqueira Beret",
   "timestamp": {
-    "lifts": 1798018259548,
+    "lifts": 1798019180844,
     "opening": 1798016427819,
-    "trails": 1798018259548,
+    "trails": 1798019180844,
     "weather": 0,
-    "webcams": 1798017348162
+    "webcams": 1798019169178
   },
   "trails": {
     "list": [
@@ -677,7 +677,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Argulls",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -701,7 +701,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Bonaigua",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -725,7 +725,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Cap a Baqueira",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "negra",
@@ -737,7 +737,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Costes de Ruda",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -749,7 +749,7 @@
         "grade": "verde",
         "level": "green",
         "name": "Debutants",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -785,7 +785,7 @@
         "grade": "roja",
         "level": "black",
         "name": "La Pe\u00fclla",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "negra",
@@ -797,7 +797,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Lhastres dera Mina",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "negra",
@@ -827,7 +827,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Obaga",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "negra",
@@ -839,7 +839,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Pleta del Duc",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -863,8 +863,8 @@
     "stats": {
       "closed": 69,
       "hold": 0,
-      "open": 55,
-      "scheduled": 9
+      "open": 64,
+      "scheduled": 0
     }
   }
 }
