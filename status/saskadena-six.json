@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-23T14:00:31Z",
+  "fetchedAt": "2026-12-23T23:46:00Z",
   "href": "https://www.saskadenasix.com/winter/conditions",
   "id": "saskadena-six",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
-      "open": 2,
+      "open": 0,
       "percentage": {
-        "closed": 0,
+        "closed": 100,
         "hold": 0,
-        "open": 100,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Chair 1": "open",
-      "Conveyor Lift": "open"
+      "Chair 1": "closed",
+      "Conveyor Lift": "closed"
     }
   },
   "ll": [
@@ -26,11 +26,11 @@
   ],
   "name": "Saskadena Six",
   "timestamp": {
-    "lifts": 1798033542588,
-    "opening": 1798029948573,
-    "trails": 1798033542587,
+    "lifts": 1798068689145,
+    "opening": 1798065955066,
+    "trails": 1798068689144,
     "weather": 0,
-    "webcams": 1798032641711
+    "webcams": 1798068677856
   },
   "trails": {
     "list": [
@@ -40,7 +40,7 @@
       },
       {
         "name": "UPHILL - Easy Mile",
-        "status": "open"
+        "status": "closed"
       },
       {
         "name": "UPHILL - Easy Mile Woods Route",
@@ -58,7 +58,7 @@
       {
         "level": "green",
         "name": "Easy Mile",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -68,7 +68,7 @@
       {
         "level": "green",
         "name": "Pearson's Path",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -192,9 +192,9 @@
       }
     ],
     "stats": {
-      "closed": 29,
+      "closed": 32,
       "hold": 0,
-      "open": 3,
+      "open": 0,
       "scheduled": 0
     }
   }
