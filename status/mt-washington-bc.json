@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T16:45:17Z",
+  "fetchedAt": "2026-12-23T17:15:07Z",
   "href": "https://www.mountwashington.ca/the-mountain/snow-report/",
   "id": "mt-washington-bc",
   "lifts": {
@@ -34,11 +34,11 @@
   ],
   "name": "Mt. Washington Alpine Resort",
   "timestamp": {
-    "lifts": 1798043433730,
+    "lifts": 1798045274885,
     "opening": 1798041660533,
-    "trails": 1798043433730,
+    "trails": 1798045274885,
     "weather": 0,
-    "webcams": 1798043412166
+    "webcams": 1798045253527
   },
   "trails": {
     "list": [
@@ -82,7 +82,7 @@
         "grade": "blue",
         "level": "blue",
         "name": "Easy Acres Terrain Park",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "green",
@@ -106,7 +106,7 @@
         "grade": "green",
         "level": "green",
         "name": "Sunset",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "blue",
@@ -238,7 +238,7 @@
         "grade": "blue",
         "level": "blue",
         "name": "Cassie's Gold",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "blue",
@@ -315,12 +315,6 @@
       {
         "grade": "black",
         "level": "black",
-        "name": "Hawk",
-        "status": "closed"
-      },
-      {
-        "grade": "black",
-        "level": "black",
         "name": "O'Henry Upper",
         "status": "open"
       },
@@ -334,6 +328,12 @@
         "grade": "black",
         "level": "black",
         "name": "Harry's Trees",
+        "status": "open"
+      },
+      {
+        "grade": "black",
+        "level": "black",
+        "name": "Hawk",
         "status": "open"
       },
       {
@@ -626,9 +626,9 @@
       }
     ],
     "stats": {
-      "closed": 36,
+      "closed": 32,
       "hold": 0,
-      "open": 61,
+      "open": 65,
       "scheduled": 0
     }
   }
