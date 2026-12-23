@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-23T06:45:09Z",
+  "fetchedAt": "2026-12-23T16:15:22Z",
   "href": "https://www.siscontrol.ch/report/tschiertschen",
   "id": "tschiertschen-chur",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
       "open": 5,
       "percentage": {
-        "closed": 0,
+        "closed": 16.6,
         "hold": 0,
         "open": 83.3,
-        "scheduled": 16.6
+        "scheduled": 0
       },
-      "scheduled": 1
+      "scheduled": 0
     },
     "status": {
       "A Waldstafel": "open",
       "B H\u00fcenerch\u00f6pf": "open",
-      "C G\u00fcrgaletsch": "scheduled",
+      "C G\u00fcrgaletsch": "closed",
       "D Jochalp": "open",
       "Ponylift": "open",
       "Zauberteppich": "open"
@@ -30,11 +30,11 @@
   ],
   "name": "Tschiertschen - Chur",
   "timestamp": {
-    "lifts": 1798007580437,
-    "opening": 1798003867213,
-    "trails": 1798007580436,
+    "lifts": 1798041795425,
+    "opening": 1798041660536,
+    "trails": 1798041795425,
     "weather": 0,
-    "webcams": 1798007440693
+    "webcams": 1798040709876
   },
   "trails": {
     "list": [
@@ -108,7 +108,7 @@
         "grade": "rot",
         "level": "black",
         "name": "3a Skibob",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rot",
@@ -120,7 +120,7 @@
         "grade": "rot",
         "level": "black",
         "name": "3b Torkeli",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "gelb",
@@ -129,10 +129,10 @@
       }
     ],
     "stats": {
-      "closed": 4,
+      "closed": 6,
       "hold": 0,
       "open": 9,
-      "scheduled": 2
+      "scheduled": 0
     }
   }
 }
