@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T13:30:07Z",
+  "fetchedAt": "2026-12-23T14:15:39Z",
   "href": "https://mtvanhoevenberg.com/",
   "id": "mt-van-hoevenberg",
   "ll": [
@@ -9,14 +9,22 @@
   "name": "Mt Van Hoevenberg",
   "timestamp": {
     "lifts": 0,
-    "opening": 1797942616077,
-    "trails": 1797945370646,
+    "opening": 1798034453476,
+    "trails": 1798034469826,
     "weather": 0,
-    "webcams": 1797945339508
+    "webcams": 1798034453476
   },
   "trails": {
     "hazards": {
-      "InnerLoopen": true
+      "Deer Run Loop": true,
+      "Dog Bone Loop": true,
+      "Double Dipper Loop": true,
+      "Gully Loop": true,
+      "InnerLoopen": true,
+      "North Brook": true,
+      "Perimeter": true,
+      "Three Trails": true,
+      "Wabbit Hole Loop": true
     },
     "list": [
       {
@@ -72,7 +80,7 @@
       {
         "level": "blue",
         "name": "Wabbit Hole Loop",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -82,32 +90,32 @@
       {
         "level": "blue",
         "name": "Double Dipper Loop",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "Gully Loop",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "Perimeter",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "Three Trails",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "Deer Run Loop",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "Dog Bone Loop",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -152,7 +160,7 @@
       {
         "level": "blue",
         "name": "North Brook",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -160,10 +168,10 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-22T12:55:40.530Z",
+    "reportedAt": "2026-12-23T13:37:44.667Z",
     "stats": {
-      "closed": 23,
-      "hold": 1,
+      "closed": 15,
+      "hold": 9,
       "open": 4,
       "scheduled": 0
     }
