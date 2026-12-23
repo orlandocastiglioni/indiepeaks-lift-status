@@ -1,21 +1,30 @@
 {
-  "fetchedAt": "2026-12-23T00:30:09Z",
+  "fetchedAt": "2026-12-23T01:30:09Z",
   "href": "https://skibowl.com/winter-condition-and-lift-status/",
   "id": "mt-hood-skibowl",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "percentage": {
         "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "hold": 0,
+        "open": 75,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Cascade Chair": "closed",
+      "Handle Tow": "closed",
+      "Lower Bowl Chair": "open",
+      "Multorpor Chair": "open",
+      "Snow Tube Conveyor Lift": "open",
+      "Upper Bowl Chair": "open",
+      "West Learning Conveyor Lift": "open",
+      "West Rope Tow Terrain Park": "open"
+    }
   },
   "ll": [
     -121.75965,
@@ -23,9 +32,9 @@
   ],
   "name": "Mt. Hood Skibowl",
   "timestamp": {
-    "lifts": 1797984956191,
+    "lifts": 1797988549167,
     "opening": 1797983356630,
-    "trails": 1797984948910,
+    "trails": 1797988532911,
     "weather": 0,
     "webcams": 0
   }
