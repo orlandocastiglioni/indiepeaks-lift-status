@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T16:00:52Z",
+  "fetchedAt": "2026-12-23T21:30:34Z",
   "href": "https://nelsonnordicski.ca/",
   "id": "nelson-nordic",
   "ll": [
@@ -9,12 +9,15 @@
   "name": "Nelson Nordic Ski Club",
   "timestamp": {
     "lifts": 0,
-    "opening": 1798038057332,
-    "trails": 1798040734689,
+    "opening": 1798057868260,
+    "trails": 1798060541101,
     "weather": 0,
-    "webcams": 1798040709874
+    "webcams": 1798060510674
   },
   "trails": {
+    "hazards": {
+      "Snowshoe Trail": true
+    },
     "list": [
       {
         "level": "green",
@@ -69,7 +72,7 @@
       {
         "level": "blue",
         "name": "Terrain Park",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -149,14 +152,14 @@
       {
         "level": "green",
         "name": "Snowshoe Trail",
-        "status": "closed"
+        "status": "hold"
       }
     ],
-    "reportedAt": "2026-12-23T14:52:02.000Z",
+    "reportedAt": "2026-12-23T14:55:16.000Z",
     "stats": {
-      "closed": 4,
-      "hold": 0,
-      "open": 23,
+      "closed": 2,
+      "hold": 1,
+      "open": 24,
       "scheduled": 0
     }
   }
