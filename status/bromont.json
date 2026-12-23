@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:00:32Z",
+  "fetchedAt": "2026-12-23T12:45:44Z",
   "href": "https://www.bromontmontagne.com/en/detailed-conditions/",
   "id": "bromont",
   "lifts": {
@@ -36,11 +36,11 @@
   ],
   "name": "Bromont, montagne d'exp\u00e9riences",
   "timestamp": {
-    "lifts": 1798026357458,
+    "lifts": 1798029046661,
     "opening": 1798025455032,
-    "trails": 1798026357458,
+    "trails": 1798029046661,
     "weather": 0,
-    "webcams": 1798026335755
+    "webcams": 1798029027629
   },
   "trails": {
     "list": [
@@ -48,13 +48,13 @@
         "grade": "easy",
         "level": "green",
         "name": "11 Brome",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "easy",
         "level": "green",
         "name": "12 Max Parrot",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "easy",
@@ -66,13 +66,13 @@
         "grade": "easy",
         "level": "green",
         "name": "15 Iron Hill",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "difficult",
         "level": "blue",
         "name": "17 Bromont",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "very difficult",
@@ -96,7 +96,7 @@
         "grade": "very difficult",
         "level": "black",
         "name": "27 Knowlton",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "very difficult",
@@ -108,7 +108,7 @@
         "grade": "easy",
         "level": "green",
         "name": "30 Beloeil",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "very difficult",
@@ -779,10 +779,10 @@
     ],
     "reportedAt": "2026-12-23T02:43:00.000Z",
     "stats": {
-      "closed": 122,
+      "closed": 116,
       "hold": 0,
-      "open": 0,
-      "scheduled": 0
+      "open": 5,
+      "scheduled": 1
     }
   }
 }
