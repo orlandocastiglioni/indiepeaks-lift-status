@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-23T08:00:50Z",
+  "fetchedAt": "2026-12-23T08:16:00Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 0,
-      "open": 5,
+      "open": 10,
       "percentage": {
         "closed": 5.7,
         "hold": 0,
-        "open": 14.2,
-        "scheduled": 80
+        "open": 28.5,
+        "scheduled": 65.7
       },
-      "scheduled": 28
+      "scheduled": 23
     },
     "status": {
       "Td4 choucas": "scheduled",
       "Td4 lindarets": "scheduled",
       "Td4 mossettes": "scheduled",
-      "Td4 zore": "scheduled",
+      "Td4 zore": "open",
       "Td6 brochaux": "scheduled",
       "Td6 cases": "scheduled",
       "Td6 chaux fleurie": "scheduled",
@@ -27,7 +27,7 @@
       "Td6 grandes combes": "scheduled",
       "Td6 lac-intrets": "scheduled",
       "Td6 lechere": "scheduled",
-      "Td6 proclou": "scheduled",
+      "Td6 proclou": "open",
       "Td6 prolays": "scheduled",
       "Td6 seraussaix": "scheduled",
       "Tk arare 2": "scheduled",
@@ -43,14 +43,14 @@
       "Tk ecoles 1": "scheduled",
       "Tk ecoles 2": "scheduled",
       "Tk prodains": "closed",
-      "Tlc ardent": "scheduled",
+      "Tlc ardent": "open",
       "Tlc super": "open",
       "Tph prodains 3s": "open",
       "Ts3 cubore montriond": "scheduled",
       "Ts3 cubore morzine": "scheduled",
       "Ts3 plateau": "open",
-      "Ts6 tour": "scheduled",
-      "Tsd stade": "scheduled"
+      "Ts6 tour": "open",
+      "Tsd stade": "open"
     }
   },
   "ll": [
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798011948485,
+    "lifts": 1798012869958,
     "opening": 1798011934084,
-    "trails": 1798011948485,
+    "trails": 1798012869958,
     "weather": 0,
-    "webcams": 1798011934084
+    "webcams": 1798012854819
   },
   "trails": {
     "list": [
@@ -161,13 +161,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Combe a floret",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Covagnes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -191,13 +191,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Sapinette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Stade francois dides",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -209,7 +209,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La ferme",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -263,19 +263,19 @@
         "grade": "verte",
         "level": "green",
         "name": "Seraussaix",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Proclou",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Alpage de seraussaix",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -315,7 +315,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Champ ski plateau",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -355,7 +355,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Bleue du lac",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -367,7 +367,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Stade d'arare",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -379,7 +379,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Bleue snowpark",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -457,8 +457,8 @@
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 8,
-      "scheduled": 50
+      "open": 20,
+      "scheduled": 38
     }
   }
 }
