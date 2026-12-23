@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T14:15:39Z",
+  "fetchedAt": "2026-12-23T21:45:09Z",
   "href": "https://mtvanhoevenberg.com/",
   "id": "mt-van-hoevenberg",
   "ll": [
@@ -9,22 +9,26 @@
   "name": "Mt Van Hoevenberg",
   "timestamp": {
     "lifts": 0,
-    "opening": 1798034453476,
-    "trails": 1798034469826,
+    "opening": 1798057868260,
+    "trails": 1798061469595,
     "weather": 0,
-    "webcams": 1798034453476
+    "webcams": 1798061441483
   },
   "trails": {
     "hazards": {
+      "Campground": true,
       "Deer Run Loop": true,
       "Dog Bone Loop": true,
       "Double Dipper Loop": true,
+      "Flatlander": true,
       "Gully Loop": true,
+      "High Road Connector": true,
       "InnerLoopen": true,
       "North Brook": true,
       "Perimeter": true,
       "Three Trails": true,
-      "Wabbit Hole Loop": true
+      "Wabbit Hole Loop": true,
+      "Zig Zag": true
     },
     "list": [
       {
@@ -55,7 +59,7 @@
       {
         "level": "green",
         "name": "Flatlander",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -70,7 +74,7 @@
       {
         "level": "blue",
         "name": "High Road Connector",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -120,12 +124,12 @@
       {
         "level": "green",
         "name": "Zig Zag",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "green",
         "name": "Campground",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -171,8 +175,8 @@
     "reportedAt": "2026-12-23T13:37:44.667Z",
     "stats": {
       "closed": 15,
-      "hold": 9,
-      "open": 4,
+      "hold": 13,
+      "open": 0,
       "scheduled": 0
     }
   }
