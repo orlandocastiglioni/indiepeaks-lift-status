@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-22T17:00:44Z",
+  "fetchedAt": "2026-12-23T08:00:50Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "walmendingerhorn",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 6,
+      "open": 5,
       "percentage": {
-        "closed": 0,
+        "closed": 16.6,
         "hold": 0,
-        "open": 100,
+        "open": 83.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Doppelsessellift Walmendingerhorn": "open",
+      "Doppelsessellift Walmendingerhorn": "closed",
       "Jedermannlift": "open",
       "Mooslift": "open",
       "Muttelberg": "open",
@@ -30,20 +30,14 @@
   ],
   "name": "Walmendingerhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1797957957347,
-    "opening": 1797955250042,
-    "trails": 1797957957347,
+    "lifts": 1798011956135,
+    "opening": 1798011934094,
+    "trails": 1798011956135,
     "weather": 0,
-    "webcams": 1797957932703
+    "webcams": 1798011934094
   },
   "trails": {
     "list": [
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Jedermannpiste",
-        "status": "open"
-      },
       {
         "grade": "Piste Mittel",
         "level": "black",
@@ -54,6 +48,12 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Talabfahrt Walmendingerhorn",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Doppelsessellift-Abfahrt",
         "status": "open"
       },
       {
@@ -75,9 +75,9 @@
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Doppelsessellift-Abfahrt",
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Jedermannpiste",
         "status": "closed"
       },
       {

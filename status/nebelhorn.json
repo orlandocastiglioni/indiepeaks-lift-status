@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-22T09:00:19Z",
+  "fetchedAt": "2026-12-23T08:00:50Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 7,
+      "open": 5,
       "percentage": {
-        "closed": 0,
+        "closed": 14.2,
         "hold": 0,
-        "open": 100,
-        "scheduled": 0
+        "open": 71.4,
+        "scheduled": 14.2
       },
-      "scheduled": 0
+      "scheduled": 1
     },
     "status": {
-      "F\u00f6rderband Rodelpark": "open",
+      "F\u00f6rderband Rodelpark": "scheduled",
       "Koblat": "open",
-      "Nebelhorn Gipfelbahn": "open",
+      "Nebelhorn Gipfelbahn": "closed",
       "Nebelhornbahn I": "open",
       "Nebelhornbahn II": "open",
       "Seealp-Lift": "open",
@@ -31,11 +31,11 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1797929136891,
-    "opening": 1797927322848,
-    "trails": 1797929136890,
+    "lifts": 1798011956135,
+    "opening": 1798011934090,
+    "trails": 1798011956135,
     "weather": 0,
-    "webcams": 1797929114287
+    "webcams": 1798011934090
   },
   "trails": {
     "list": [
@@ -67,12 +67,6 @@
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Seealp-Wintersportgel\u00e4nde",
-        "status": "open"
-      },
-      {
-        "grade": "Route",
-        "level": "black",
-        "name": "Talabfahrt Oberstdorf Skiroute",
         "status": "open"
       },
       {
@@ -110,12 +104,18 @@
         "level": "black",
         "name": "Nebelhornclassic Skiroute",
         "status": "closed"
+      },
+      {
+        "grade": "Route",
+        "level": "black",
+        "name": "Talabfahrt Oberstdorf Skiroute",
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 6,
+      "closed": 7,
       "hold": 0,
-      "open": 6,
+      "open": 5,
       "scheduled": 0
     }
   }

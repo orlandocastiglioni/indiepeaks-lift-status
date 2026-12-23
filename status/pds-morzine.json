@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-22T19:15:53Z",
+  "fetchedAt": "2026-12-23T08:00:50Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/morzine/",
   "id": "pds-morzine",
   "lifts": {
     "stats": {
       "closed": 6,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 30,
         "hold": 0,
-        "open": 0,
-        "scheduled": 70
+        "open": 5,
+        "scheduled": 65
       },
-      "scheduled": 14
+      "scheduled": 13
     },
     "status": {
       "Tapis de l'aiglon": "scheduled",
       "Tapis de nabor": "scheduled",
       "Tapis viking": "scheduled",
-      "Tc du pleney": "scheduled",
+      "Tc du pleney": "open",
       "Tk bouchet": "closed",
       "Tk du poireau 1": "scheduled",
       "Tk du poireau 2": "scheduled",
@@ -44,11 +44,11 @@
   ],
   "name": "Morzine (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1797966034525,
-    "opening": 1797963328132,
-    "trails": 1797966034525,
+    "lifts": 1798011950020,
+    "opening": 1798011934091,
+    "trails": 1798011950020,
     "weather": 0,
-    "webcams": 1797966020570
+    "webcams": 1798011934091
   },
   "trails": {
     "list": [
@@ -200,7 +200,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Nabor",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -324,9 +324,9 @@
       }
     ],
     "stats": {
-      "closed": 45,
+      "closed": 44,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "scheduled": 0
     }
   }
