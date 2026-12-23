@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-21T14:45:50Z",
+  "fetchedAt": "2026-12-23T20:30:57Z",
   "href": "https://www.patspeak.com/the-mountain/mountain-info/snow-report/",
   "id": "pats-peak",
   "lifts": {
     "stats": {
-      "closed": 8,
+      "closed": 11,
       "hold": 0,
-      "open": 3,
+      "open": 0,
       "percentage": {
-        "closed": 72.7,
+        "closed": 100,
         "hold": 0,
-        "open": 27.2,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Beginner Carpet": "open",
+      "Beginner Carpet": "closed",
       "Beginner Tow I": "closed",
       "Bluster Carpet": "closed",
       "Cascade Basin Triple Chair": "closed",
       "F5 Tow": "closed",
       "Gusty JBar": "closed",
-      "Hurricane Quad Chair": "open",
+      "Hurricane Quad Chair": "closed",
       "Peak Triple Chair": "closed",
-      "Turbulence Triple Chair": "open",
+      "Turbulence Triple Chair": "closed",
       "Valley Double Chair": "closed",
       "Vortex Double Chair": "closed"
     }
@@ -35,11 +35,11 @@
   ],
   "name": "Pats Peak",
   "timestamp": {
-    "lifts": 1797863609674,
-    "opening": 1797860732858,
-    "trails": 1797863609674,
-    "weather": 1797861634467,
-    "webcams": 1797863426047
+    "lifts": 1798057120604,
+    "opening": 1798054234113,
+    "trails": 1798057120604,
+    "weather": 1798049754656,
+    "webcams": 1798056937060
   },
   "trails": {
     "list": [
@@ -71,7 +71,7 @@
       {
         "level": "black",
         "name": "Cyclone",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
@@ -86,7 +86,7 @@
       {
         "level": "green",
         "name": "Squall Line",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -121,7 +121,7 @@
       {
         "level": "green",
         "name": "Beginners Area",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -131,7 +131,7 @@
       {
         "level": "green",
         "name": "Gusty",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -141,7 +141,7 @@
       {
         "level": "green",
         "name": "Valley Slope",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -195,18 +195,18 @@
       }
     ],
     "stats": {
-      "closed": 25,
+      "closed": 30,
       "hold": 0,
-      "open": 5,
+      "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-12-21",
+    "conditions": "Cloudy",
+    "date": "2026-12-23",
     "icon": [
       "basenone",
-      "icon-sun"
+      "icon-cloud"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.180679&lon=-71.833412",
@@ -215,8 +215,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 41
+      "max": 40
     },
-    "text": "Sunny, with a high near 41. West wind 5 to 15 mph, with gusts as high as 35 mph. New snow accumulation of less than half an inch possible."
+    "text": "Cloudy, with a high near 40. Northeast wind 0 to 5 mph."
   }
 }
