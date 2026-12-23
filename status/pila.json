@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-23T08:16:00Z",
+  "fetchedAt": "2026-12-23T11:01:04Z",
   "href": "https://pila.it/tempo-reale/apertura-piste-impianti/",
   "id": "pila",
   "lifts": {
     "reportedAt": "2026-12-23T07:00:00.000Z",
     "stats": {
-      "closed": 4,
+      "closed": 2,
       "hold": 0,
-      "open": 11,
+      "open": 13,
       "percentage": {
-        "closed": 26.6,
+        "closed": 13.3,
         "hold": 0,
-        "open": 73.3,
+        "open": 86.6,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,8 +19,8 @@
     "status": {
       "Aosta - Pila": "open",
       "Baby Gorraz": "open",
-      "Baby Pila 1": "closed",
-      "Baby Pila 2": "closed",
+      "Baby Pila 1": "open",
+      "Baby Pila 2": "open",
       "Chamol\u00e9": "open",
       "Couis - Platta de Grevon": "open",
       "Couis 2": "open",
@@ -40,11 +40,11 @@
   ],
   "name": "Pila",
   "timestamp": {
-    "lifts": 1798012866539,
-    "opening": 1798011934091,
-    "trails": 1798012866539,
+    "lifts": 1798022775824,
+    "opening": 1798020961552,
+    "trails": 1798022775823,
     "weather": 0,
-    "webcams": 1798012854825
+    "webcams": 1798022763152
   },
   "trails": {
     "list": [
@@ -196,7 +196,7 @@
         "grade": "blu",
         "level": "blue",
         "name": "Baby Pila",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rosso",
@@ -273,9 +273,9 @@
     ],
     "reportedAt": "2026-12-23T07:00:00.000Z",
     "stats": {
-      "closed": 17,
+      "closed": 16,
       "hold": 0,
-      "open": 20,
+      "open": 21,
       "scheduled": 0
     }
   }
