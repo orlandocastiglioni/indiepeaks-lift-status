@@ -1,21 +1,32 @@
 {
-  "fetchedAt": "2026-12-23T18:30:42Z",
+  "fetchedAt": "2026-12-23T19:00:22Z",
   "href": "https://bogusbasin.org/your-mountain/trails-grooming/",
   "id": "bogusbasin",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 5,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 50,
+        "hold": 0,
+        "open": 50,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Bitterroot Chair": "closed",
+      "Coach Chairlift": "open",
+      "Deer Point Express": "open",
+      "Discovery Carpet": "open",
+      "Easy Rider Carpet": "open",
+      "Explorer Carpet": "closed",
+      "Morning Star Express": "open",
+      "Pine Creek Express": "closed",
+      "Showcase Chair": "closed",
+      "Superior Express": "closed"
+    }
   },
   "ll": [
     -116.104,
@@ -23,18 +34,489 @@
   ],
   "name": "Bogus Basin",
   "timestamp": {
-    "lifts": 1798049760898,
+    "lifts": 1798051583538,
     "opening": 1798049747979,
-    "trails": 1798049760898,
-    "weather": 1798043419106,
-    "webcams": 1798049747979
+    "trails": 1798051583538,
+    "weather": 1798050655819,
+    "webcams": 1798051570761
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "blue",
+        "name": "Claim Jumper",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Ridge",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Sourdough",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Ridge",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Shaker Ridge",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Mambo Meadows",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Sunset",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Playground",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Northslope",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Alpine",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Showcase",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Cascade",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Lando\u2019s Mojo",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Widowmaker",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Bowl",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Stewart\u2019s Bowl",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Mike\u2019s Mambo",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Silver Queen",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Sunshine Cat Track",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Connector",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Sunshine",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Bogus Creek Trail",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Pioneer Trail",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Morning Star",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Lulu",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Hogsback",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Shindig",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lodge Cat Track",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Mid-paradise Cut Off",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Paradise Cat Track",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Night Hawk Cut-off",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Grooming Trail",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Bonanza",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower-Bonanza",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Comeback",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Smuggler",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Smuggler Cut-off",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Corn Patch",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "The Triangle",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Majestic",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Night Hawk",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Upper Triumph",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Matchless",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Sunbeam",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Superior",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "War Eagle",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "War Eagle Cat Track",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Tiger",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Liberty",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Last Chance",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Power Line",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Omar\u2019s Inspiration",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Greenie\u2019s Run",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Tempest",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Independence",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Blackbird",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lower Triumph",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lower Majestic",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Buttercup Trail",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Sleepy Connector",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Sleepy Hollow",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Snoozer",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lazy Mary",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Bitterroot Basin",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Bear Paw",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Nitro",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "B \u2013 3",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "B \u2013 2",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Shamrock",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Wake Up Jim",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Nugget Cat Track",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Cabin Traverse",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Nugget",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Easy Way Down",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Paradise",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Paradise",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Good Enough",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Emery\u2019s Bowls",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Second Chance",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lower Nugget",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Mary\u2019s Ridge",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Wildcat",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Upper-paradise",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lightning",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Lucky Friday",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Pine Creek Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Motherlode",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Stump Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Buckhorn",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Eureka",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Deadwood",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Utopia",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Coach\u2019s Corner",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Ida Belle",
+        "status": "open"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 67,
       "hold": 0,
-      "open": 0,
+      "open": 27,
       "scheduled": 0
     }
   },
