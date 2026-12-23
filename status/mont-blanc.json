@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-23T19:45:51Z",
+  "fetchedAt": "2026-12-23T21:15:07Z",
   "href": "https://skimontblanc.com/en/infos-et-conditions-montagne/",
   "id": "mont-blanc",
   "lifts": {
-    "reportedAt": "2026-12-23T19:30:00.000Z",
+    "reportedAt": "2026-12-23T21:00:00.000Z",
     "stats": {
-      "closed": 4,
+      "closed": 7,
       "hold": 0,
-      "open": 3,
+      "open": 0,
       "percentage": {
-        "closed": 57.1,
+        "closed": 100,
         "hold": 0,
-        "open": 42.8,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Quad Blanc | Mont Blanc": "open",
+      "Quad Blanc | Mont Blanc": "closed",
       "Quad Faustin | Mont Faustin": "closed",
       "Quad Nord | Mont Blanc Nord": "closed",
-      "Tapis Blanc | Mont Blanc": "open",
+      "Tapis Blanc | Mont Blanc": "closed",
       "Tapis Faustin | Mont Faustin": "closed",
-      "Triple Blanc | Mont Blanc": "open",
+      "Triple Blanc | Mont Blanc": "closed",
       "Triple Faustin | Mont Faustin": "closed"
     }
   },
@@ -32,18 +32,22 @@
   ],
   "name": "Ski Mont Blanc",
   "timestamp": {
-    "lifts": 1798054251480,
-    "opening": 1798054234112,
-    "trails": 1798054251480,
+    "lifts": 1798059657748,
+    "opening": 1798057868259,
+    "trails": 1798059657748,
     "weather": 0,
-    "webcams": 1798054234112
+    "webcams": 1798059639993
   },
   "trails": {
     "list": [
       {
+        "name": "Chalet Principal",
+        "status": "closed"
+      },
+      {
         "level": "green",
         "name": "1 - Yodel",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -58,7 +62,7 @@
       {
         "level": "green",
         "name": "42 - Grand-Maman",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -78,7 +82,7 @@
       {
         "level": "blue",
         "name": "9 - Slalom G\u00e9ant",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -112,7 +116,7 @@
       {
         "level": "black",
         "name": "7 - Mambo",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -142,6 +146,14 @@
       {
         "level": "doubleBlack",
         "name": "49 - L'Extr\u00eame",
+        "status": "closed"
+      },
+      {
+        "name": "Restaurant O'Bayou",
+        "status": "closed"
+      },
+      {
+        "name": "Chalet Faustin",
         "status": "closed"
       },
       {
@@ -220,6 +232,10 @@
         "status": "closed"
       },
       {
+        "name": "Refuge Nord",
+        "status": "closed"
+      },
+      {
         "level": "green",
         "name": "41 - Chemin Nord",
         "status": "closed"
@@ -290,11 +306,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-23T19:30:00.000Z",
+    "reportedAt": "2026-12-23T21:00:00.000Z",
     "stats": {
-      "closed": 46,
+      "closed": 54,
       "hold": 0,
-      "open": 4,
+      "open": 0,
       "scheduled": 0
     }
   }
