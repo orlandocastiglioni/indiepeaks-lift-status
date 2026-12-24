@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-23T12:30:22Z",
+  "fetchedAt": "2026-12-24T12:45:29Z",
   "href": "https://skiloveland.com/trail-lift-report/",
   "id": "loveland",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 4,
       "hold": 0,
-      "open": 5,
+      "open": 6,
       "percentage": {
-        "closed": 50,
+        "closed": 40,
         "hold": 0,
-        "open": 50,
+        "open": 60,
         "scheduled": 0
       },
       "scheduled": 0
@@ -20,7 +20,7 @@
       "Lift 2": "open",
       "Lift 3": "open",
       "Lift 4": "closed",
-      "Lift 6": "closed",
+      "Lift 6": "open",
       "Lift 7": "open",
       "Lift 8": "closed",
       "Lift 9": "closed",
@@ -34,11 +34,11 @@
   ],
   "name": "Loveland",
   "timestamp": {
-    "lifts": 1798028129960,
-    "opening": 1798025455034,
-    "trails": 1798028129960,
-    "weather": 1798022770448,
-    "webcams": 1798028117068
+    "lifts": 1798115479699,
+    "opening": 1798112728352,
+    "trails": 1798115479699,
+    "weather": 1798114518749,
+    "webcams": 1798115471600
   },
   "trails": {
     "list": [
@@ -325,12 +325,12 @@
       {
         "level": "blue",
         "name": "Roulette",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Keno",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -340,7 +340,7 @@
       {
         "level": "blue",
         "name": "So. Blackjack",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "terrainPark",
@@ -494,18 +494,18 @@
       }
     ],
     "stats": {
-      "closed": 77,
+      "closed": 74,
       "hold": 0,
-      "open": 13,
+      "open": 16,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Chance Snow Showers",
-    "date": "2026-12-23",
+    "conditions": "Blowing Snow",
+    "date": "2026-12-24",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "windysnowcloud",
+      "icon-snowy icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=39.679993&lon=-105.89595",
@@ -514,8 +514,8 @@
       "width": 72
     },
     "temperature": {
-      "max": -13
+      "max": -15
     },
-    "text": "A chance of snow showers. Mostly cloudy. Low around -13, with temperatures rising to around -11 overnight. Wind chill values as low as -30. Northwest wind around 10 mph, with gusts as high as 16 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
+    "text": "Blowing snow. Mostly cloudy. Low around -15, with temperatures rising to around -8 overnight. Wind chill values as low as -37. West northwest wind around 32 mph, with gusts as high as 40 mph."
   }
 }
