@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-24T08:00:22Z",
+  "fetchedAt": "2026-12-24T08:15:51Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/morzine/",
   "id": "pds-morzine",
   "lifts": {
     "stats": {
       "closed": 5,
       "hold": 0,
-      "open": 1,
+      "open": 5,
       "percentage": {
         "closed": 25,
         "hold": 0,
-        "open": 5,
-        "scheduled": 70
+        "open": 25,
+        "scheduled": 50
       },
-      "scheduled": 14
+      "scheduled": 10
     },
     "status": {
       "Tapis de l'aiglon": "scheduled",
-      "Tapis de nabor": "scheduled",
-      "Tapis viking": "scheduled",
+      "Tapis de nabor": "open",
+      "Tapis viking": "open",
       "Tc du pleney": "open",
       "Tk bouchet": "closed",
       "Tk du poireau 1": "scheduled",
@@ -26,9 +26,9 @@
       "Tk mas verjus": "closed",
       "Tph de nyon": "scheduled",
       "Ts de la crusaz": "closed",
-      "Ts de nabor": "scheduled",
+      "Ts de nabor": "open",
       "Ts des fys": "closed",
-      "Ts des mouilles": "scheduled",
+      "Ts des mouilles": "open",
       "Ts des raverettes": "scheduled",
       "Ts du pr\u00e9 favre": "closed",
       "Ts les t\u00eates": "scheduled",
@@ -44,11 +44,11 @@
   ],
   "name": "Morzine (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798098382268,
+    "lifts": 1798099242576,
     "opening": 1798095642091,
-    "trails": 1798098382268,
+    "trails": 1798099242576,
     "weather": 0,
-    "webcams": 1798098365052
+    "webcams": 1798099226169
   },
   "trails": {
     "list": [
@@ -56,7 +56,7 @@
         "grade": "verte",
         "level": "green",
         "name": "La chouette",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -92,7 +92,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les poireaux",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -182,13 +182,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Corbeau",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Daguet",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -200,7 +200,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Nabor",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -212,7 +212,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Piste b partie haute",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -272,7 +272,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Espace luge les marmottes",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -324,9 +324,9 @@
       }
     ],
     "stats": {
-      "closed": 44,
+      "closed": 37,
       "hold": 0,
-      "open": 1,
+      "open": 8,
       "scheduled": 0
     }
   }
