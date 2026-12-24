@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-24T07:15:04Z",
+  "fetchedAt": "2026-12-24T14:15:24Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "ifen",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 4,
       "hold": 0,
-      "open": 2,
+      "open": 0,
       "percentage": {
-        "closed": 50,
+        "closed": 100,
         "hold": 0,
-        "open": 50,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Gaisb\u00fchllift": "open",
-      "Ifen I": "open",
+      "Gaisb\u00fchllift": "closed",
+      "Ifen I": "closed",
       "Ifen II": "closed",
       "Olympiabahn": "closed"
     }
@@ -28,30 +28,14 @@
   ],
   "name": "Ifen (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798095661178,
-    "opening": 1798095642088,
-    "trails": 1798095661178,
+    "lifts": 1798120887482,
+    "opening": 1798119965017,
+    "trails": 1798120887482,
     "weather": 0,
-    "webcams": 1798095642088
+    "webcams": 1798120865738
   },
   "trails": {
     "list": [
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Hahnenk\u00f6pfle-Abfahrt (untere Sektion)",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Ski-Gleitweg K\u00fcren",
-        "status": "open"
-      },
-      {
-        "name": "Gaisb\u00fchl-Pisten",
-        "status": "open"
-      },
       {
         "grade": "Piste Mittel",
         "level": "black",
@@ -71,6 +55,12 @@
         "status": "closed"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Hahnenk\u00f6pfle-Abfahrt (untere Sektion)",
+        "status": "closed"
+      },
+      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Kellerloch-Abfahrt",
@@ -86,6 +76,16 @@
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Ski-Gleitweg Gottesacker",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Ski-Gleitweg K\u00fcren",
+        "status": "closed"
+      },
+      {
+        "name": "Gaisb\u00fchl-Pisten",
         "status": "closed"
       },
       {
@@ -108,9 +108,9 @@
       }
     ],
     "stats": {
-      "closed": 9,
+      "closed": 12,
       "hold": 0,
-      "open": 3,
+      "open": 0,
       "scheduled": 0
     }
   }

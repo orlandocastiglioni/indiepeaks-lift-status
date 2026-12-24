@@ -1,22 +1,25 @@
 {
-  "fetchedAt": "2026-11-27T19:15:52Z",
+  "fetchedAt": "2026-12-24T14:15:24Z",
   "href": "https://bigrockmaine.com/trails/",
   "id": "big-rock",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 3,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {},
-    "suppressed": "offseason"
+    "status": {
+      "Apollo": "closed",
+      "Space Shuttle": "closed",
+      "Sunrise": "closed"
+    }
   },
   "ll": [
     -67.8214,
@@ -24,20 +27,145 @@
   ],
   "name": "BigRock Mountain",
   "timestamp": {
-    "lifts": 1795806942531,
-    "opening": 1795806934688,
-    "trails": 1795806942521,
+    "lifts": 1798120871288,
+    "opening": 1798119965014,
+    "trails": 1798120871292,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1798120865736
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Space Walk",
+        "status": "scheduled"
+      },
+      {
+        "level": "green",
+        "name": "Wendell's Way",
+        "status": "scheduled"
+      },
+      {
+        "level": "blue",
+        "name": "Comet",
+        "status": "scheduled"
+      },
+      {
+        "level": "blue",
+        "name": "Family Trail Access",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Family Trail",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Milky Way",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Outer Orbit",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Re-entry",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Aurora",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Snake",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Hooch",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Orion",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Snake",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Waterfall",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Plunge",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Little Dipper",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Chair Trail",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Elbow",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Asteroid",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Meagan's Way",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Uncle Bud's",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Galaxy",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Daz's Way",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Meteor",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "DON'T PANIC",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 22,
       "hold": 0,
       "open": 0,
-      "scheduled": 0
-    },
-    "suppressed": "offseason"
+      "scheduled": 3
+    }
   }
 }
