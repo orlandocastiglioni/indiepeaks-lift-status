@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-24T14:15:24Z",
+  "fetchedAt": "2026-12-24T15:00:14Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "soellereck",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 1,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "percentage": {
-        "closed": 100,
+        "closed": 14.2,
         "hold": 0,
-        "open": 0,
+        "open": 85.7,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "H\u00f6llwieslift": "closed",
-      "Ochsenh\u00f6flelift": "closed",
-      "Schrattenwangbahn": "closed",
-      "S\u00f6llereckbahn": "closed",
-      "S\u00f6llis Winterwelt 1": "closed",
-      "S\u00f6llis Winterwelt 2": "closed",
+      "H\u00f6llwieslift": "open",
+      "Ochsenh\u00f6flelift": "open",
+      "Schrattenwangbahn": "open",
+      "S\u00f6llereckbahn": "open",
+      "S\u00f6llis Winterwelt 1": "open",
+      "S\u00f6llis Winterwelt 2": "open",
       "Wannenk\u00f6pflelift": "closed"
     }
   },
@@ -31,42 +31,72 @@
   ],
   "name": "S\u00f6llereck (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798120887482,
-    "opening": 1798118153443,
-    "trails": 1798120887482,
+    "lifts": 1798123548758,
+    "opening": 1798122627115,
+    "trails": 1798123548757,
     "weather": 0,
-    "webcams": 1798120865741
+    "webcams": 1798123527866
   },
   "trails": {
     "list": [
       {
         "grade": "Piste Leicht",
         "level": "blue",
-        "name": "Zauberwald",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
         "name": "Familienabfahrt",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Schrattenwang",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Dr\u00fcckeberger",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Ochsenh\u00f6fle",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "H\u00f6llenritt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Panoramahang",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Hexenschuss",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Slalomhang",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "S\u00f6llis Winterwelt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Zauberwald",
         "status": "closed"
       },
       {
@@ -76,33 +106,9 @@
         "status": "closed"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "H\u00f6llenritt",
-        "status": "closed"
-      },
-      {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Wannebe",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Panoramahang",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Hexenschuss",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Slalomhang",
         "status": "closed"
       },
       {
@@ -110,18 +116,12 @@
         "level": "blue",
         "name": "S\u00f6llis Home-Run",
         "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "S\u00f6llis Winterwelt",
-        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 13,
+      "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 9,
       "scheduled": 0
     }
   }
