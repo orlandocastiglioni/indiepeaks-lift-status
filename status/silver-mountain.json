@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-24T19:45:27Z",
+  "fetchedAt": "2026-12-24T21:30:39Z",
   "href": "https://silvermt.com/snow-report/trail-status/",
   "id": "silver-mountain",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 6,
+      "open": 5,
       "percentage": {
-        "closed": 0,
+        "closed": 16.6,
         "hold": 0,
-        "open": 100,
+        "open": 83.3,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Chair 1": "open",
       "Chair 2": "open",
       "Chair 3": "open",
-      "Chair 4": "open",
+      "Chair 4": "closed",
       "Chair 5": "open",
       "Prospector Adventure": "open"
     }
@@ -30,11 +30,11 @@
   ],
   "name": "Silver Mountain Resort",
   "timestamp": {
-    "lifts": 1798140661941,
-    "opening": 1798137963405,
-    "trails": 1798140661941,
+    "lifts": 1798146968240,
+    "opening": 1798146953485,
+    "trails": 1798146968240,
     "weather": 0,
-    "webcams": 1798140645494
+    "webcams": 1798146953485
   },
   "trails": {
     "list": [
@@ -216,7 +216,7 @@
       {
         "level": "terrainPark",
         "name": "Noahs Terrain Park",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -311,12 +311,12 @@
       {
         "level": "black",
         "name": "16 to 1",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Assay Road",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -331,7 +331,7 @@
       {
         "level": "black",
         "name": "Jackass",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -431,7 +431,7 @@
       {
         "level": "green",
         "name": "Upper Noahs",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -450,9 +450,9 @@
       }
     ],
     "stats": {
-      "closed": 7,
+      "closed": 8,
       "hold": 0,
-      "open": 75,
+      "open": 74,
       "scheduled": 0
     }
   }
