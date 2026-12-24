@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T22:00:37Z",
+  "fetchedAt": "2026-12-24T12:30:59Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
@@ -33,18 +33,18 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1798062317483,
-    "opening": 1798062311678,
-    "trails": 1798062317483,
-    "weather": 1798057875678,
-    "webcams": 1798062311678
+    "lifts": 1798114516931,
+    "opening": 1798112728352,
+    "trails": 1798114516931,
+    "weather": 1798112731445,
+    "webcams": 1798114510215
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Chalet Meadow",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -64,7 +64,7 @@
       {
         "level": "green",
         "name": "Kangaroo Trail",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -79,7 +79,7 @@
       {
         "level": "green",
         "name": "Perry Merril Ave",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -89,7 +89,7 @@
       {
         "level": "green",
         "name": "Queen's Highway",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -119,7 +119,7 @@
       {
         "level": "blue",
         "name": "Angel's Wiggle",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -184,7 +184,7 @@
       {
         "level": "blue",
         "name": "Middle Northway",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -194,12 +194,12 @@
       {
         "level": "blue",
         "name": "Montrealer",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Paradise Meadows",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -329,12 +329,12 @@
       {
         "level": "black",
         "name": "The Jet",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "The Jet Lower",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -379,7 +379,7 @@
       {
         "level": "terrainPark",
         "name": "Shakedown Park",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "terrainPark",
@@ -518,18 +518,18 @@
       }
     ],
     "stats": {
-      "closed": 84,
+      "closed": 95,
       "hold": 0,
-      "open": 11,
+      "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-23",
+    "conditions": "Rain",
+    "date": "2026-12-24",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 45
+      "max": 53
     },
-    "text": "Mostly cloudy. High near 45, with temperatures falling to around 39 in the afternoon. South wind 8 to 15 mph."
+    "text": "Rain. Cloudy, with a high near 53. South wind 47 to 62 mph, with gusts as high as 78 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible."
   }
 }
