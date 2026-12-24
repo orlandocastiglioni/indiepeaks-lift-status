@@ -1,21 +1,26 @@
 {
-  "fetchedAt": "2026-12-24T08:30:59Z",
+  "fetchedAt": "2026-12-24T17:45:06Z",
   "href": "https://www.skipark.com/winter/conditions",
   "id": "mt-shasta",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
+        "closed": 0,
+        "hold": 0,
+        "open": 75,
         "scheduled": 25
       },
-      "scheduled": 0
+      "scheduled": 1
     },
-    "status": {}
+    "status": {
+      "Coyote Lift": "open",
+      "Douglas Lift": "open",
+      "Gray Butte Lift": "scheduled",
+      "Marmot Lift": "open"
+    }
   },
   "ll": [
     -122.203502,
@@ -23,18 +28,219 @@
   ],
   "name": "Mt. Shasta Ski Park",
   "timestamp": {
-    "lifts": 1798100169924,
-    "opening": 1798100157275,
-    "trails": 1798100169031,
+    "lifts": 1798133429916,
+    "opening": 1798132527144,
+    "trails": 1798133431668,
     "weather": 0,
-    "webcams": 1798100157275
+    "webcams": 1798133417782
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Midnite Sun",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Tom's Train Park",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Fresh Aire",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Blue Grouse",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Wintun Way",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Easy Street",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Cedar Road",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Easy Money",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Blue Grouse",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Silvertip",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Challenge",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "SnowShoe",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Telemark",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Highland Glide",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "North Saddle",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Horizon",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "West Face",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Rocky Ridge",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Flying Squirrel",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Black Fox",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lower Black Fox",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Haley's Comet",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Red Tail",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lower Red Tail",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Coyote Road",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Sugar Pine",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "East Boundary",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "White Fir",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Revolution",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Eagles Flight",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "DiamondBack",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Black bear",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Z-Way",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Bee Line",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Get Back",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Ray's Run",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Robin's Nest",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Blackbird",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Lemurian",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Richard's Way",
+        "status": "open"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 24,
       "hold": 0,
-      "open": 0,
+      "open": 16,
       "scheduled": 0
     }
   }
