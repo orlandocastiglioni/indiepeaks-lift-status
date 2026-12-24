@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-24T01:30:22Z",
+  "fetchedAt": "2026-12-24T06:15:14Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 3,
+      "open": 0,
       "percentage": {
         "closed": 53.8,
         "hold": 0,
-        "open": 23,
-        "scheduled": 23
+        "open": 0,
+        "scheduled": 46.1
       },
-      "scheduled": 3
+      "scheduled": 6
     },
     "status": {
-      "Blue Ridge Express": "open",
+      "Blue Ridge Express": "scheduled",
       "Competition": "closed",
       "Conquest": "closed",
-      "Coyote": "open",
+      "Coyote": "scheduled",
       "Discovery": "closed",
       "Easy Rider": "closed",
       "Exhibition": "closed",
       "Mountain High Express": "closed",
       "Moving Carpet East": "scheduled",
-      "Moving Carpet West Long": "open",
+      "Moving Carpet West Long": "scheduled",
       "Moving Carpet West Short": "scheduled",
       "Roadrunner": "closed",
       "Snowflake": "scheduled"
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1798074931546,
-    "opening": 1798074022295,
-    "trails": 1798074931545,
-    "weather": 1798074037713,
-    "webcams": 1798074922850
+    "lifts": 1798092068832,
+    "opening": 1798091158505,
+    "trails": 1798092068832,
+    "weather": 1798089344569,
+    "webcams": 1798092059458
   },
   "trails": {
     "list": [
@@ -304,11 +304,11 @@
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-12-23",
+    "conditions": "Partly Cloudy",
+    "date": "2026-12-24",
     "icon": [
-      "basenone",
-      "icon-sun"
+      "icon-cloud",
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -317,8 +317,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 27
+      "max": 24
     },
-    "text": "Sunny, with a high near 27. Wind chill values as low as 12. Northeast wind around 5 mph."
+    "text": "Partly cloudy, with a low around 24. Wind chill values as low as 19. West wind around 5 mph."
   }
 }
