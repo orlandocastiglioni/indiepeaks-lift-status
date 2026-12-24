@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-24T08:45:14Z",
+  "fetchedAt": "2026-12-24T09:00:17Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/torgon/",
   "id": "torgon",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 2,
+      "open": 4,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 40,
-        "scheduled": 60
+        "open": 80,
+        "scheduled": 20
       },
-      "scheduled": 3
+      "scheduled": 1
     },
     "status": {
       "Fil neige mini moilles": "scheduled",
       "Tapis plan de croix": "open",
-      "Tk conche 2000": "scheduled",
-      "Tk djeu des t\u00eates": "scheduled",
+      "Tk conche 2000": "open",
+      "Tk djeu des t\u00eates": "open",
       "Ts du tronchey": "open"
     }
   },
@@ -29,11 +29,11 @@
   ],
   "name": "Torgon (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798101082307,
+    "lifts": 1798101931931,
     "opening": 1798098365054,
-    "trails": 1798101082306,
+    "trails": 1798101931931,
     "weather": 0,
-    "webcams": 1798101067945
+    "webcams": 1798101918450
   },
   "trails": {
     "list": [
@@ -47,7 +47,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Recon",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -71,7 +71,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Djeu des t\u00eates",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -87,8 +87,8 @@
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 1,
-      "scheduled": 7
+      "open": 3,
+      "scheduled": 5
     }
   }
 }
