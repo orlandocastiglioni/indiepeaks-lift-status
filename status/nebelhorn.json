@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-24T09:15:29Z",
+  "fetchedAt": "2026-12-24T14:30:22Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 6,
       "hold": 0,
-      "open": 3,
+      "open": 1,
       "percentage": {
-        "closed": 57.1,
+        "closed": 85.7,
         "hold": 0,
-        "open": 42.8,
+        "open": 14.2,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "F\u00f6rderband Rodelpark": "open",
+      "F\u00f6rderband Rodelpark": "closed",
       "Koblat": "closed",
       "Nebelhorn Gipfelbahn": "closed",
       "Nebelhornbahn I": "open",
       "Nebelhornbahn II": "closed",
-      "Seealp-Lift": "open",
+      "Seealp-Lift": "closed",
       "Sonngehren": "closed"
     }
   },
@@ -31,26 +31,14 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798102839187,
-    "opening": 1798100157275,
-    "trails": 1798102839187,
+    "lifts": 1798121746984,
+    "opening": 1798119965020,
+    "trails": 1798121746984,
     "weather": 0,
-    "webcams": 1798102838779
+    "webcams": 1798121746580
   },
   "trails": {
     "list": [
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Seealp-Wintersportgel\u00e4nde",
-        "status": "open"
-      },
-      {
-        "grade": "Route",
-        "level": "black",
-        "name": "Talabfahrt Oberstdorf Skiroute",
-        "status": "open"
-      },
       {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
@@ -100,6 +88,12 @@
         "status": "closed"
       },
       {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Seealp-Wintersportgel\u00e4nde",
+        "status": "closed"
+      },
+      {
         "grade": "Route",
         "level": "black",
         "name": "Pfannenh\u00f6lzle Skiroute",
@@ -110,12 +104,18 @@
         "level": "black",
         "name": "Nebelhornclassic Skiroute",
         "status": "closed"
+      },
+      {
+        "grade": "Route",
+        "level": "black",
+        "name": "Talabfahrt Oberstdorf Skiroute",
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 10,
+      "closed": 12,
       "hold": 0,
-      "open": 2,
+      "open": 0,
       "scheduled": 0
     }
   }
