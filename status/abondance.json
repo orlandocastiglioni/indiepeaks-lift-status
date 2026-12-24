@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-24T15:30:14Z",
+  "fetchedAt": "2026-12-24T16:00:10Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/abondance/",
   "id": "abondance",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 5,
+      "open": 2,
       "percentage": {
         "closed": 33.3,
         "hold": 0,
-        "open": 55.5,
-        "scheduled": 11.1
+        "open": 22.2,
+        "scheduled": 44.4
       },
-      "scheduled": 1
+      "scheduled": 4
     },
     "status": {
       "Tapis des lutins": "closed",
-      "Tc de l'essert": "open",
+      "Tc de l'essert": "scheduled",
       "Tk a corde du brion": "open",
       "Tk de covagny": "closed",
       "Tk follys": "open",
-      "Tk grand fremoux": "open",
+      "Tk grand fremoux": "scheduled",
       "Tk la corne 2": "scheduled",
       "Tk le lac": "closed",
-      "Tk petit fremoux": "open"
+      "Tk petit fremoux": "scheduled"
     }
   },
   "ll": [
@@ -33,11 +33,11 @@
   ],
   "name": "Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798125375758,
+    "lifts": 1798127148403,
     "opening": 1798124418861,
-    "trails": 1798125375758,
+    "trails": 1798127148403,
     "weather": 0,
-    "webcams": 1798125359619
+    "webcams": 1798126221224
   },
   "trails": {
     "list": [
@@ -63,7 +63,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Petit fremoux",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -75,7 +75,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Grand fremoux",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -165,7 +165,7 @@
       },
       {
         "name": "Caisse telecabine",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "name": "Caisse village (esf)",
@@ -175,8 +175,8 @@
     "stats": {
       "closed": 14,
       "hold": 0,
-      "open": 6,
-      "scheduled": 4
+      "open": 3,
+      "scheduled": 7
     }
   }
 }
