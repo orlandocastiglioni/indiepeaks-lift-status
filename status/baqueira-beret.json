@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-24T09:00:17Z",
+  "fetchedAt": "2026-12-24T09:30:22Z",
   "href": "https://www.baqueira.es/es/estado-de-la-estacion",
   "id": "baqueira-beret",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 5,
       "hold": 0,
       "open": 29,
       "percentage": {
-        "closed": 11.1,
+        "closed": 13.8,
         "hold": 0,
         "open": 80.5,
-        "scheduled": 8.3
+        "scheduled": 5.5
       },
-      "scheduled": 3
+      "scheduled": 2
     },
     "status": {
       "CT Bosque": "open",
@@ -28,7 +28,7 @@
       "TCD Dossau": "scheduled",
       "TCD Saboredo": "open",
       "TQ Baciver": "closed",
-      "TQ Costarj\u00e0s": "scheduled",
+      "TQ Costarj\u00e0s": "open",
       "TQ Fern\u00e1ndez Ochoa": "open",
       "TQ Pla de Beret": "open",
       "TQ Saumet": "closed",
@@ -37,7 +37,7 @@
       "TS Argulls": "open",
       "TS Cap del Port": "open",
       "TS Esquir\u00f3s": "open",
-      "TS Manaud": "open",
+      "TS Manaud": "closed",
       "TS Solei": "open",
       "TS Teso dera Mina": "open",
       "TSD Blanhiblar": "open",
@@ -60,11 +60,11 @@
   ],
   "name": "Baqueira Beret",
   "timestamp": {
-    "lifts": 1798101927992,
+    "lifts": 1798103750760,
     "opening": 1798100157269,
-    "trails": 1798101927992,
+    "trails": 1798103750760,
     "weather": 0,
-    "webcams": 1798101918443
+    "webcams": 1798103740346
   },
   "trails": {
     "list": [
@@ -565,13 +565,13 @@
         "grade": "azul",
         "level": "blue",
         "name": "Torn de Baciver",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
         "level": "blue",
         "name": "Torn de Baciver 2",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -743,7 +743,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Cresta de Bonaigua",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "verde",
@@ -861,10 +861,10 @@
       }
     ],
     "stats": {
-      "closed": 50,
+      "closed": 49,
       "hold": 0,
-      "open": 76,
-      "scheduled": 7
+      "open": 79,
+      "scheduled": 5
     }
   }
 }
