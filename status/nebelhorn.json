@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-23T10:15:54Z",
+  "fetchedAt": "2026-12-24T07:15:04Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 4,
       "hold": 0,
-      "open": 7,
+      "open": 3,
       "percentage": {
-        "closed": 0,
+        "closed": 57.1,
         "hold": 0,
-        "open": 100,
+        "open": 42.8,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "F\u00f6rderband Rodelpark": "open",
-      "Koblat": "open",
-      "Nebelhorn Gipfelbahn": "open",
+      "Koblat": "closed",
+      "Nebelhorn Gipfelbahn": "closed",
       "Nebelhornbahn I": "open",
-      "Nebelhornbahn II": "open",
+      "Nebelhornbahn II": "closed",
       "Seealp-Lift": "open",
-      "Sonngehren": "open"
+      "Sonngehren": "closed"
     }
   },
   "ll": [
@@ -31,38 +31,14 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798020041456,
-    "opening": 1798016427824,
-    "trails": 1798020041456,
+    "lifts": 1798095661178,
+    "opening": 1798095642090,
+    "trails": 1798095661178,
     "weather": 0,
-    "webcams": 1798020020202
+    "webcams": 1798095642090
   },
   "trails": {
     "list": [
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Nebelhorn-Gipfelskiweg",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Gipfelmulde",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Sonngehren",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Talabfahrt-Seealpe",
-        "status": "open"
-      },
       {
         "grade": "Piste Leicht",
         "level": "blue",
@@ -84,6 +60,18 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
+        "name": "Nebelhorn-Gipfelskiweg",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Gipfelmulde",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
         "name": "Lifttrasse",
         "status": "closed"
       },
@@ -91,6 +79,18 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Pfannenh\u00f6lzle",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Sonngehren",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Talabfahrt-Seealpe",
         "status": "closed"
       },
       {
@@ -113,9 +113,9 @@
       }
     ],
     "stats": {
-      "closed": 6,
+      "closed": 10,
       "hold": 0,
-      "open": 6,
+      "open": 2,
       "scheduled": 0
     }
   }

@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-22T06:15:51Z",
+  "fetchedAt": "2026-12-24T07:15:04Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "ifen",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 2,
       "hold": 0,
-      "open": 4,
+      "open": 2,
       "percentage": {
-        "closed": 0,
+        "closed": 50,
         "hold": 0,
-        "open": 100,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,8 +18,8 @@
     "status": {
       "Gaisb\u00fchllift": "open",
       "Ifen I": "open",
-      "Ifen II": "open",
-      "Olympiabahn": "open"
+      "Ifen II": "closed",
+      "Olympiabahn": "closed"
     }
   },
   "ll": [
@@ -28,30 +28,18 @@
   ],
   "name": "Ifen (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1797919246005,
-    "opening": 1797919225106,
-    "trails": 1797919246004,
+    "lifts": 1798095661178,
+    "opening": 1798095642088,
+    "trails": 1798095661178,
     "weather": 0,
-    "webcams": 1797918323920
+    "webcams": 1798095642088
   },
   "trails": {
     "list": [
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Hahnenk\u00f6pfle-Abfahrt (obere Sektion)",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
         "name": "Hahnenk\u00f6pfle-Abfahrt (untere Sektion)",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Sch\u00e4falp-Abfahrt (blau)",
         "status": "open"
       },
       {
@@ -77,9 +65,21 @@
         "status": "closed"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Hahnenk\u00f6pfle-Abfahrt (obere Sektion)",
+        "status": "closed"
+      },
+      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Kellerloch-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Sch\u00e4falp-Abfahrt (blau)",
         "status": "closed"
       },
       {
@@ -108,9 +108,9 @@
       }
     ],
     "stats": {
-      "closed": 7,
+      "closed": 9,
       "hold": 0,
-      "open": 5,
+      "open": 3,
       "scheduled": 0
     }
   }
