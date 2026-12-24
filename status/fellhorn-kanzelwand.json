@@ -1,34 +1,34 @@
 {
-  "fetchedAt": "2026-12-24T14:45:19Z",
+  "fetchedAt": "2026-12-24T15:45:39Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 10,
+      "closed": 2,
       "hold": 0,
-      "open": 3,
+      "open": 11,
       "percentage": {
-        "closed": 76.9,
+        "closed": 15.3,
         "hold": 0,
-        "open": 23,
+        "open": 84.6,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Fellhorn-Gipfelbahn": "closed",
+      "Fellhorn-Gipfelbahn": "open",
       "Fellhornbahn I": "closed",
-      "Fellhornbahn II": "closed",
+      "Fellhornbahn II": "open",
       "Ideallift": "open",
       "Kanzelwandbahn": "open",
       "Kesslerlift": "open",
-      "M\u00f6serbahn": "closed",
-      "Scheidtobel": "closed",
+      "M\u00f6serbahn": "open",
+      "Scheidtobel": "open",
       "Schwandlift": "closed",
-      "See-Eck Bahn": "closed",
-      "Swisscord": "closed",
-      "Zweil\u00e4nderbahn": "closed",
-      "Zwerenalpbahn": "closed"
+      "See-Eck Bahn": "open",
+      "Swisscord": "open",
+      "Zweil\u00e4nderbahn": "open",
+      "Zwerenalpbahn": "open"
     }
   },
   "ll": [
@@ -37,11 +37,11 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798122647637,
-    "opening": 1798119965016,
-    "trails": 1798122647637,
+    "lifts": 1798126241728,
+    "opening": 1798124418864,
+    "trails": 1798126241727,
     "weather": 0,
-    "webcams": 1798122627097
+    "webcams": 1798126221226
   },
   "trails": {
     "list": [
@@ -49,24 +49,54 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Faistenoy-Abfahrt",
-        "status": "closed"
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Familienabfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Familienabfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Heubichl-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "M\u00f6ser-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Obere Geren-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Walsergund-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Bierenwangpiste",
+        "status": "open"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Schlappold-Abfahrt",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Familienabfahrt",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Familienabfahrt",
         "status": "closed"
       },
       {
@@ -84,18 +114,6 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Heubichl-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "M\u00f6ser-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
         "name": "Damenabfahrt",
         "status": "closed"
       },
@@ -103,18 +121,6 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Katzenkopf-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Obere Geren-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Walsergund-Piste",
         "status": "closed"
       },
       {
@@ -160,10 +166,10 @@
         "status": "closed"
       },
       {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Bierenwangpiste",
-        "status": "closed"
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "2-L\u00e4nder-Piste",
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
@@ -190,12 +196,6 @@
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "2-L\u00e4nder-Piste",
-        "status": "closed"
-      },
-      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Buckelpiste Zweil\u00e4nderbahn",
@@ -213,9 +213,9 @@
       }
     ],
     "stats": {
-      "closed": 24,
+      "closed": 15,
       "hold": 0,
-      "open": 4,
+      "open": 13,
       "scheduled": 0
     }
   }

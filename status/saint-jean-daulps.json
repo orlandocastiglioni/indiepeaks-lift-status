@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-24T15:30:14Z",
+  "fetchedAt": "2026-12-24T15:45:39Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/saint-jean-daulps/",
   "id": "saint-jean-daulps",
   "lifts": {
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 5,
+      "open": 2,
       "percentage": {
         "closed": 60,
         "hold": 0,
-        "open": 33.3,
-        "scheduled": 6.6
+        "open": 13.3,
+        "scheduled": 26.6
       },
-      "scheduled": 1
+      "scheduled": 4
     },
     "status": {
       "Cabri": "closed",
@@ -27,10 +27,10 @@
       "Tk de la bray": "open",
       "Tk de la terchette": "open",
       "Tk du lac": "closed",
-      "Tk lanches": "open",
+      "Tk lanches": "scheduled",
       "Ts de graydon": "scheduled",
-      "Ts des tetes": "open",
-      "Ts du chargeau": "open"
+      "Ts des tetes": "scheduled",
+      "Ts du chargeau": "scheduled"
     }
   },
   "ll": [
@@ -39,11 +39,11 @@
   ],
   "name": "Saint-Jean d'Aulps (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798125376080,
+    "lifts": 1798126234987,
     "opening": 1798125359639,
-    "trails": 1798125376080,
+    "trails": 1798126234987,
     "weather": 0,
-    "webcams": 1798125359639
+    "webcams": 1798126221229
   },
   "trails": {
     "list": [
@@ -147,7 +147,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Graydon bleue",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -171,7 +171,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Graydon bis",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -183,13 +183,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Chargeau",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Graydon rouge",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -241,9 +241,9 @@
       }
     ],
     "stats": {
-      "closed": 21,
+      "closed": 25,
       "hold": 0,
-      "open": 11,
+      "open": 7,
       "scheduled": 0
     }
   }
