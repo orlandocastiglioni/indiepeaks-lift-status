@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-24T14:00:59Z",
+  "fetchedAt": "2026-12-24T14:45:19Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 8,
+      "closed": 10,
       "hold": 0,
-      "open": 5,
+      "open": 3,
       "percentage": {
-        "closed": 61.5,
+        "closed": 76.9,
         "hold": 0,
-        "open": 38.4,
+        "open": 23,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,14 +18,14 @@
     "status": {
       "Fellhorn-Gipfelbahn": "closed",
       "Fellhornbahn I": "closed",
-      "Fellhornbahn II": "open",
+      "Fellhornbahn II": "closed",
       "Ideallift": "open",
       "Kanzelwandbahn": "open",
       "Kesslerlift": "open",
       "M\u00f6serbahn": "closed",
       "Scheidtobel": "closed",
       "Schwandlift": "closed",
-      "See-Eck Bahn": "open",
+      "See-Eck Bahn": "closed",
       "Swisscord": "closed",
       "Zweil\u00e4nderbahn": "closed",
       "Zwerenalpbahn": "closed"
@@ -37,32 +37,14 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798119988598,
+    "lifts": 1798122647637,
     "opening": 1798119965016,
-    "trails": 1798119988598,
+    "trails": 1798122647637,
     "weather": 0,
-    "webcams": 1798119965016
+    "webcams": 1798122627097
   },
   "trails": {
     "list": [
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Familienabfahrt",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Familienabfahrt",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Stieralp-Piste",
-        "status": "open"
-      },
       {
         "grade": "Piste Mittel",
         "level": "black",
@@ -73,6 +55,24 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Schlappold-Abfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Familienabfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Familienabfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Stieralp-Piste",
         "status": "closed"
       },
       {
@@ -213,9 +213,9 @@
       }
     ],
     "stats": {
-      "closed": 21,
+      "closed": 24,
       "hold": 0,
-      "open": 7,
+      "open": 4,
       "scheduled": 0
     }
   }
