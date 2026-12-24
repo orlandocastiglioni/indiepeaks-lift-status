@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-24T08:30:59Z",
+  "fetchedAt": "2026-12-24T10:00:34Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 3,
       "hold": 0,
-      "open": 8,
+      "open": 10,
       "percentage": {
-        "closed": 30.7,
+        "closed": 23,
         "hold": 0,
-        "open": 61.5,
-        "scheduled": 7.6
+        "open": 76.9,
+        "scheduled": 0
       },
-      "scheduled": 1
+      "scheduled": 0
     },
     "status": {
       "Fellhorn-Gipfelbahn": "closed",
@@ -26,8 +26,8 @@
       "Scheidtobel": "open",
       "Schwandlift": "closed",
       "See-Eck Bahn": "open",
-      "Swisscord": "scheduled",
-      "Zweil\u00e4nderbahn": "closed",
+      "Swisscord": "open",
+      "Zweil\u00e4nderbahn": "open",
       "Zwerenalpbahn": "open"
     }
   },
@@ -37,11 +37,11 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798100180224,
-    "opening": 1798100157272,
-    "trails": 1798100180223,
+    "lifts": 1798105535483,
+    "opening": 1798104631281,
+    "trails": 1798105535483,
     "weather": 0,
-    "webcams": 1798100157272
+    "webcams": 1798105511962
   },
   "trails": {
     "list": [
@@ -166,6 +166,12 @@
         "status": "closed"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "2-L\u00e4nder-Piste",
+        "status": "open"
+      },
+      {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Zwerenalp-Piste",
@@ -190,12 +196,6 @@
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "2-L\u00e4nder-Piste",
-        "status": "closed"
-      },
-      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Buckelpiste Zweil\u00e4nderbahn",
@@ -213,9 +213,9 @@
       }
     ],
     "stats": {
-      "closed": 14,
+      "closed": 13,
       "hold": 0,
-      "open": 14,
+      "open": 15,
       "scheduled": 0
     }
   }
