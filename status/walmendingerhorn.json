@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T07:45:37Z",
+  "fetchedAt": "2026-12-25T08:00:27Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "walmendingerhorn",
   "lifts": {
@@ -30,11 +30,11 @@
   ],
   "name": "Walmendingerhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798183872059,
+    "lifts": 1798184764328,
     "opening": 1798181148374,
-    "trails": 1798183872058,
+    "trails": 1798184764327,
     "weather": 0,
-    "webcams": 1798183851826
+    "webcams": 1798184742865
   },
   "trails": {
     "list": [
@@ -75,12 +75,6 @@
         "status": "open"
       },
       {
-        "grade": "Route",
-        "level": "black",
-        "name": "Route L\u00fcchlemulde",
-        "status": "open"
-      },
-      {
         "name": "Moosliftpiste",
         "status": "open"
       },
@@ -97,6 +91,12 @@
         "level": "blue",
         "name": "Jedermannpiste",
         "status": "scheduled"
+      },
+      {
+        "grade": "Route",
+        "level": "black",
+        "name": "Route L\u00fcchlemulde",
+        "status": "closed"
       },
       {
         "name": "Skiweg Mais\u00e4ss-Moos",
@@ -126,9 +126,9 @@
       }
     ],
     "stats": {
-      "closed": 6,
+      "closed": 7,
       "hold": 0,
-      "open": 10,
+      "open": 9,
       "scheduled": 1
     }
   }

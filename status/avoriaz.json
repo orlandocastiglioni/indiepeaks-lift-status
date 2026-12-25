@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-24T17:30:07Z",
+  "fetchedAt": "2026-12-25T08:00:27Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 2.8,
+        "closed": 5.7,
         "hold": 0,
-        "open": 0,
-        "scheduled": 97.1
+        "open": 5.7,
+        "scheduled": 88.5
       },
-      "scheduled": 34
+      "scheduled": 31
     },
     "status": {
       "Td4 choucas": "scheduled",
@@ -38,13 +38,13 @@
       "Tk chavanette 1": "scheduled",
       "Tk chavanette 2": "scheduled",
       "Tk des trashers": "scheduled",
-      "Tk dromonts 1": "scheduled",
-      "Tk dromonts 2": "scheduled",
+      "Tk dromonts 1": "closed",
+      "Tk dromonts 2": "open",
       "Tk ecoles 1": "scheduled",
       "Tk ecoles 2": "scheduled",
       "Tk prodains": "closed",
       "Tlc ardent": "scheduled",
-      "Tlc super": "scheduled",
+      "Tlc super": "open",
       "Tph prodains 3s": "scheduled",
       "Ts3 cubore montriond": "scheduled",
       "Ts3 cubore morzine": "scheduled",
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798132541135,
-    "opening": 1798132527139,
-    "trails": 1798132541135,
+    "lifts": 1798184757027,
+    "opening": 1798182009574,
+    "trails": 1798184757027,
     "weather": 0,
-    "webcams": 1798132527139
+    "webcams": 1798184742859
   },
   "trails": {
     "list": [
@@ -293,19 +293,19 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Tetras",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Zore",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Plan des bolles",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Snowpark lil stash",
@@ -315,13 +315,13 @@
         "grade": "verte",
         "level": "green",
         "name": "Champ ski plateau",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Dromonts",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -333,13 +333,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Boulevard skieurs",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Melezes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Snowpark chapelle",
@@ -457,8 +457,8 @@
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 0,
-      "scheduled": 58
+      "open": 7,
+      "scheduled": 51
     }
   }
 }

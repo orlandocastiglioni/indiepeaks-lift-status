@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-25T07:45:37Z",
+  "fetchedAt": "2026-12-25T08:00:27Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 1,
       "hold": 0,
-      "open": 1,
+      "open": 4,
       "percentage": {
-        "closed": 15.3,
+        "closed": 7.6,
         "hold": 0,
-        "open": 7.6,
-        "scheduled": 76.9
+        "open": 30.7,
+        "scheduled": 61.5
       },
-      "scheduled": 10
+      "scheduled": 8
     },
     "status": {
       "Fellhorn-Gipfelbahn": "scheduled",
-      "Fellhornbahn I": "closed",
+      "Fellhornbahn I": "open",
       "Fellhornbahn II": "scheduled",
       "Ideallift": "open",
-      "Kanzelwandbahn": "scheduled",
+      "Kanzelwandbahn": "open",
       "Kesslerlift": "scheduled",
       "M\u00f6serbahn": "scheduled",
       "Scheidtobel": "scheduled",
@@ -28,7 +28,7 @@
       "See-Eck Bahn": "scheduled",
       "Swisscord": "scheduled",
       "Zweil\u00e4nderbahn": "scheduled",
-      "Zwerenalpbahn": "scheduled"
+      "Zwerenalpbahn": "open"
     }
   },
   "ll": [
@@ -37,36 +37,42 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798183872059,
+    "lifts": 1798184764328,
     "opening": 1798182009576,
-    "trails": 1798183872058,
+    "trails": 1798184764327,
     "weather": 0,
-    "webcams": 1798183851821
+    "webcams": 1798184742861
   },
   "trails": {
     "list": [
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Faistenoy-Abfahrt",
-        "status": "scheduled"
+        "name": "Schlappold-Abfahrt",
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Familienabfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Familienabfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Stieralp-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Faistenoy-Abfahrt",
         "status": "scheduled"
       },
       {
@@ -110,12 +116,6 @@
         "level": "blue",
         "name": "Bierenwangpiste",
         "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Schlappold-Abfahrt",
-        "status": "closed"
       },
       {
         "grade": "Piste Schwer",
@@ -168,6 +168,24 @@
       {
         "grade": "Piste Leicht",
         "level": "blue",
+        "name": "Zwerenalp-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Kanzelwand Talabfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Kessler-Hang",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
         "name": "Ideallift-Abfahrt",
         "status": "open"
       },
@@ -175,24 +193,6 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "2-L\u00e4nder-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Zwerenalp-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Kanzelwand Talabfahrt",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Kessler-Hang",
         "status": "scheduled"
       },
       {
@@ -213,10 +213,10 @@
       }
     ],
     "stats": {
-      "closed": 12,
+      "closed": 11,
       "hold": 0,
-      "open": 1,
-      "scheduled": 15
+      "open": 8,
+      "scheduled": 9
     }
   }
 }
