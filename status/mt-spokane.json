@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-21T18:30:51Z",
+  "fetchedAt": "2026-12-25T14:00:57Z",
   "href": "https://www.mtspokane.com/trail-maps",
   "id": "mt-spokane",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 1,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
+        "closed": 12.5,
         "hold": 0,
         "open": 0,
-        "scheduled": 75
+        "scheduled": 87.5
       },
-      "scheduled": 6
+      "scheduled": 7
     },
     "status": {
       "Beginner's Luck, Chair 5": "scheduled",
       "Half Hitch Handle Tow": "scheduled",
       "Hidden Treasure, Chair 4": "scheduled",
-      "Illuminator, Chair 2": "scheduled",
-      "Northwood, Chair 6": "closed",
+      "Illuminator, Chair 2": "closed",
+      "Northwood, Chair 6": "scheduled",
       "Parkway Express, Chair 3": "scheduled",
       "Sunkid Conveyor": "scheduled",
-      "Vista Cruiser, Chair 1": "closed"
+      "Vista Cruiser, Chair 1": "scheduled"
     }
   },
   "ll": [
@@ -32,17 +32,17 @@
   ],
   "name": "Mt Spokane",
   "timestamp": {
-    "lifts": 1797876954787,
-    "opening": 1797876940573,
-    "trails": 1797876954787,
-    "weather": 1797876948340,
-    "webcams": 1797876940573
+    "lifts": 1798206348695,
+    "opening": 1798205443836,
+    "trails": 1798206348695,
+    "weather": 1798204560262,
+    "webcams": 1798206334585
   },
   "trails": {
     "list": {
-      "Al's Alley": "closed",
+      "Al's Alley": "open",
       "Allison's Way": "open",
-      "B-29": "closed",
+      "B-29": "open",
       "Bail Out": "open",
       "Big 200": "open",
       "Big Timber": "closed",
@@ -52,39 +52,39 @@
       "Crash & Burn": "open",
       "Cub Crossing": "closed",
       "Ego Flats": "open",
-      "Elbow": "closed",
+      "Elbow": "open",
       "Exterminator": "closed",
       "Gary's Glory": "closed",
       "Gates Park": "open",
-      "Gold Cross": "closed",
+      "Gold Cross": "open",
       "Half Hitch": "open",
-      "High Five": "closed",
-      "Hourglass": "closed",
+      "High Five": "open",
+      "Hourglass": "open",
       "Jim\u2019s Gem": "closed",
       "Johnson's Run": "open",
-      "Jump Hill": "closed",
+      "Jump Hill": "open",
       "Kevin's Cut": "open",
       "Lamonga Pass": "open",
       "Lost 200\u2013Lower": "open",
       "Lost 200\u2013Upper": "open",
-      "Lost Woods": "closed",
-      "Lower Siesta": "closed",
+      "Lost Woods": "open",
+      "Lower Siesta": "open",
       "Lu's Lane": "closed",
-      "Meadows": "closed",
+      "Meadows": "open",
       "Nastar-Lower": "open",
       "Nastar-Upper": "open",
       "New Bowl": "open",
-      "No Alibi": "closed",
+      "No Alibi": "open",
       "Northwest Passage": "open",
       "Old Northwest": "open",
       "Pinball": "closed",
       "Pond Run": "open",
-      "Powder Shoot": "closed",
+      "Powder Shoot": "open",
       "Qualchan's Leap-Lower": "closed",
       "Qualchan's Leap-Upper": "open",
       "Ridge Run": "open",
       "Rockslide": "open",
-      "Roller Coaster": "closed",
+      "Roller Coaster": "open",
       "Rulon": "open",
       "Sasquatch Crossing": "open",
       "Secret Squirrel": "closed",
@@ -92,30 +92,30 @@
       "Skid Road": "closed",
       "Skookum": "open",
       "Slingshot": "closed",
-      "Smuggler's Notch": "closed",
-      "South Meadows": "closed",
+      "Smuggler's Notch": "open",
+      "South Meadows": "open",
       "Swede's Folly": "open",
-      "Teakettle": "closed",
+      "Teakettle": "open",
       "Trail to Vista Cruiser": "open",
       "Two Face": "open",
       "Upper NW Passage": "open",
-      "Upper Siesta": "closed",
+      "Upper Siesta": "open",
       "Yellowbrick Road": "closed",
       "Yeti Crossing": "closed"
     },
     "stats": {
-      "closed": 32,
+      "closed": 15,
       "hold": 0,
-      "open": 30,
+      "open": 47,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-12-21",
+    "conditions": "Patchy Freezing Fog",
+    "date": "2026-12-25",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basenone",
+      "icon-mist icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=47.921261&lon=-117.096107",
@@ -124,8 +124,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 26
+      "max": 27
     },
-    "text": "Partly sunny. High near 26, with temperatures falling to around 19 in the afternoon. West wind 7 to 20 mph, with gusts as high as 37 mph. New snow accumulation of less than half an inch possible."
+    "text": "Patchy freezing fog. Mostly cloudy, with a low around 27. Southwest wind around 9 mph."
   }
 }
