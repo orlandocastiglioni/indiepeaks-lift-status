@@ -1,21 +1,32 @@
 {
-  "fetchedAt": "2026-12-25T12:15:57Z",
+  "fetchedAt": "2026-12-25T12:45:32Z",
   "href": "https://www.mountwashington.ca/the-mountain/snow-report/",
   "id": "mt-washington-bc",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 0,
+      "open": 9,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 10,
+        "hold": 0,
+        "open": 90,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Boomerang Quad": "closed",
+      "Eagle Quad": "open",
+      "Hawk 6 Pack": "open",
+      "Lower Carpet": "open",
+      "Mid Carpet": "open",
+      "Sunrise Quad": "open",
+      "Training Carpet": "open",
+      "Tube Carpet": "open",
+      "Upper Carpet": "open",
+      "Whiskey Jack": "open"
+    }
   },
   "ll": [
     -125.29861,
@@ -23,11 +34,11 @@
   ],
   "name": "Mt. Washington Alpine Resort",
   "timestamp": {
-    "lifts": 1798200070227,
-    "opening": 1798197334738,
-    "trails": 1798200070227,
+    "lifts": 1798201829903,
+    "opening": 1798200969156,
+    "trails": 1798201829902,
     "weather": 0,
-    "webcams": 1798200047431
+    "webcams": 1798201809511
   },
   "trails": {
     "list": [
