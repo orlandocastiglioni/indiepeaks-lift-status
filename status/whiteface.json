@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-25T09:31:02Z",
+  "fetchedAt": "2026-12-25T11:45:31Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
-      "closed": 12,
-      "hold": 0,
+      "closed": 6,
+      "hold": 6,
       "open": 0,
       "percentage": {
-        "closed": 100,
-        "hold": 0,
+        "closed": 50,
+        "hold": 50,
         "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Cloudsplitter Gondola": "closed",
+      "Cloudsplitter Gondola": "hold",
       "Cloudsplitter Gondola Ride | Winter": "closed",
-      "Coyote Carpet": "closed",
+      "Coyote Carpet": "hold",
       "Cub Carpet": "closed",
-      "Face Lift": "closed",
-      "Falcon Flyer": "closed",
+      "Face Lift": "hold",
+      "Falcon Flyer": "hold",
       "Freeway": "closed",
       "Little Whiteface": "closed",
       "Lookout Mountain": "closed",
-      "Summit Quad": "closed",
-      "The Notch": "closed",
+      "Summit Quad": "hold",
+      "The Notch": "hold",
       "Warhorse": "closed"
     }
   },
@@ -36,18 +36,18 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1798190432504,
-    "opening": 1798189256767,
-    "trails": 1798190432504,
-    "weather": 1798189263643,
-    "webcams": 1798190137713
+    "lifts": 1798198558327,
+    "opening": 1798197334740,
+    "trails": 1798198558327,
+    "weather": 1798197341837,
+    "webcams": 1798198255689
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Boreen",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -57,7 +57,7 @@
       {
         "level": "blue",
         "name": "Broadway",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -77,7 +77,7 @@
       {
         "level": "green",
         "name": "Easy Street",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -97,7 +97,7 @@
       {
         "level": "blue",
         "name": "Lower Valley",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -147,7 +147,7 @@
       {
         "level": "green",
         "name": "Fox",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -182,7 +182,7 @@
       {
         "level": "green",
         "name": "Bobcat",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -197,7 +197,7 @@
       {
         "level": "green",
         "name": "Loon",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -212,12 +212,12 @@
       {
         "level": "green",
         "name": "Otter",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Porcupine Pass",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -262,7 +262,7 @@
       {
         "level": "blue",
         "name": "Excelsior",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -287,7 +287,7 @@
       {
         "level": "blue",
         "name": "Lower Northway",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -322,7 +322,7 @@
       {
         "level": "blue",
         "name": "Summit Express",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -442,17 +442,17 @@
       {
         "level": "blue",
         "name": "Paron\u2019s Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Riva Ridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "The Follies",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -546,17 +546,17 @@
       }
     ],
     "stats": {
-      "closed": 100,
+      "closed": 85,
       "hold": 0,
-      "open": 0,
+      "open": 15,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Light Snow",
+    "conditions": "Light Snow Likely then Areas Of Blowing Snow",
     "date": "2026-12-25",
     "icon": [
-      "basecloud",
+      "windysnowcloud",
       "icon-snowy"
     ],
     "notice": {
@@ -568,6 +568,6 @@
     "temperature": {
       "max": 28
     },
-    "text": "Snow. Cloudy, with a low around 28. West wind around 8 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible."
+    "text": "Snow likely before 7am, then a chance of snow showers between 7am and 1pm, then areas of blowing snow and a chance of snow showers. Mostly cloudy, with a high near 28. Southwest wind 8 to 17 mph, with gusts as high as 44 mph. Chance of precipitation is 60%. New snow accumulation of 3 to 5 inches possible."
   }
 }
