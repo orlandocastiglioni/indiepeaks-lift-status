@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-25T08:00:27Z",
+  "fetchedAt": "2026-12-25T08:15:42Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 0,
-      "open": 2,
+      "open": 7,
       "percentage": {
         "closed": 5.7,
         "hold": 0,
-        "open": 5.7,
-        "scheduled": 88.5
+        "open": 20,
+        "scheduled": 74.2
       },
-      "scheduled": 31
+      "scheduled": 26
     },
     "status": {
       "Td4 choucas": "scheduled",
       "Td4 lindarets": "scheduled",
       "Td4 mossettes": "scheduled",
-      "Td4 zore": "scheduled",
+      "Td4 zore": "open",
       "Td6 brochaux": "scheduled",
       "Td6 cases": "scheduled",
       "Td6 chaux fleurie": "scheduled",
@@ -27,7 +27,7 @@
       "Td6 grandes combes": "scheduled",
       "Td6 lac-intrets": "scheduled",
       "Td6 lechere": "scheduled",
-      "Td6 proclou": "scheduled",
+      "Td6 proclou": "open",
       "Td6 prolays": "scheduled",
       "Td6 seraussaix": "scheduled",
       "Tk arare 2": "scheduled",
@@ -43,13 +43,13 @@
       "Tk ecoles 1": "scheduled",
       "Tk ecoles 2": "scheduled",
       "Tk prodains": "closed",
-      "Tlc ardent": "scheduled",
+      "Tlc ardent": "open",
       "Tlc super": "open",
       "Tph prodains 3s": "scheduled",
       "Ts3 cubore montriond": "scheduled",
       "Ts3 cubore morzine": "scheduled",
-      "Ts3 plateau": "scheduled",
-      "Ts6 tour": "scheduled",
+      "Ts3 plateau": "open",
+      "Ts6 tour": "open",
       "Tsd stade": "scheduled"
     }
   },
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798184757027,
-    "opening": 1798182009574,
-    "trails": 1798184757027,
+    "lifts": 1798185648224,
+    "opening": 1798185633823,
+    "trails": 1798185648223,
     "weather": 0,
-    "webcams": 1798184742859
+    "webcams": 1798185633823
   },
   "trails": {
     "list": [
@@ -71,7 +71,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Aller chavanette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -101,7 +101,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Retour chavanette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -137,13 +137,13 @@
         "grade": "verte",
         "level": "green",
         "name": "Lecherette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Abricotine",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -155,7 +155,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Cascade",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -167,7 +167,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Covagnes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -179,7 +179,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La crete",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -191,13 +191,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Sapinette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Stade francois dides",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -269,7 +269,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Proclou",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -281,13 +281,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le q'mont",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les gernes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -327,7 +327,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Trashers",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -361,7 +361,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le crot",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -447,7 +447,7 @@
       },
       {
         "name": "Rando jordieres",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Rando montee de la becque",
@@ -457,8 +457,8 @@
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 7,
-      "scheduled": 51
+      "open": 22,
+      "scheduled": 36
     }
   }
 }

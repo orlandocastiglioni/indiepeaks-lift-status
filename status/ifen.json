@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T07:45:37Z",
+  "fetchedAt": "2026-12-25T08:15:42Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "ifen",
   "lifts": {
@@ -28,14 +28,20 @@
   ],
   "name": "Ifen (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798183872059,
-    "opening": 1798182009577,
-    "trails": 1798183872058,
+    "lifts": 1798185654383,
+    "opening": 1798185633827,
+    "trails": 1798185654383,
     "weather": 0,
-    "webcams": 1798183851822
+    "webcams": 1798185633827
   },
   "trails": {
     "list": [
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Ifen-Abfahrt",
+        "status": "open"
+      },
       {
         "grade": "Piste Mittel",
         "level": "black",
@@ -67,8 +73,8 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Ifen-Abfahrt",
-        "status": "closed"
+        "name": "Ifenh\u00fctte-Abfahrt",
+        "status": "open"
       },
       {
         "grade": "Piste Schwer",
@@ -99,18 +105,12 @@
         "level": "black",
         "name": "Sch\u00e4falp-Abfahrt (rot)",
         "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Ifenh\u00fctte-Abfahrt",
-        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 7,
+      "closed": 5,
       "hold": 0,
-      "open": 5,
+      "open": 7,
       "scheduled": 0
     }
   }

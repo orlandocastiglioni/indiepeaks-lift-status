@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-25T08:00:27Z",
+  "fetchedAt": "2026-12-25T08:15:42Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 1,
+      "open": 2,
       "percentage": {
-        "closed": 0,
+        "closed": 14.2,
         "hold": 0,
-        "open": 14.2,
-        "scheduled": 85.7
+        "open": 28.5,
+        "scheduled": 57.1
       },
-      "scheduled": 6
+      "scheduled": 4
     },
     "status": {
       "F\u00f6rderband Rodelpark": "scheduled",
@@ -21,8 +21,8 @@
       "Nebelhorn Gipfelbahn": "scheduled",
       "Nebelhornbahn I": "open",
       "Nebelhornbahn II": "scheduled",
-      "Seealp-Lift": "scheduled",
-      "Sonngehren": "scheduled"
+      "Seealp-Lift": "open",
+      "Sonngehren": "closed"
     }
   },
   "ll": [
@@ -31,36 +31,42 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798184764328,
-    "opening": 1798182009579,
-    "trails": 1798184764327,
+    "lifts": 1798185654383,
+    "opening": 1798185633829,
+    "trails": 1798185654383,
     "weather": 0,
-    "webcams": 1798184742863
+    "webcams": 1798185633829
   },
   "trails": {
     "list": [
       {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Gipfelmulde",
-        "status": "scheduled"
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Sonngehren",
+        "status": "open"
       },
       {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Talabfahrt-Seealpe",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Seealp-Wintersportgel\u00e4nde",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Route",
         "level": "black",
         "name": "Talabfahrt Oberstdorf Skiroute",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Gipfelmulde",
         "status": "scheduled"
       },
       {
@@ -88,12 +94,6 @@
         "status": "closed"
       },
       {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Sonngehren",
-        "status": "closed"
-      },
-      {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Talabfahrt Oberstdorf",
@@ -113,10 +113,10 @@
       }
     ],
     "stats": {
-      "closed": 8,
+      "closed": 7,
       "hold": 0,
-      "open": 0,
-      "scheduled": 4
+      "open": 4,
+      "scheduled": 1
     }
   }
 }
