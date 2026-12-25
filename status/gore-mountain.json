@@ -1,34 +1,34 @@
 {
-  "fetchedAt": "2026-12-23T20:30:57Z",
+  "fetchedAt": "2026-12-25T13:00:39Z",
   "href": "https://goremountain.com/the-mountain/conditions/",
   "id": "gore-mountain",
   "lifts": {
     "stats": {
-      "closed": 15,
+      "closed": 10,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "percentage": {
-        "closed": 100,
+        "closed": 66.6,
         "hold": 0,
-        "open": 0,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Adirondack Express II": "closed",
+      "Adirondack Express II": "open",
       "Bear Cub Quad": "closed",
       "Burnt Ridge Quad": "closed",
       "Greenway Conveyor": "closed",
       "High Peaks Quad": "closed",
       "Hudson Chair": "closed",
-      "J-Bar": "closed",
-      "North Quad": "closed",
-      "Northwoods Gondola": "closed",
+      "J-Bar": "open",
+      "North Quad": "open",
+      "Northwoods Gondola": "open",
       "Straight Brook Quad": "closed",
       "Sunway Chair": "closed",
       "The Snow Train": "closed",
-      "Topridge Quad": "closed",
+      "Topridge Quad": "open",
       "Uphill at The Ski Bowl": "closed",
       "Village Chair": "closed"
     }
@@ -39,18 +39,18 @@
   ],
   "name": "Gore Mountain",
   "timestamp": {
-    "lifts": 1798057099775,
-    "opening": 1798054234110,
-    "trails": 1798057099775,
-    "weather": 1798053330112,
-    "webcams": 1798056937057
+    "lifts": 1798202896561,
+    "opening": 1798200969148,
+    "trails": 1798202896561,
+    "weather": 1798200975154,
+    "webcams": 1798202740884
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Starting Gate",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -65,7 +65,7 @@
       {
         "level": "green",
         "name": "Ruby Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -135,7 +135,7 @@
       {
         "level": "blue",
         "name": "Showcase",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -220,7 +220,7 @@
       {
         "level": "blue",
         "name": "Sleeping Bear",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -365,7 +365,7 @@
       {
         "level": "black",
         "name": "Topridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -629,18 +629,18 @@
       }
     ],
     "stats": {
-      "closed": 116,
+      "closed": 111,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Chance Light Rain",
-    "date": "2026-12-23",
+    "conditions": "Chance Snow Showers then Partly Sunny",
+    "date": "2026-12-25",
     "icon": [
-      "basecloud",
-      "icon-rainy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.672653&lon=-74.007172",
@@ -649,8 +649,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 46
+      "max": 28
     },
-    "text": "A chance of rain after 4pm. Mostly cloudy, with a high near 46. South wind around 8 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
+    "text": "A chance of snow showers before 8am. Partly sunny, with a high near 28. West wind 9 to 16 mph, with gusts as high as 38 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible."
   }
 }
