@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T19:15:14Z",
+  "fetchedAt": "2026-12-25T13:30:32Z",
   "href": "https://bogusbasin.org/your-mountain/trails-grooming/",
   "id": "bogusbasin",
   "lifts": {
@@ -34,11 +34,11 @@
   ],
   "name": "Bogus Basin",
   "timestamp": {
-    "lifts": 1798052443417,
-    "opening": 1798049747979,
-    "trails": 1798052443417,
-    "weather": 1798050655819,
-    "webcams": 1798052431795
+    "lifts": 1798204565556,
+    "opening": 1798200957640,
+    "trails": 1798204565555,
+    "weather": 1798204560182,
+    "webcams": 1798204552683
   },
   "trails": {
     "list": [
@@ -60,7 +60,7 @@
       {
         "level": "blue",
         "name": "Lower Ridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -509,18 +509,18 @@
       }
     ],
     "stats": {
-      "closed": 67,
+      "closed": 66,
       "hold": 0,
-      "open": 26,
+      "open": 27,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-12-23",
+    "conditions": "Widespread Snow Showers",
+    "date": "2026-12-25",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.764&lon=-116.104",
@@ -529,8 +529,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 20
+      "max": 25
     },
-    "text": "Partly sunny, with a high near 20. Wind chill values as low as -3. West northwest wind 2 to 8 mph."
+    "text": "Widespread snow showers before 3pm, then patchy fog and scattered snow showers. Partly sunny. High near 25, with temperatures falling to around 21 in the afternoon. West wind 5 to 12 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible."
   }
 }
