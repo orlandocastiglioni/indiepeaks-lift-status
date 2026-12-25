@@ -1,21 +1,26 @@
 {
-  "fetchedAt": "2026-08-11T00:57:18Z",
+  "fetchedAt": "2026-12-25T04:00:22Z",
   "href": "https://qkamura.or.jp/iwate/ski/",
   "id": "amihari-onsen",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 0,
+        "hold": 0,
+        "open": 100,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "\u7b2c\uff11\u30da\u30a2\u30ea\u30d5\u30c8\uff21": "open",
+      "\u7b2c\uff11\u30da\u30a2\u30ea\u30d5\u30c8\uff22": "open",
+      "\u7b2c\uff12\u30da\u30a2\u30ea\u30d5\u30c8": "open",
+      "\u7b2c\uff13\u30da\u30a2\u30ea\u30d5\u30c8": "open"
+    }
   },
   "ll": [
     140.9363,
@@ -23,18 +28,60 @@
   ],
   "name": "Amihari Onsen Ski Resort",
   "timestamp": {
-    "lifts": 1786409715429,
-    "opening": 1786409703218,
-    "trails": 1786409754224,
+    "lifts": 1798170327074,
+    "opening": 1798169437428,
+    "trails": 1798170327074,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1798170318033
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "\uff2b\uff08\u30ab\u30e9\u30de\u30c4\u30b9\u30ed\u30fc\u30d7\uff09",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\uff26\uff32\uff08\u53cc\u5b50\u6797\u9593\u30b3\u30fc\u30b9\uff09",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\uff33\uff33\uff08\u767d\u6a3a\u30b9\u30ed\u30fc\u30d7\uff09",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\uff34\uff08\u30c8\u30c9\u30de\u30c4\u30b9\u30ed\u30fc\u30d7\uff09",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\uff26\uff2b\uff08\u53cc\u5b50\u6ed1\u964d\u30b3\u30fc\u30b9\uff09",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "\uff2d\uff11\uff08\u30df\u30ba\u30ca\u30e9\u30b9\u30ed\u30fc\u30d7\u4e0a\u90e8\uff09",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "\uff2d\uff12\uff08\u30df\u30ba\u30ca\u30e9\u30b9\u30ed\u30fc\u30d7\u4e0b\u90e8\uff09",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "\uff33\uff2c\uff08\u30b9\u30e9\u30ed\u30fc\u30e0\u30d0\u30fc\u30f3\uff09",
+        "status": "open"
+      }
+    ],
+    "reportedAt": "2026-03-28T22:00:00.000Z",
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 8,
       "scheduled": 0
     }
   }
