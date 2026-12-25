@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-25T00:15:37Z",
+  "fetchedAt": "2026-12-25T13:45:29Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 6,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 53.8,
+        "closed": 46.1,
         "hold": 0,
         "open": 0,
-        "scheduled": 46.1
+        "scheduled": 53.8
       },
-      "scheduled": 6
+      "scheduled": 7
     },
     "status": {
       "Blue Ridge Express": "scheduled",
       "Competition": "closed",
-      "Conquest": "closed",
+      "Conquest": "scheduled",
       "Coyote": "scheduled",
       "Discovery": "closed",
       "Easy Rider": "closed",
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1798156831931,
-    "opening": 1798156823776,
-    "trails": 1798156831931,
-    "weather": 1798151465690,
-    "webcams": 1798156823776
+    "lifts": 1798205451766,
+    "opening": 1798205443836,
+    "trails": 1798205451766,
+    "weather": 1798198263595,
+    "webcams": 1798205443836
   },
   "trails": {
     "list": [
@@ -83,7 +83,7 @@
       {
         "level": "blue",
         "name": "Conquest",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -297,18 +297,18 @@
       }
     ],
     "stats": {
-      "closed": 41,
+      "closed": 40,
       "hold": 0,
-      "open": 9,
+      "open": 10,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-24",
+    "conditions": "Partly Cloudy",
+    "date": "2026-12-25",
     "icon": [
       "icon-cloud",
-      "icon-sunny"
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -317,8 +317,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 50
+      "max": 37
     },
-    "text": "Mostly cloudy, with a high near 50. Southwest wind around 5 mph."
+    "text": "Partly cloudy, with a low around 37. Wind chill values as low as 29. Southwest wind 10 to 15 mph, with gusts as high as 20 mph."
   }
 }

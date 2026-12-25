@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-24T13:46:00Z",
+  "fetchedAt": "2026-12-25T13:45:29Z",
   "href": "https://www.boltonvalley.com/winter/trail-maps-snow-reports/snow-reports/",
   "id": "bolton-valley",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 66.6,
         "hold": 0,
-        "open": 0,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Mid Mountain": "closed",
-      "Mighty Mite": "closed",
+      "Mid Mountain": "open",
+      "Mighty Mite": "open",
       "Snowflake": "closed",
       "Timberline": "closed",
       "Vista": "closed",
@@ -30,11 +30,11 @@
   ],
   "name": "Bolton Valley",
   "timestamp": {
-    "lifts": 1798119051768,
-    "opening": 1798116331773,
-    "trails": 1798119051775,
-    "weather": 1798114518236,
-    "webcams": 1798119044343
+    "lifts": 1798205450364,
+    "opening": 1798205443832,
+    "trails": 1798205450367,
+    "weather": 1798200961667,
+    "webcams": 1798205443832
   },
   "trails": {
     "list": [
@@ -101,7 +101,7 @@
       {
         "level": "green",
         "name": "Mighty Mite",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -166,7 +166,7 @@
       {
         "level": "blue",
         "name": "Beech Seal",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -395,18 +395,18 @@
       }
     ],
     "stats": {
-      "closed": 71,
+      "closed": 69,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Rain",
-    "date": "2026-12-24",
+    "conditions": "Light Snow then Chance Snow Showers",
+    "date": "2026-12-25",
     "icon": [
       "basecloud",
-      "icon-rainy"
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.421673&lon=-72.84948",
@@ -415,8 +415,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 50
+      "max": 27
     },
-    "text": "Rain. Cloudy, with a high near 50. South wind 17 to 28 mph, with gusts as high as 55 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible."
+    "text": "Snow before 10am, then a chance of snow showers. Mostly cloudy, with a high near 27. West wind 9 to 23 mph, with gusts as high as 41 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible."
   }
 }
