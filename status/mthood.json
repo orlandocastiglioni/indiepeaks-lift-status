@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-25T18:15:44Z",
+  "fetchedAt": "2026-12-25T20:45:22Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 5,
+      "open": 6,
       "percentage": {
         "closed": 27.2,
         "hold": 0,
-        "open": 45.4,
-        "scheduled": 27.2
+        "open": 54.5,
+        "scheduled": 18.1
       },
-      "scheduled": 3
+      "scheduled": 2
     },
     "status": {
       "Ballroom Carpet": "open",
@@ -22,7 +22,7 @@
       "Daisy": "scheduled",
       "Easy Rider": "open",
       "Heather": "closed",
-      "Hood River Express": "scheduled",
+      "Hood River Express": "open",
       "Mt. Hood Express": "open",
       "Shooting Star Express": "open",
       "Stadium Express": "scheduled",
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798221644940,
-    "opening": 1798221638961,
-    "trails": 1798221646623,
-    "weather": 1798220764859,
-    "webcams": 1798221638962
+    "lifts": 1798230624188,
+    "opening": 1798230617501,
+    "trails": 1798230625313,
+    "weather": 1798228833251,
+    "webcams": 1798230617501
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Chance Light Snow then Partly Sunny",
+    "conditions": "Slight Chance Snow Showers",
     "date": "2026-12-25",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 32
     },
-    "text": "A chance of snow before noon. Partly sunny. High near 32, with temperatures falling to around 28 in the afternoon. Southeast wind 0 to 6 mph, with gusts as high as 20 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible."
+    "text": "A slight chance of snow showers before 1pm. Partly sunny. High near 32, with temperatures falling to around 28 in the afternoon. Southwest wind 0 to 5 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible."
   }
 }

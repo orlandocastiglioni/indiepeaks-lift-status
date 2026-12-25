@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-25T16:45:22Z",
+  "fetchedAt": "2026-12-25T20:45:22Z",
   "href": "https://goremountain.com/the-mountain/conditions/",
   "id": "gore-mountain",
   "lifts": {
     "stats": {
-      "closed": 11,
-      "hold": 2,
-      "open": 2,
+      "closed": 10,
+      "hold": 1,
+      "open": 4,
       "percentage": {
-        "closed": 73.3,
-        "hold": 13.3,
-        "open": 13.3,
+        "closed": 66.6,
+        "hold": 6.6,
+        "open": 26.6,
         "scheduled": 0
       },
       "scheduled": 0
@@ -23,12 +23,12 @@
       "High Peaks Quad": "closed",
       "Hudson Chair": "closed",
       "J-Bar": "open",
-      "North Quad": "hold",
-      "Northwoods Gondola": "hold",
+      "North Quad": "open",
+      "Northwoods Gondola": "open",
       "Straight Brook Quad": "closed",
       "Sunway Chair": "closed",
       "The Snow Train": "closed",
-      "Topridge Quad": "closed",
+      "Topridge Quad": "hold",
       "Uphill at The Ski Bowl": "closed",
       "Village Chair": "closed"
     }
@@ -39,11 +39,11 @@
   ],
   "name": "Gore Mountain",
   "timestamp": {
-    "lifts": 1798216418325,
-    "opening": 1798214421771,
-    "trails": 1798216418325,
-    "weather": 1798216259392,
-    "webcams": 1798216253576
+    "lifts": 1798230783413,
+    "opening": 1798230617498,
+    "trails": 1798230783413,
+    "weather": 1798224359707,
+    "webcams": 1798230617498
   },
   "trails": {
     "list": [
@@ -125,12 +125,12 @@
       {
         "level": "blue",
         "name": "Upper Sleighride",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "The Arena",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -225,7 +225,7 @@
       {
         "level": "blue",
         "name": "Tahawus",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -365,7 +365,7 @@
       {
         "level": "black",
         "name": "Topridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -629,18 +629,18 @@
       }
     ],
     "stats": {
-      "closed": 112,
+      "closed": 108,
       "hold": 0,
-      "open": 4,
+      "open": 8,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
+    "conditions": "Slight Chance Snow Showers",
     "date": "2026-12-25",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.672653&lon=-74.007172",
@@ -649,8 +649,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 28
+      "max": 29
     },
-    "text": "Partly sunny, with a high near 28. West wind 12 to 16 mph, with gusts as high as 38 mph. New snow accumulation of less than half an inch possible."
+    "text": "A slight chance of snow showers after 5pm. Partly sunny, with a high near 29. West wind around 18 mph, with gusts as high as 38 mph. Chance of precipitation is 20%. Little or no snow accumulation expected."
   }
 }
