@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-25T22:45:25Z",
+  "fetchedAt": "2026-12-25T23:45:48Z",
   "href": "https://www.orcieres.com/en/live/resort-openings/",
   "id": "orcieres-merlette-1850",
   "lifts": {
-    "reportedAt": "2026-12-25T14:00:00.000Z",
+    "reportedAt": "2026-12-25T17:00:00.000Z",
     "stats": {
-      "closed": 24,
+      "closed": 29,
       "hold": 0,
       "open": 0,
       "percentage": {
@@ -17,13 +17,18 @@
       "scheduled": 0
     },
     "status": {
+      "LA CROIX DU LOURET": "closed",
+      "LE LOURET": "closed",
       "TAPIS DU CLOT": "closed",
       "TAPIS ESF": "closed",
       "TAPIS ETOILE": "closed",
       "TAPIS LUTIN": "closed",
       "TELECORDE": "closed",
+      "TK BABY": "closed",
+      "TK BOTTE CROZE": "closed",
       "TK CHARPENET": "closed",
       "TK DE MANROUSE": "closed",
+      "TK DE MEOLLION 1": "closed",
       "TK DE MEOLLION 2": "closed",
       "TK DES MARCHES": "closed",
       "TK DU TORRENT": "closed",
@@ -49,11 +54,11 @@
   ],
   "name": "Orci\u00e8res Merlette 1850",
   "timestamp": {
-    "lifts": 1798237944599,
-    "opening": 1798237854254,
-    "trails": 1798237944599,
+    "lifts": 1798241549183,
+    "opening": 1798241457793,
+    "trails": 1798241549183,
     "weather": 0,
-    "webcams": 1798237854254
+    "webcams": 1798241457793
   },
   "trails": {
     "list": [
@@ -76,10 +81,22 @@
         "status": "scheduled"
       },
       {
+        "grade": "bleue",
+        "level": "terrainPark",
+        "name": "ZONE BLEUE S MOYEN",
+        "status": "closed"
+      },
+      {
         "grade": "verte",
         "level": "terrainPark",
         "name": "BOARDERCROSS XS",
         "status": "scheduled"
+      },
+      {
+        "grade": "rouge",
+        "level": "terrainPark",
+        "name": "ZONE ROUGE M DIFFICILE",
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -110,6 +127,12 @@
         "level": "black",
         "name": "FAVUE",
         "status": "scheduled"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "LES MARCHES",
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -176,6 +199,18 @@
         "level": "blue",
         "name": "PRELLES",
         "status": "scheduled"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "LE GOUROU",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "JALABRES",
+        "status": "closed"
       },
       {
         "grade": "verte",
@@ -282,6 +317,12 @@
       {
         "grade": "verte",
         "level": "green",
+        "name": "ROCHEBRUNE",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
         "name": "MARMOTTE",
         "status": "scheduled"
       },
@@ -302,6 +343,12 @@
         "level": "blue",
         "name": "MEZELLE",
         "status": "scheduled"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "BOTTE CROZE",
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -346,15 +393,81 @@
         "status": "scheduled"
       },
       {
+        "grade": "rouge",
+        "level": "black",
+        "name": "GALLERON",
+        "status": "closed"
+      },
+      {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "CHAMOIS",
         "status": "scheduled"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "BECHE",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "BABY",
+        "status": "closed"
+      },
+      {
+        "grade": "verte",
+        "level": "green",
+        "name": "LA TRANQUILITE",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "LES BOIS",
+        "status": "closed"
+      },
+      {
+        "grade": "bleue",
+        "level": "blue",
+        "name": "LES 3 SOLEILS",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "LES CHAMPS LONGS",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "LE CHAMOIS",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "LA CROIX DU LOURET",
+        "status": "closed"
+      },
+      {
+        "grade": "rouge",
+        "level": "black",
+        "name": "LA RECULA",
+        "status": "closed"
+      },
+      {
+        "grade": "noire",
+        "level": "doubleBlack",
+        "name": "LA TETRAS",
+        "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-25T14:00:00.000Z",
+    "reportedAt": "2026-12-25T17:00:00.000Z",
     "stats": {
-      "closed": 2,
+      "closed": 20,
       "hold": 0,
       "open": 0,
       "scheduled": 47
