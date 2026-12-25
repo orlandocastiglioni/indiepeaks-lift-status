@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T16:45:22Z",
+  "fetchedAt": "2026-12-25T17:00:24Z",
   "href": "https://www.skipark.com/winter/conditions",
   "id": "mt-shasta",
   "lifts": {
@@ -8,14 +8,19 @@
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 0,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 100
       },
-      "scheduled": 0
+      "scheduled": 4
     },
-    "status": {}
+    "status": {
+      "Coyote Lift": "scheduled",
+      "Douglas Lift": "scheduled",
+      "Gray Butte Lift": "scheduled",
+      "Marmot Lift": "scheduled"
+    }
   },
   "ll": [
     -122.203502,
@@ -23,11 +28,11 @@
   ],
   "name": "Mt. Shasta Ski Park",
   "timestamp": {
-    "lifts": 1798216265794,
+    "lifts": 1798217150315,
     "opening": 1798214421774,
-    "trails": 1798216263174,
+    "trails": 1798217150748,
     "weather": 0,
-    "webcams": 1798216253578
+    "webcams": 1798217143850
   },
   "trails": {
     "list": [
