@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:45:09Z",
+  "fetchedAt": "2026-12-25T08:45:40Z",
   "href": "https://skihoodoo.com/the-mountain/mountain-lift-status/",
   "id": "hoodoo",
   "lifts": {
@@ -30,11 +30,11 @@
   ],
   "name": "Hoodoo",
   "timestamp": {
-    "lifts": 1798007456769,
-    "opening": 1798003867207,
-    "trails": 1798007456769,
-    "weather": 1798003874397,
-    "webcams": 1798007440689
+    "lifts": 1798187468675,
+    "opening": 1798185633827,
+    "trails": 1798187468675,
+    "weather": 1798182016152,
+    "webcams": 1798187455336
   },
   "trails": {
     "list": [
@@ -166,12 +166,12 @@
       {
         "level": "black",
         "name": "CHUCK'S BACKSIDE",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "CRATER",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -250,18 +250,18 @@
       }
     ],
     "stats": {
-      "closed": 10,
+      "closed": 8,
       "hold": 0,
-      "open": 32,
+      "open": 34,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-23",
+    "conditions": "Mostly Cloudy then Snow Likely",
+    "date": "2026-12-25",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.408646&lon=-121.871513",
@@ -270,8 +270,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 18
+      "max": 27
     },
-    "text": "Mostly cloudy. Low around 18, with temperatures rising to around 20 overnight. West southwest wind around 6 mph."
+    "text": "Snow likely after midnight. Mostly cloudy, with a low around 27. West southwest wind around 10 mph, with gusts as high as 21 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible."
   }
 }

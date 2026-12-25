@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-25T08:30:51Z",
+  "fetchedAt": "2026-12-25T08:45:40Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/morzine/",
   "id": "pds-morzine",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 6,
       "hold": 0,
-      "open": 7,
+      "open": 12,
       "percentage": {
-        "closed": 25,
+        "closed": 30,
         "hold": 0,
-        "open": 35,
-        "scheduled": 40
+        "open": 60,
+        "scheduled": 10
       },
-      "scheduled": 8
+      "scheduled": 2
     },
     "status": {
-      "Tapis de l'aiglon": "scheduled",
+      "Tapis de l'aiglon": "open",
       "Tapis de nabor": "open",
       "Tapis viking": "open",
       "Tc du pleney": "open",
       "Tk bouchet": "closed",
-      "Tk du poireau 1": "scheduled",
-      "Tk du poireau 2": "scheduled",
+      "Tk du poireau 1": "closed",
+      "Tk du poireau 2": "open",
       "Tk mas verjus": "closed",
       "Tph de nyon": "open",
       "Ts de la crusaz": "closed",
       "Ts de nabor": "open",
       "Ts des fys": "closed",
       "Ts des mouilles": "open",
-      "Ts des raverettes": "scheduled",
+      "Ts des raverettes": "open",
       "Ts du pr\u00e9 favre": "closed",
       "Ts les t\u00eates": "scheduled",
-      "Ts pointe de nyon": "scheduled",
+      "Ts pointe de nyon": "open",
       "Tsd belv\u00e9d\u00e8re": "open",
       "Tsd chamossi\u00e8re": "scheduled",
-      "Tsd les troncs": "scheduled"
+      "Tsd les troncs": "open"
     }
   },
   "ll": [
@@ -44,11 +44,11 @@
   ],
   "name": "Morzine (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798186566549,
+    "lifts": 1798187467754,
     "opening": 1798185633830,
-    "trails": 1798186566549,
+    "trails": 1798187467754,
     "weather": 0,
-    "webcams": 1798186564073
+    "webcams": 1798187455338
   },
   "trails": {
     "list": [
@@ -62,7 +62,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Zone d\u00e9butants",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -74,13 +74,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les freux",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les granges",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -92,13 +92,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les poireaux",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les raverettes",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -110,13 +110,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "L'aigle rouge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "La combe",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -284,7 +284,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les choucas",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -296,7 +296,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "L'eterlou",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -308,13 +308,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les blanchots",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Les chevrelles",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -324,9 +324,9 @@
       }
     ],
     "stats": {
-      "closed": 37,
+      "closed": 26,
       "hold": 0,
-      "open": 8,
+      "open": 19,
       "scheduled": 0
     }
   }
