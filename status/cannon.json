@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-23T21:30:34Z",
+  "fetchedAt": "2026-12-26T02:30:37Z",
   "href": "https://www.cannonmt.com/trails-lifts",
   "id": "cannon",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 5,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 100,
+        "closed": 55.5,
         "hold": 0,
-        "open": 0,
+        "open": 44.4,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Brookside Triple": "closed",
-      "Cannonball Quad Chair": "closed",
-      "Eagle Cliff Triple Chair": "closed",
+      "Brookside Triple": "open",
+      "Cannonball Quad Chair": "open",
+      "Eagle Cliff Triple Chair": "open",
       "Huckerbrook Handle Tow": "closed",
       "Mittersill Double": "closed",
-      "Peabody Express Quad": "closed",
+      "Peabody Express Quad": "open",
       "Tuckerbrook Quad": "closed",
       "Valar T-Bar": "closed",
       "Zoomer Triple": "closed"
@@ -33,11 +33,11 @@
   ],
   "name": "Cannon",
   "timestamp": {
-    "lifts": 1798060526551,
-    "opening": 1798057868257,
-    "trails": 1798060526551,
-    "weather": 1798053329654,
-    "webcams": 1798060510671
+    "lifts": 1798251370806,
+    "opening": 1798249544929,
+    "trails": 1798251370805,
+    "weather": 1798248639940,
+    "webcams": 1798251356218
   },
   "trails": {
     "list": [
@@ -64,7 +64,7 @@
       {
         "level": "blue",
         "name": "TRAMWAY",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -94,7 +94,7 @@
       {
         "level": "green",
         "name": "BROOKSIDE",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -169,7 +169,7 @@
       {
         "level": "blue",
         "name": "EASY LINK",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -184,17 +184,17 @@
       {
         "level": "blue",
         "name": "UPPER GREMLIN",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
         "name": "LOWER GREMLIN",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
         "name": "LOWER CANNON",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -204,12 +204,12 @@
       {
         "level": "blue",
         "name": "LOWER RAVINE",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "MIDDLE CANNON",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -224,12 +224,12 @@
       {
         "level": "blue",
         "name": "MIDDLE RAVINE",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
         "name": "MISSING LINK",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -249,7 +249,7 @@
       {
         "level": "blue",
         "name": "ROCK GARDEN",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -259,7 +259,7 @@
       {
         "level": "blue",
         "name": "SPOOKIE",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -553,18 +553,18 @@
       }
     ],
     "stats": {
-      "closed": 102,
-      "hold": 0,
+      "closed": 90,
+      "hold": 12,
       "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Cloudy",
-    "date": "2026-12-23",
+    "conditions": "Mostly Cloudy",
+    "date": "2026-12-26",
     "icon": [
-      "basenone",
-      "icon-cloud"
+      "icon-cloud",
+      "icon-windy icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.156452&lon=-71.698418",
@@ -573,8 +573,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 37
+      "max": 20
     },
-    "text": "Cloudy, with a high near 37. Southwest wind 15 to 20 mph, with gusts as high as 35 mph."
+    "text": "Mostly cloudy, with a low around 20. West wind 25 to 30 mph, with gusts as high as 55 mph."
   }
 }
