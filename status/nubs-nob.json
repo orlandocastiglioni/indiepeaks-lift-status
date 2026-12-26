@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-24T12:00:44Z",
+  "fetchedAt": "2026-12-26T12:30:37Z",
   "href": "https://www.nubsnob.com/conditions-tables/",
   "id": "nubs-nob",
   "lifts": {
     "stats": {
-      "closed": 10,
+      "closed": 5,
       "hold": 0,
-      "open": 0,
+      "open": 5,
       "percentage": {
-        "closed": 100,
+        "closed": 50,
         "hold": 0,
-        "open": 0,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,13 +19,13 @@
       "Black Lift": "closed",
       "Brown Lift": "closed",
       "Gray Lift": "closed",
-      "Green Lift": "closed",
+      "Green Lift": "open",
       "JB Arena Rope Tow": "closed",
       "Orange Lift": "closed",
-      "Purple Lift": "closed",
-      "Red Lift": "closed",
-      "Space Worm": "closed",
-      "Yellow Lift": "closed"
+      "Purple Lift": "open",
+      "Red Lift": "open",
+      "Space Worm": "open",
+      "Yellow Lift": "open"
     }
   },
   "ll": [
@@ -34,11 +34,11 @@
   ],
   "name": "Nub's Nob",
   "timestamp": {
-    "lifts": 1798112734871,
-    "opening": 1798112728354,
-    "trails": 1798112734871,
+    "lifts": 1798287342083,
+    "opening": 1798285537230,
+    "trails": 1798287342082,
     "weather": 0,
-    "webcams": 1798112728354
+    "webcams": 1798287338483
   },
   "trails": {
     "list": [
@@ -50,12 +50,12 @@
       {
         "level": "green",
         "name": "Easy Mile",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "The Ridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -90,17 +90,17 @@
       {
         "level": "blue",
         "name": "Sno Pro",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Big Time",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Terrain Parks",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -125,7 +125,7 @@
       {
         "level": "blue",
         "name": "Smooth Sailing",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -284,9 +284,9 @@
       }
     ],
     "stats": {
-      "closed": 48,
+      "closed": 42,
       "hold": 0,
-      "open": 0,
+      "open": 6,
       "scheduled": 0
     }
   }
