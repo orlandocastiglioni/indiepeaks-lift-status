@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-26T08:30:09Z",
+  "fetchedAt": "2026-12-26T08:45:37Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/saint-jean-daulps/",
   "id": "saint-jean-daulps",
   "lifts": {
     "stats": {
       "closed": 8,
       "hold": 0,
-      "open": 1,
+      "open": 5,
       "percentage": {
         "closed": 53.3,
         "hold": 0,
-        "open": 6.6,
-        "scheduled": 40
+        "open": 33.3,
+        "scheduled": 13.3
       },
-      "scheduled": 6
+      "scheduled": 2
     },
     "status": {
       "Cabri": "closed",
@@ -24,12 +24,12 @@
       "Les follys": "closed",
       "Tc grande terche": "open",
       "Tk d'esserailloux": "closed",
-      "Tk de la bray": "scheduled",
-      "Tk de la terchette": "scheduled",
+      "Tk de la bray": "open",
+      "Tk de la terchette": "open",
       "Tk du lac": "closed",
-      "Tk lanches": "scheduled",
+      "Tk lanches": "open",
       "Ts de graydon": "scheduled",
-      "Ts des tetes": "scheduled",
+      "Ts des tetes": "open",
       "Ts du chargeau": "scheduled"
     }
   },
@@ -39,11 +39,11 @@
   ],
   "name": "Saint-Jean d'Aulps (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798272949966,
-    "opening": 1798269352059,
-    "trails": 1798272949966,
+    "lifts": 1798273830738,
+    "opening": 1798273817127,
+    "trails": 1798273830738,
     "weather": 0,
-    "webcams": 1798272935481
+    "webcams": 1798273817127
   },
   "trails": {
     "list": [
@@ -129,37 +129,37 @@
         "grade": "verte",
         "level": "green",
         "name": "La bray",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Les lanches verte",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Terchette",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Graydon bleue",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les lanches bleue",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les tetes bleue",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -171,7 +171,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Graydon bis",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -183,13 +183,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Chargeau",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Graydon rouge",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -207,13 +207,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les lanches rouge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Les tetes rouge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -241,10 +241,10 @@
       }
     ],
     "stats": {
-      "closed": 32,
+      "closed": 21,
       "hold": 0,
-      "open": 0,
-      "scheduled": 0
+      "open": 8,
+      "scheduled": 3
     }
   }
 }
