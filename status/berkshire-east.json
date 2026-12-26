@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-23T21:30:34Z",
+  "fetchedAt": "2026-12-26T14:00:56Z",
   "href": "https://berkshireeast.com/winter/mountain-conditions",
   "id": "berkshire-east",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 5,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 100,
+        "closed": 83.3,
         "hold": 0,
-        "open": 0,
+        "open": 16.6,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Bobcat Magic Carpet": "closed",
       "Green Dot Magic Carpet": "closed",
       "Summit Quad": "closed",
-      "T-Bar Express Quad": "closed",
+      "T-Bar Express Quad": "open",
       "Top Notch Double": "closed",
       "Wilderness Peak Quad": "closed"
     }
@@ -30,11 +30,11 @@
   ],
   "name": "Berkshire East",
   "timestamp": {
-    "lifts": 1798060522369,
-    "opening": 1798057868256,
-    "trails": 1798060522368,
-    "weather": 1798053330219,
-    "webcams": 1798060510670
+    "lifts": 1798292755218,
+    "opening": 1798290060585,
+    "trails": 1798292755217,
+    "weather": 1798288245691,
+    "webcams": 1798292743871
   },
   "trails": {
     "list": [
@@ -267,11 +267,11 @@
     }
   },
   "weather": {
-    "conditions": "Patchy Fog",
-    "date": "2026-12-23",
+    "conditions": "Mostly Sunny",
+    "date": "2026-12-26",
     "icon": [
-      "basenone",
-      "icon-mist"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=42.62131426140839&lon=-72.87711354420584",
@@ -280,8 +280,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 49
+      "max": 39
     },
-    "text": "Patchy fog between 1pm and 5pm. Cloudy, with a high near 49. East wind around 3 mph."
+    "text": "Mostly sunny, with a high near 39. Southwest wind around 7 mph, with gusts as high as 25 mph."
   }
 }

@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-26T13:30:19Z",
+  "fetchedAt": "2026-12-26T14:00:56Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 6,
+      "closed": 4,
       "hold": 0,
-      "open": 3,
+      "open": 5,
       "percentage": {
-        "closed": 66.6,
+        "closed": 44.4,
         "hold": 0,
-        "open": 33.3,
+        "open": 55.5,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Aerial Tram": "closed",
-      "Bonaventure Quad": "closed",
+      "Bonaventure Quad": "open",
       "Flyer Quad": "closed",
-      "Jet Triple": "closed",
+      "Jet Triple": "open",
       "Metro Quad": "open",
       "Stateside Carpet": "open",
       "Taxi Quad": "open",
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1798290950293,
+    "lifts": 1798292751567,
     "opening": 1798290070541,
-    "trails": 1798290950293,
-    "weather": 1798283763217,
-    "webcams": 1798290942005
+    "trails": 1798292751567,
+    "weather": 1798291830127,
+    "webcams": 1798292743873
   },
   "trails": {
     "list": [
@@ -163,6 +163,11 @@
       },
       {
         "level": "blue",
+        "name": "Lower Northway",
+        "status": "open"
+      },
+      {
+        "level": "blue",
         "name": "Lower River Quai",
         "status": "closed"
       },
@@ -184,7 +189,7 @@
       {
         "level": "blue",
         "name": "Middle Northway",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -194,7 +199,7 @@
       {
         "level": "blue",
         "name": "Montrealer",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -308,11 +313,6 @@
       },
       {
         "level": "black",
-        "name": "Lower Northway",
-        "status": "closed"
-      },
-      {
-        "level": "black",
         "name": "Lower Northwest Passage",
         "status": "closed"
       },
@@ -329,12 +329,12 @@
       {
         "level": "black",
         "name": "The Jet",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "The Jet Lower",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -379,7 +379,7 @@
       {
         "level": "terrainPark",
         "name": "Shakedown Park",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "terrainPark",
@@ -518,9 +518,9 @@
       }
     ],
     "stats": {
-      "closed": 91,
+      "closed": 87,
       "hold": 0,
-      "open": 4,
+      "open": 8,
       "scheduled": 0
     }
   },
