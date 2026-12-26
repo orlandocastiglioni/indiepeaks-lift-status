@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-25T16:30:49Z",
+  "fetchedAt": "2026-12-26T10:30:24Z",
   "href": "https://winterplace.com/real-time-snow-report-mountain-conditions-winterplace",
   "id": "winterplace",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 5,
       "hold": 0,
-      "open": 4,
+      "open": 6,
       "percentage": {
-        "closed": 63.6,
+        "closed": 45.4,
         "hold": 0,
-        "open": 36.3,
+        "open": 54.5,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "#1 Double Chairlift": "open",
-      "#10 Tubing Carpet": "closed",
+      "#10 Tubing Carpet": "open",
       "#11 Tubing Carpet": "closed",
-      "#12 Ski-Wee Carpet": "closed",
+      "#12 Ski-Wee Carpet": "open",
       "#2 Triple Chairlift": "open",
       "#3 Triple Chairlift": "closed",
-      "#4 Triple Chairlift": "open",
-      "#5 Double Chairlift": "closed",
+      "#4 Triple Chairlift": "closed",
+      "#5 Double Chairlift": "open",
       "#6 Carpet Lift": "open",
       "#8 Quad Chairlift": "closed",
       "#9 Quad Chairlift": "closed"
@@ -35,11 +35,11 @@
   ],
   "name": "Winterplace",
   "timestamp": {
-    "lifts": 1798215375693,
-    "opening": 1798214421792,
-    "trails": 1798215375693,
-    "weather": 1798212667550,
-    "webcams": 1798215362467
+    "lifts": 1798280155235,
+    "opening": 1798277469864,
+    "trails": 1798280155235,
+    "weather": 1798275644913,
+    "webcams": 1798280142981
   },
   "trails": {
     "list": [
@@ -192,11 +192,11 @@
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-12-25",
+    "conditions": "Mostly Clear",
+    "date": "2026-12-26",
     "icon": [
       "basenone",
-      "icon-windy icon-sun"
+      "icon-moon"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.59594&lon=-81.11824",
@@ -205,8 +205,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 24
+      "max": 23
     },
-    "text": "Sunny, with a high near 24. West wind 16 to 22 mph, with gusts as high as 39 mph."
+    "text": "Mostly clear, with a low around 23. West wind around 8 mph."
   }
 }

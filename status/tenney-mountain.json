@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-11-17T12:45:47Z",
+  "fetchedAt": "2026-12-26T10:30:24Z",
   "href": "https://skitenney.propapps.io/snow-report/",
   "id": "tenney-mountain",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 100,
+        "closed": 75,
         "hold": 0,
-        "open": 0,
+        "open": 25,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Eclipse Triple Chairlift": "closed",
-      "Hornet Double Chairlift": "closed",
+      "Hornet Double Chairlift": "open",
       "Platter Pull": "closed",
       "Towpro": "closed"
     }
@@ -28,11 +28,11 @@
   ],
   "name": "Tenney Mountain",
   "timestamp": {
-    "lifts": 1794918934095,
-    "opening": 1794918852877,
-    "trails": 1794918934095,
+    "lifts": 1798280152645,
+    "opening": 1798277469863,
+    "trails": 1798280152645,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1798280142980
   },
   "trails": {
     "list": [
@@ -47,7 +47,7 @@
       {
         "level": "green",
         "name": "Blizzard Bailout",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -62,7 +62,7 @@
       {
         "level": "green",
         "name": "Edelweiss",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -167,7 +167,7 @@
       {
         "level": "blue",
         "name": "Shooting Star",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -237,7 +237,7 @@
       {
         "level": "black",
         "name": "Lights Out",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -301,9 +301,9 @@
       }
     ],
     "stats": {
-      "closed": 53,
+      "closed": 49,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "scheduled": 0
     }
   }
