@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-26T23:30:04Z",
+  "fetchedAt": "2026-12-26T23:45:22Z",
   "href": "https://www.bearvalley.com/lift-and-trail-status",
   "id": "bear-valley",
   "lifts": {
     "stats": {
-      "closed": 2,
-      "hold": 3,
+      "closed": 5,
+      "hold": 0,
       "open": 4,
       "percentage": {
-        "closed": 22.2,
-        "hold": 33.3,
+        "closed": 55.5,
+        "hold": 0,
         "open": 44.4,
         "scheduled": 0
       },
@@ -18,13 +18,13 @@
     "status": {
       "CUB": "open",
       "GRIZZLY": "closed",
-      "KOALA": "hold",
+      "KOALA": "closed",
       "LIFT - LITTLE CUB CARPET": "open",
       "MOKELUMNE EXPRESS": "open",
-      "PANDA": "hold",
+      "PANDA": "closed",
       "POLAR EXPRESS": "open",
       "POOH CHAIR": "closed",
-      "SUPER CUB": "hold"
+      "SUPER CUB": "closed"
     }
   },
   "ll": [
@@ -33,11 +33,11 @@
   ],
   "name": "Bear Valley",
   "timestamp": {
-    "lifts": 1798326936668,
+    "lifts": 1798327817236,
     "opening": 1798326026624,
-    "trails": 1798326945899,
+    "trails": 1798327826868,
     "weather": 0,
-    "webcams": 1798326927528
+    "webcams": 1798327808463
   },
   "trails": {
     "list": [
@@ -78,11 +78,6 @@
       },
       {
         "level": "black",
-        "name": "Kohoutek Gulley",
-        "status": "open"
-      },
-      {
-        "level": "black",
         "name": "Oopla",
         "status": "open"
       },
@@ -108,11 +103,6 @@
       },
       {
         "level": "black",
-        "name": "Spy Glass",
-        "status": "open"
-      },
-      {
-        "level": "black",
         "name": "Tigger's",
         "status": "open"
       },
@@ -120,6 +110,16 @@
         "level": "blue",
         "name": "West World",
         "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Kohoutek Gulley",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Spy Glass",
+        "status": "closed"
       },
       {
         "level": "black",
@@ -558,9 +558,9 @@
       }
     ],
     "stats": {
-      "closed": 36,
+      "closed": 38,
       "hold": 0,
-      "open": 67,
+      "open": 65,
       "scheduled": 0
     }
   }
