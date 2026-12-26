@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-17T18:31:02Z",
+  "fetchedAt": "2026-12-26T05:30:09Z",
   "href": "https://www.treetops.com/live/",
   "id": "treetops",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
-        "closed": 100,
+        "closed": 0,
         "hold": 0,
-        "open": 0,
-        "scheduled": 0
+        "open": 25,
+        "scheduled": 75
       },
-      "scheduled": 0
+      "scheduled": 3
     },
     "status": {
-      "Chair #1": "closed",
-      "Chair #3": "closed",
-      "Chair #4": "closed",
-      "Magic Carpet": "closed"
+      "Chair #1": "scheduled",
+      "Chair #3": "scheduled",
+      "Chair #4": "scheduled",
+      "Magic Carpet": "open"
     }
   },
   "ll": [
@@ -28,11 +28,11 @@
   ],
   "name": "Treetops Resort",
   "timestamp": {
-    "lifts": 1797531392611,
-    "opening": 1797529559520,
-    "trails": 1797531392611,
+    "lifts": 1798262186391,
+    "opening": 1798261255728,
+    "trails": 1798262186391,
     "weather": 0,
-    "webcams": 1797531381239
+    "webcams": 1798262166440
   },
   "trails": {
     "list": [
@@ -64,17 +64,17 @@
       {
         "level": "green",
         "name": "Birch Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Loafer",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "The Chute",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -193,9 +193,9 @@
       }
     ],
     "stats": {
-      "closed": 31,
+      "closed": 28,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "scheduled": 0
     }
   }
