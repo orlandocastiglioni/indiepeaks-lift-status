@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-26T08:15:27Z",
+  "fetchedAt": "2026-12-26T08:30:09Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 2,
       "hold": 0,
-      "open": 8,
+      "open": 11,
       "percentage": {
-        "closed": 7.6,
+        "closed": 15.3,
         "hold": 0,
-        "open": 61.5,
-        "scheduled": 30.7
+        "open": 84.6,
+        "scheduled": 0
       },
-      "scheduled": 4
+      "scheduled": 0
     },
     "status": {
-      "Fellhorn-Gipfelbahn": "scheduled",
-      "Fellhornbahn I": "open",
+      "Fellhorn-Gipfelbahn": "open",
+      "Fellhornbahn I": "closed",
       "Fellhornbahn II": "open",
       "Ideallift": "open",
       "Kanzelwandbahn": "open",
       "Kesslerlift": "open",
-      "M\u00f6serbahn": "scheduled",
-      "Scheidtobel": "scheduled",
+      "M\u00f6serbahn": "open",
+      "Scheidtobel": "open",
       "Schwandlift": "closed",
       "See-Eck Bahn": "open",
-      "Swisscord": "scheduled",
+      "Swisscord": "open",
       "Zweil\u00e4nderbahn": "open",
       "Zwerenalpbahn": "open"
     }
@@ -37,11 +37,11 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798272046191,
+    "lifts": 1798272957954,
     "opening": 1798269352054,
-    "trails": 1798272046190,
+    "trails": 1798272957953,
     "weather": 0,
-    "webcams": 1798272024570
+    "webcams": 1798272935478
   },
   "trails": {
     "list": [
@@ -66,49 +66,49 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Faistenoy-Abfahrt",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
         "name": "Heubichl-Piste",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "M\u00f6ser-Piste",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Damenabfahrt",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Obere Geren-Piste",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Walsergund-Piste",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Standard-Piste",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Bierenwangpiste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Faistenoy-Abfahrt",
         "status": "scheduled"
       },
       {
@@ -215,8 +215,8 @@
     "stats": {
       "closed": 12,
       "hold": 0,
-      "open": 8,
-      "scheduled": 8
+      "open": 15,
+      "scheduled": 1
     }
   }
 }

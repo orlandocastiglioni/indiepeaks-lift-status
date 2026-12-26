@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T08:15:27Z",
+  "fetchedAt": "2026-12-26T08:30:09Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
@@ -31,11 +31,11 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798272046191,
+    "lifts": 1798272957954,
     "opening": 1798269352057,
-    "trails": 1798272046190,
+    "trails": 1798272957954,
     "weather": 0,
-    "webcams": 1798272024572
+    "webcams": 1798272935480
   },
   "trails": {
     "list": [
@@ -52,9 +52,21 @@
         "status": "open"
       },
       {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Talabfahrt-Seealpe",
+        "status": "open"
+      },
+      {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Seealp-Wintersportgel\u00e4nde",
+        "status": "open"
+      },
+      {
+        "grade": "Route",
+        "level": "black",
+        "name": "Talabfahrt Oberstdorf Skiroute",
         "status": "open"
       },
       {
@@ -73,18 +85,6 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Pfannenh\u00f6lzle",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Talabfahrt-Seealpe",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Route",
-        "level": "black",
-        "name": "Talabfahrt Oberstdorf Skiroute",
         "status": "scheduled"
       },
       {
@@ -115,8 +115,8 @@
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 3,
-      "scheduled": 5
+      "open": 5,
+      "scheduled": 3
     }
   }
 }

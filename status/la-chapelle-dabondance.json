@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-26T08:15:27Z",
+  "fetchedAt": "2026-12-26T08:30:09Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/la-chapelle-dabondance/",
   "id": "la-chapelle-dabondance",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
         "closed": 44.4,
         "hold": 0,
-        "open": 0,
-        "scheduled": 55.5
+        "open": 33.3,
+        "scheduled": 22.2
       },
-      "scheduled": 5
+      "scheduled": 2
     },
     "status": {
-      "Tc la panthiaz": "scheduled",
+      "Tc la panthiaz": "open",
       "Tk la combe": "closed",
       "Tk le bambi": "closed",
-      "Tk le dahu": "scheduled",
+      "Tk le dahu": "open",
       "Tk les pres 1": "closed",
       "Tk les pres 2": "closed",
       "Ts de braitaz": "scheduled",
       "Ts les fontaines": "scheduled",
-      "Tsd cret-beni": "scheduled"
+      "Tsd cret-beni": "open"
     }
   },
   "ll": [
@@ -33,11 +33,11 @@
   ],
   "name": "La Chapelle d'Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798272039162,
+    "lifts": 1798272949427,
     "opening": 1798269352056,
-    "trails": 1798272039162,
+    "trails": 1798272949427,
     "weather": 0,
-    "webcams": 1798272024570
+    "webcams": 1798272935479
   },
   "trails": {
     "list": [
@@ -105,7 +105,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Ourson",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -147,62 +147,62 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Renard",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Sanglier",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Stade slalom",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Chable",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Cerf bas",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Cerf haut",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Loup",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Cerf interm\u00e9diaire",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Boardercross cr\u00eat-b\u00e9ni",
-        "status": "scheduled"
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 5,
+      "closed": 13,
       "hold": 0,
-      "open": 5,
-      "scheduled": 16
+      "open": 7,
+      "scheduled": 6
     }
   }
 }
