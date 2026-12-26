@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T07:45:14Z",
+  "fetchedAt": "2026-12-26T08:00:19Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "walmendingerhorn",
   "lifts": {
@@ -30,14 +30,20 @@
   ],
   "name": "Walmendingerhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798270253605,
+    "lifts": 1798271144648,
     "opening": 1798269352061,
-    "trails": 1798270253604,
+    "trails": 1798271144648,
     "weather": 0,
-    "webcams": 1798270232954
+    "webcams": 1798271123646
   },
   "trails": {
     "list": [
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Jedermannpiste",
+        "status": "open"
+      },
       {
         "grade": "Piste Mittel",
         "level": "black",
@@ -81,12 +87,6 @@
         "status": "open"
       },
       {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Jedermannpiste",
-        "status": "scheduled"
-      },
-      {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Talabfahrt Walmendingerhorn",
@@ -128,8 +128,8 @@
     "stats": {
       "closed": 8,
       "hold": 0,
-      "open": 8,
-      "scheduled": 1
+      "open": 9,
+      "scheduled": 0
     }
   }
 }
