@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-26T16:00:09Z",
+  "fetchedAt": "2026-12-26T16:15:14Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/abondance/",
   "id": "abondance",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 2,
+      "open": 0,
       "percentage": {
         "closed": 33.3,
         "hold": 0,
-        "open": 22.2,
-        "scheduled": 44.4
+        "open": 0,
+        "scheduled": 66.6
       },
-      "scheduled": 4
+      "scheduled": 6
     },
     "status": {
       "Tapis des lutins": "closed",
       "Tc de l'essert": "scheduled",
-      "Tk a corde du brion": "open",
+      "Tk a corde du brion": "scheduled",
       "Tk de covagny": "closed",
-      "Tk follys": "open",
+      "Tk follys": "scheduled",
       "Tk grand fremoux": "scheduled",
       "Tk la corne 2": "scheduled",
       "Tk le lac": "closed",
@@ -33,11 +33,11 @@
   ],
   "name": "Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798299925510,
+    "lifts": 1798300825038,
     "opening": 1798298149752,
-    "trails": 1798299925509,
+    "trails": 1798300825038,
     "weather": 0,
-    "webcams": 1798299911607
+    "webcams": 1798300812094
   },
   "trails": {
     "list": [
@@ -45,7 +45,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Brion",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "verte",
@@ -175,8 +175,8 @@
     "stats": {
       "closed": 14,
       "hold": 0,
-      "open": 3,
-      "scheduled": 7
+      "open": 2,
+      "scheduled": 8
     }
   }
 }
