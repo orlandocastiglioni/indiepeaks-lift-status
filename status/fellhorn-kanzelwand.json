@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-26T08:00:19Z",
+  "fetchedAt": "2026-12-26T08:15:27Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 1,
       "hold": 0,
-      "open": 5,
+      "open": 8,
       "percentage": {
-        "closed": 15.3,
+        "closed": 7.6,
         "hold": 0,
-        "open": 38.4,
-        "scheduled": 46.1
+        "open": 61.5,
+        "scheduled": 30.7
       },
-      "scheduled": 6
+      "scheduled": 4
     },
     "status": {
       "Fellhorn-Gipfelbahn": "scheduled",
-      "Fellhornbahn I": "closed",
+      "Fellhornbahn I": "open",
       "Fellhornbahn II": "open",
       "Ideallift": "open",
       "Kanzelwandbahn": "open",
@@ -27,8 +27,8 @@
       "Schwandlift": "closed",
       "See-Eck Bahn": "open",
       "Swisscord": "scheduled",
-      "Zweil\u00e4nderbahn": "scheduled",
-      "Zwerenalpbahn": "scheduled"
+      "Zweil\u00e4nderbahn": "open",
+      "Zwerenalpbahn": "open"
     }
   },
   "ll": [
@@ -37,11 +37,11 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798271144648,
+    "lifts": 1798272046191,
     "opening": 1798269352054,
-    "trails": 1798271144647,
+    "trails": 1798272046190,
     "weather": 0,
-    "webcams": 1798271123642
+    "webcams": 1798272024570
   },
   "trails": {
     "list": [
@@ -166,6 +166,24 @@
         "status": "closed"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "2-L\u00e4nder-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Zwerenalp-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Kanzelwand Talabfahrt",
+        "status": "open"
+      },
+      {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Kessler-Hang",
@@ -176,24 +194,6 @@
         "level": "blue",
         "name": "Ideallift-Abfahrt",
         "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "2-L\u00e4nder-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Zwerenalp-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Kanzelwand Talabfahrt",
-        "status": "scheduled"
       },
       {
         "grade": "Piste Schwer",
@@ -215,8 +215,8 @@
     "stats": {
       "closed": 12,
       "hold": 0,
-      "open": 5,
-      "scheduled": 11
+      "open": 8,
+      "scheduled": 8
     }
   }
 }
