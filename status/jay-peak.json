@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-25T16:00:14Z",
+  "fetchedAt": "2026-12-26T12:00:17Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
       "closed": 4,
-      "hold": 2,
-      "open": 3,
+      "hold": 1,
+      "open": 4,
       "percentage": {
         "closed": 44.4,
-        "hold": 22.2,
-        "open": 33.3,
+        "hold": 11.1,
+        "open": 44.4,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Aerial Tram": "closed",
       "Bonaventure Quad": "hold",
       "Flyer Quad": "closed",
-      "Jet Triple": "hold",
+      "Jet Triple": "open",
       "Metro Quad": "open",
       "Stateside Carpet": "open",
       "Taxi Quad": "open",
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1798213538752,
-    "opening": 1798209938053,
-    "trails": 1798213538752,
-    "weather": 1798212667435,
-    "webcams": 1798213531205
+    "lifts": 1798285546560,
+    "opening": 1798285537228,
+    "trails": 1798285546559,
+    "weather": 1798283763217,
+    "webcams": 1798285537228
   },
   "trails": {
     "list": [
@@ -525,11 +525,11 @@
     }
   },
   "weather": {
-    "conditions": "Light Snow Likely then Chance Snow Showers",
-    "date": "2026-12-25",
+    "conditions": "Mostly Sunny",
+    "date": "2026-12-26",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 28
+      "max": 34
     },
-    "text": "Snow likely before 10am, then a chance of snow showers. Mostly cloudy, with a high near 28. West wind 10 to 21 mph, with gusts as high as 41 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible."
+    "text": "Mostly sunny, with a high near 34. Southwest wind 13 to 17 mph, with gusts as high as 35 mph."
   }
 }
