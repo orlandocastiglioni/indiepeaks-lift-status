@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-26T00:30:57Z",
+  "fetchedAt": "2026-12-26T05:15:59Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 6,
       "hold": 0,
-      "open": 5,
+      "open": 3,
       "percentage": {
         "closed": 46.1,
         "hold": 0,
-        "open": 38.4,
-        "scheduled": 15.3
+        "open": 23,
+        "scheduled": 30.7
       },
-      "scheduled": 2
+      "scheduled": 4
     },
     "status": {
       "Blue Ridge Express": "open",
       "Competition": "closed",
-      "Conquest": "open",
+      "Conquest": "scheduled",
       "Coyote": "open",
       "Discovery": "closed",
       "Easy Rider": "closed",
@@ -28,7 +28,7 @@
       "Moving Carpet West Long": "open",
       "Moving Carpet West Short": "scheduled",
       "Roadrunner": "closed",
-      "Snowflake": "open"
+      "Snowflake": "scheduled"
     }
   },
   "ll": [
@@ -37,11 +37,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1798244141109,
-    "opening": 1798241457792,
-    "trails": 1798244141109,
-    "weather": 1798236940724,
-    "webcams": 1798244130484
+    "lifts": 1798261264591,
+    "opening": 1798261255713,
+    "trails": 1798261264591,
+    "weather": 1798261262349,
+    "webcams": 1798261255713
   },
   "trails": {
     "list": [
@@ -304,11 +304,11 @@
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-12-25",
+    "conditions": "Mostly Clear",
+    "date": "2026-12-26",
     "icon": [
       "basenone",
-      "icon-sun"
+      "icon-moon"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -317,8 +317,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 51
+      "max": 39
     },
-    "text": "Sunny, with a high near 51. West wind 5 to 10 mph, with gusts as high as 20 mph."
+    "text": "Mostly clear, with a low around 39. West southwest wind 0 to 5 mph."
   }
 }
