@@ -1,21 +1,27 @@
 {
-  "fetchedAt": "2026-12-26T03:15:12Z",
+  "fetchedAt": "2026-12-26T03:45:59Z",
   "href": "https://www.powderhorn.com/conditions/",
   "id": "powderhorn",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 5,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 100,
+        "hold": 0,
+        "open": 0,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Discovery Conveyor": "closed",
+      "Easy Rider": "closed",
+      "Explorer Conveyor": "closed",
+      "Flat Top Flyer": "closed",
+      "Wild West Express": "closed"
+    }
   },
   "ll": [
     -108.1506,
@@ -23,18 +29,304 @@
   ],
   "name": "Powderhorn",
   "timestamp": {
-    "lifts": 1798254068651,
+    "lifts": 1798255861079,
     "opening": 1798253157937,
-    "trails": 1798254068651,
+    "trails": 1798255861079,
     "weather": 0,
-    "webcams": 1798254048825
+    "webcams": 1798255840503
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Far Side",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Lower Peacemaker",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "E\u2013Z",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Whistle Pup",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Lower Dude",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Stagecoach",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Upper Peacemaker",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Greenhorn",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Magic Forest",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "Bottom's Up",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Boardwalk",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "E\u2013Z Terrain Park",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Lower Peace Park",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Peace Park",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Quickdraw",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Midway Traverse",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Racer's Edge",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Yoo Hoo",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Maverick",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Maverick",
+        "status": "open"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Cannonball",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Looky Looky",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Bronco",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Kiddie Keg",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Middle Dude",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Upper Dude",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Whistle Pig",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Harold's Way",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lower Wonderbump",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Powderkeg",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Racer's Glade",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Showdown",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Upper Wonderbump",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Bill's Run",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Upper Equalizer",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Equalizer",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Thunder Mountain Glade",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Upper Thunderbird Glade",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lower Thunderbird Glade",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Bear Claw",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Second Thoughts",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Mudslide",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Snowcloud",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Middle Snowcloud",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Red Eye",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Tenderfoot",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Cow Camp",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Diversion",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Hooker",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lower Hooligan",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Lower Sweet Misery",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Mad Dog Glade",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Sven's Bend",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Upper Hooligan",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Upper Snowcloud",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Upper Sweet Misery",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Way Out",
+        "status": "closed"
+      }
+    ],
     "stats": {
-      "closed": 0,
+      "closed": 40,
       "hold": 0,
-      "open": 0,
+      "open": 17,
       "scheduled": 0
     }
   }
