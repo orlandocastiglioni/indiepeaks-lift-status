@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-25T14:15:07Z",
+  "fetchedAt": "2026-12-26T14:15:07Z",
   "href": "https://www.mtspokane.com/trail-maps",
   "id": "mt-spokane",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 0,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 12.5,
+        "closed": 0,
         "hold": 0,
         "open": 0,
-        "scheduled": 87.5
+        "scheduled": 100
       },
-      "scheduled": 7
+      "scheduled": 8
     },
     "status": {
       "Beginner's Luck, Chair 5": "scheduled",
       "Half Hitch Handle Tow": "scheduled",
       "Hidden Treasure, Chair 4": "scheduled",
-      "Illuminator, Chair 2": "closed",
+      "Illuminator, Chair 2": "scheduled",
       "Northwood, Chair 6": "scheduled",
       "Parkway Express, Chair 3": "scheduled",
       "Sunkid Conveyor": "scheduled",
@@ -32,11 +32,11 @@
   ],
   "name": "Mt Spokane",
   "timestamp": {
-    "lifts": 1798207277730,
-    "opening": 1798205443836,
-    "trails": 1798207277730,
-    "weather": 1798204560262,
-    "webcams": 1798207265744
+    "lifts": 1798293678118,
+    "opening": 1798290081415,
+    "trails": 1798293678117,
+    "weather": 1798291830215,
+    "webcams": 1798293665088
   },
   "trails": {
     "list": {
@@ -45,22 +45,22 @@
       "B-29": "scheduled",
       "Bail Out": "open",
       "Big 200": "open",
-      "Big Timber": "closed",
-      "Broken Thumb": "closed",
-      "Caren\u2019s Colors": "closed",
+      "Big Timber": "open",
+      "Broken Thumb": "open",
+      "Caren\u2019s Colors": "open",
       "Cat Track": "open",
       "Crash & Burn": "open",
-      "Cub Crossing": "closed",
+      "Cub Crossing": "open",
       "Ego Flats": "open",
       "Elbow": "scheduled",
       "Exterminator": "closed",
-      "Gary's Glory": "closed",
+      "Gary's Glory": "open",
       "Gates Park": "open",
       "Gold Cross": "scheduled",
       "Half Hitch": "open",
       "High Five": "scheduled",
       "Hourglass": "scheduled",
-      "Jim\u2019s Gem": "closed",
+      "Jim\u2019s Gem": "open",
       "Johnson's Run": "open",
       "Jump Hill": "scheduled",
       "Kevin's Cut": "open",
@@ -77,7 +77,7 @@
       "No Alibi": "scheduled",
       "Northwest Passage": "open",
       "Old Northwest": "open",
-      "Pinball": "closed",
+      "Pinball": "open",
       "Pond Run": "open",
       "Powder Shoot": "scheduled",
       "Qualchan's Leap-Lower": "closed",
@@ -87,11 +87,11 @@
       "Roller Coaster": "scheduled",
       "Rulon": "open",
       "Sasquatch Crossing": "open",
-      "Secret Squirrel": "closed",
+      "Secret Squirrel": "open",
       "Short Shot": "open",
       "Skid Road": "closed",
       "Skookum": "open",
-      "Slingshot": "closed",
+      "Slingshot": "open",
       "Smuggler's Notch": "scheduled",
       "South Meadows": "scheduled",
       "Swede's Folly": "open",
@@ -100,22 +100,22 @@
       "Two Face": "open",
       "Upper NW Passage": "open",
       "Upper Siesta": "scheduled",
-      "Yellowbrick Road": "closed",
-      "Yeti Crossing": "closed"
+      "Yellowbrick Road": "open",
+      "Yeti Crossing": "open"
     },
     "stats": {
-      "closed": 15,
+      "closed": 4,
       "hold": 0,
-      "open": 30,
+      "open": 41,
       "scheduled": 17
     }
   },
   "weather": {
-    "conditions": "Patchy Freezing Fog",
-    "date": "2026-12-25",
+    "conditions": "Slight Chance Light Snow",
+    "date": "2026-12-26",
     "icon": [
-      "basenone",
-      "icon-mist icon-night"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=47.921261&lon=-117.096107",
@@ -124,8 +124,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 27
+      "max": 24
     },
-    "text": "Patchy freezing fog. Mostly cloudy, with a low around 27. Southwest wind around 9 mph."
+    "text": "A slight chance of snow after 4am. Mostly cloudy, with a low around 24. Southeast wind 10 to 14 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
   }
 }

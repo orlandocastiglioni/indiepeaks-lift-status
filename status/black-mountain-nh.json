@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-26T12:00:17Z",
+  "fetchedAt": "2026-12-26T14:15:07Z",
   "href": "https://www.blackmt.com/conditions",
   "id": "black-mountain-nh",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 3,
       "hold": 0,
-      "open": 3,
+      "open": 2,
       "percentage": {
-        "closed": 40,
+        "closed": 60,
         "hold": 0,
-        "open": 60,
+        "open": 40,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Double Chair Summit": "open",
-      "East Bowl Triple": "open",
+      "East Bowl Triple": "closed",
       "Fluffy Cow Handle Tow": "open",
       "J-Bar": "closed",
       "Platter Pull": "closed"
@@ -29,11 +29,11 @@
   ],
   "name": "Black Mountain NH",
   "timestamp": {
-    "lifts": 1798285564500,
-    "opening": 1798285537225,
-    "trails": 1798285564500,
+    "lifts": 1798293689920,
+    "opening": 1798293665084,
+    "trails": 1798293689920,
     "weather": 0,
-    "webcams": 1798285537225
+    "webcams": 1798293665084
   },
   "trails": {
     "list": [
@@ -100,12 +100,12 @@
       {
         "level": "green",
         "name": "Valley View",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Jubilee",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -128,9 +128,14 @@
         "status": "closed"
       },
       {
+        "level": "green",
+        "name": "Lower Maple Slalom",
+        "status": "open"
+      },
+      {
         "level": "blue",
         "name": "East Bowl",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -190,7 +195,7 @@
       {
         "level": "blue",
         "name": "Sun Valley (lower)",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -351,7 +356,7 @@
     "stats": {
       "closed": 51,
       "hold": 0,
-      "open": 11,
+      "open": 12,
       "scheduled": 0
     }
   }
