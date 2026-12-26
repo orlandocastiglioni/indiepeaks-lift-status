@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T02:30:37Z",
+  "fetchedAt": "2026-12-26T13:00:59Z",
   "href": "https://www.cannonmt.com/trails-lifts",
   "id": "cannon",
   "lifts": {
@@ -33,11 +33,11 @@
   ],
   "name": "Cannon",
   "timestamp": {
-    "lifts": 1798251370806,
-    "opening": 1798249544929,
-    "trails": 1798251370805,
-    "weather": 1798248639940,
-    "webcams": 1798251356218
+    "lifts": 1798289145452,
+    "opening": 1798285537226,
+    "trails": 1798289145452,
+    "weather": 1798289137835,
+    "webcams": 1798289130626
   },
   "trails": {
     "list": [
@@ -64,7 +64,7 @@
       {
         "level": "blue",
         "name": "TRAMWAY",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -94,7 +94,7 @@
       {
         "level": "green",
         "name": "BROOKSIDE",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "green",
@@ -169,7 +169,7 @@
       {
         "level": "blue",
         "name": "EASY LINK",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "black",
@@ -184,17 +184,17 @@
       {
         "level": "blue",
         "name": "UPPER GREMLIN",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "LOWER GREMLIN",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "LOWER CANNON",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -209,7 +209,7 @@
       {
         "level": "blue",
         "name": "MIDDLE CANNON",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "black",
@@ -229,7 +229,7 @@
       {
         "level": "blue",
         "name": "MISSING LINK",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "green",
@@ -259,7 +259,7 @@
       {
         "level": "blue",
         "name": "SPOOKIE",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "green",
@@ -554,17 +554,17 @@
     ],
     "stats": {
       "closed": 90,
-      "hold": 12,
-      "open": 0,
+      "hold": 3,
+      "open": 9,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
+    "conditions": "Mostly Sunny",
     "date": "2026-12-26",
     "icon": [
       "icon-cloud",
-      "icon-windy icon-night"
+      "icon-windy icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.156452&lon=-71.698418",
@@ -573,8 +573,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 20
+      "max": 30
     },
-    "text": "Mostly cloudy, with a low around 20. West wind 25 to 30 mph, with gusts as high as 55 mph."
+    "text": "Mostly sunny, with a high near 30. Southwest wind 15 to 25 mph."
   }
 }
