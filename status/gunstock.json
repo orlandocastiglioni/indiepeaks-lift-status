@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-23T20:45:31Z",
+  "fetchedAt": "2026-12-26T11:30:19Z",
   "href": "https://www.gunstock.com/winter/snow-report/",
   "id": "gunstock",
   "lifts": {
     "stats": {
-      "closed": 8,
+      "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 100,
+        "closed": 50,
         "hold": 0,
-        "open": 0,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "E.Z. Carpet": "closed",
-      "Panorama": "closed",
-      "Penny Pitou Silver Medal": "closed",
+      "Panorama": "open",
+      "Penny Pitou Silver Medal": "open",
       "Pistol": "closed",
       "Ramrod": "closed",
       "Tiger": "closed",
-      "Tubing Carpet": "closed",
-      "Wonder Carpet": "closed"
+      "Tubing Carpet": "open",
+      "Wonder Carpet": "open"
     }
   },
   "ll": [
@@ -32,11 +32,11 @@
   ],
   "name": "Gunstock",
   "timestamp": {
-    "lifts": 1798057876337,
-    "opening": 1798057868258,
-    "trails": 1798057876337,
-    "weather": 1798054240436,
-    "webcams": 1798057868258
+    "lifts": 1798283764734,
+    "opening": 1798281924279,
+    "trails": 1798283764734,
+    "weather": 1798281040226,
+    "webcams": 1798283755564
   },
   "trails": {
     "list": [
@@ -53,12 +53,12 @@
       {
         "level": "green",
         "name": "Peepsight",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Penny's Playground",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -98,7 +98,7 @@
       {
         "level": "blue",
         "name": "Lower Gunsmoke",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -113,7 +113,7 @@
       {
         "level": "blue",
         "name": "Middle Gunsmoke",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -123,7 +123,7 @@
       {
         "level": "blue",
         "name": "Musket",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -188,7 +188,7 @@
       {
         "level": "blue",
         "name": "Upper Gunsmoke",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -273,7 +273,7 @@
       {
         "level": "black",
         "name": "Upper Recoil",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -327,18 +327,18 @@
       }
     ],
     "stats": {
-      "closed": 57,
+      "closed": 50,
       "hold": 0,
-      "open": 0,
+      "open": 7,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Cloudy",
-    "date": "2026-12-23",
+    "conditions": "Mostly Clear",
+    "date": "2026-12-26",
     "icon": [
       "basenone",
-      "icon-cloud"
+      "icon-moon"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.551796&lon=-71.360092",
@@ -347,8 +347,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 40
+      "max": 28
     },
-    "text": "Cloudy, with a high near 40. East wind 0 to 5 mph."
+    "text": "Mostly clear, with a low around 28. West wind around 15 mph, with gusts as high as 25 mph."
   }
 }
