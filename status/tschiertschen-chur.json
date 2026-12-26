@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-25T07:15:17Z",
+  "fetchedAt": "2026-12-26T06:30:14Z",
   "href": "https://www.siscontrol.ch/report/tschiertschen",
   "id": "tschiertschen-chur",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 4,
+      "open": 5,
       "percentage": {
         "closed": 16.6,
         "hold": 0,
-        "open": 66.6,
-        "scheduled": 16.6
+        "open": 83.3,
+        "scheduled": 0
       },
-      "scheduled": 1
+      "scheduled": 0
     },
     "status": {
       "A Waldstafel": "open",
       "B H\u00fcenerch\u00f6pf": "open",
       "C G\u00fcrgaletsch": "closed",
-      "D Jochalp": "scheduled",
+      "D Jochalp": "open",
       "Ponylift": "open",
       "Zauberteppich": "open"
     }
@@ -30,11 +30,11 @@
   ],
   "name": "Tschiertschen - Chur",
   "timestamp": {
-    "lifts": 1798182168027,
-    "opening": 1798181148374,
-    "trails": 1798182168027,
+    "lifts": 1798265860422,
+    "opening": 1798265729016,
+    "trails": 1798265860421,
     "weather": 0,
-    "webcams": 1798182019182
+    "webcams": 1798265729016
   },
   "trails": {
     "list": [
@@ -54,7 +54,7 @@
         "grade": "blau",
         "level": "blue",
         "name": "5 Jochalp",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rot",
@@ -114,7 +114,7 @@
         "grade": "rot",
         "level": "black",
         "name": "11 Joch",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rot",
@@ -131,8 +131,8 @@
     "stats": {
       "closed": 6,
       "hold": 0,
-      "open": 7,
-      "scheduled": 2
+      "open": 9,
+      "scheduled": 0
     }
   }
 }
