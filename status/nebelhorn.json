@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-26T08:30:09Z",
+  "fetchedAt": "2026-12-26T09:00:27Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 6,
+      "open": 7,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 85.7,
-        "scheduled": 14.2
+        "open": 100,
+        "scheduled": 0
       },
-      "scheduled": 1
+      "scheduled": 0
     },
     "status": {
       "F\u00f6rderband Rodelpark": "open",
       "Koblat": "open",
-      "Nebelhorn Gipfelbahn": "scheduled",
+      "Nebelhorn Gipfelbahn": "open",
       "Nebelhornbahn I": "open",
       "Nebelhornbahn II": "open",
       "Seealp-Lift": "open",
@@ -31,14 +31,26 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798272957954,
-    "opening": 1798269352057,
-    "trails": 1798272957954,
+    "lifts": 1798274770563,
+    "opening": 1798273817125,
+    "trails": 1798274770563,
     "weather": 0,
-    "webcams": 1798272935480
+    "webcams": 1798273817125
   },
   "trails": {
     "list": [
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Nebelhorn-Gipfelhang",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Nebelhorn-Gipfelskiweg",
+        "status": "open"
+      },
       {
         "grade": "Piste Leicht",
         "level": "blue",
@@ -68,18 +80,6 @@
         "level": "black",
         "name": "Talabfahrt Oberstdorf Skiroute",
         "status": "open"
-      },
-      {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Nebelhorn-Gipfelhang",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Nebelhorn-Gipfelskiweg",
-        "status": "scheduled"
       },
       {
         "grade": "Piste Mittel",
@@ -115,8 +115,8 @@
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 5,
-      "scheduled": 3
+      "open": 7,
+      "scheduled": 1
     }
   }
 }

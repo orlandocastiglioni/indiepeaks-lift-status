@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-26T08:45:37Z",
+  "fetchedAt": "2026-12-26T09:00:27Z",
   "href": "https://www.lesgets.com/live/",
   "id": "les-gets",
   "lifts": {
     "stats": {
-      "closed": 3,
+      "closed": 4,
       "hold": 0,
-      "open": 17,
+      "open": 19,
       "percentage": {
-        "closed": 13,
+        "closed": 17.3,
         "hold": 0,
-        "open": 73.9,
-        "scheduled": 13
+        "open": 82.6,
+        "scheduled": 0
       },
-      "scheduled": 3
+      "scheduled": 0
     },
     "status": {
-      "Fil-neige ebauds": "scheduled",
+      "Fil-neige ebauds": "open",
       "Tapis chavannes": "open",
-      "Tapis platais": "scheduled",
+      "Tapis platais": "open",
       "Tc chavannes": "open",
       "Tc chery": "open",
       "Telecorde mouille au ble": "open",
       "Tk boule de gomme": "closed",
-      "Tk grand cry": "scheduled",
+      "Tk grand cry": "open",
       "Tk mouille au roi": "open",
       "Tk stade": "closed",
       "Tk tete des crets": "open",
@@ -32,7 +32,7 @@
       "Ts chery nord": "open",
       "Ts croix": "open",
       "Ts folliets du golf": "open",
-      "Ts planeys": "open",
+      "Ts planeys": "closed",
       "Tsd chavannes express": "open",
       "Tsd nauchets express": "open",
       "Tsd perrieres express": "open",
@@ -47,9 +47,9 @@
   ],
   "name": "Les Gets (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798273829796,
+    "lifts": 1798274761543,
     "opening": 1798273817123,
-    "trails": 1798273829795,
+    "trails": 1798274761543,
     "weather": 0,
     "webcams": 1798273817123
   },
@@ -113,7 +113,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Orchis",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -191,13 +191,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Ambresalles",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Arnica",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -245,7 +245,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Marmotte",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -273,10 +273,10 @@
       }
     ],
     "stats": {
-      "closed": 7,
+      "closed": 6,
       "hold": 0,
-      "open": 18,
-      "scheduled": 11
+      "open": 21,
+      "scheduled": 9
     }
   }
 }

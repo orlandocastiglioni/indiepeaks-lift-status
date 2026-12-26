@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-26T08:45:37Z",
+  "fetchedAt": "2026-12-26T09:00:27Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/torgon/",
   "id": "torgon",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 4,
+      "open": 5,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 80,
-        "scheduled": 20
+        "open": 100,
+        "scheduled": 0
       },
-      "scheduled": 1
+      "scheduled": 0
     },
     "status": {
       "Fil neige mini moilles": "open",
       "Tapis plan de croix": "open",
-      "Tk conche 2000": "scheduled",
+      "Tk conche 2000": "open",
       "Tk djeu des t\u00eates": "open",
       "Ts du tronchey": "open"
     }
@@ -29,9 +29,9 @@
   ],
   "name": "Torgon (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798273830864,
+    "lifts": 1798274762871,
     "opening": 1798273817128,
-    "trails": 1798273830863,
+    "trails": 1798274762871,
     "weather": 0,
     "webcams": 1798273817128
   },
@@ -41,7 +41,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Espace d\u00e9butant",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -53,13 +53,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Col de croix",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Lac l\u00e9man",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -77,18 +77,18 @@
         "grade": "rouge",
         "level": "black",
         "name": "Conche",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Freeride tronchey",
-        "status": "scheduled"
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 0,
+      "closed": 3,
       "hold": 0,
-      "open": 1,
-      "scheduled": 7
+      "open": 3,
+      "scheduled": 2
     }
   }
 }
