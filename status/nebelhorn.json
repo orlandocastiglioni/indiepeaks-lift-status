@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T07:45:39Z",
+  "fetchedAt": "2026-12-27T08:00:10Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
@@ -31,14 +31,20 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798356684473,
+    "lifts": 1798357567993,
     "opening": 1798354861931,
-    "trails": 1798356684473,
+    "trails": 1798357567993,
     "weather": 0,
-    "webcams": 1798356663311
+    "webcams": 1798357544352
   },
   "trails": {
     "list": [
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Sonngehren",
+        "status": "open"
+      },
       {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
@@ -61,12 +67,6 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Pfannenh\u00f6lzle",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Sonngehren",
         "status": "scheduled"
       },
       {
@@ -115,8 +115,8 @@
     "stats": {
       "closed": 5,
       "hold": 0,
-      "open": 0,
-      "scheduled": 7
+      "open": 1,
+      "scheduled": 6
     }
   }
 }

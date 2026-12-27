@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T07:45:39Z",
+  "fetchedAt": "2026-12-27T08:00:10Z",
   "href": "https://www.baqueira.es/es/estado-de-la-estacion",
   "id": "baqueira-beret",
   "lifts": {
@@ -60,11 +60,11 @@
   ],
   "name": "Baqueira Beret",
   "timestamp": {
-    "lifts": 1798356673894,
+    "lifts": 1798357555656,
     "opening": 1798354861925,
-    "trails": 1798356673894,
+    "trails": 1798357555656,
     "weather": 0,
-    "webcams": 1798356663307
+    "webcams": 1798357544346
   },
   "trails": {
     "list": [
@@ -326,7 +326,7 @@
       {
         "grade": "itinerario",
         "name": "Barlongueta",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -386,13 +386,13 @@
         "grade": "negra",
         "level": "doubleBlack",
         "name": "Egua 1",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Egua 2",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "roja",
@@ -445,7 +445,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Pales deth Miei",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "roja",
@@ -481,7 +481,7 @@
         "grade": "roja",
         "level": "black",
         "name": "P\u00e8ira Arroja",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -583,7 +583,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Tuc deth Miei",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -683,13 +683,13 @@
         "grade": "roja",
         "level": "black",
         "name": "Barqueta 1",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Barqueta 2",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "negra",
@@ -803,13 +803,13 @@
         "grade": "negra",
         "level": "doubleBlack",
         "name": "Manaud",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "negra",
         "level": "doubleBlack",
         "name": "Muguet",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "roja",
@@ -851,7 +851,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Solei",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -861,10 +861,10 @@
       }
     ],
     "stats": {
-      "closed": 20,
+      "closed": 27,
       "hold": 0,
-      "open": 110,
-      "scheduled": 3
+      "open": 100,
+      "scheduled": 6
     }
   }
 }
