@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-27T00:15:44Z",
+  "fetchedAt": "2026-12-27T00:46:03Z",
   "href": "https://www.togakusi.com/ski/course/",
   "id": "togakushi",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 2,
+      "open": 3,
       "percentage": {
-        "closed": 66.6,
+        "closed": 57.1,
         "hold": 0,
-        "open": 33.3,
+        "open": 42.8,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,6 +19,7 @@
       "\u4e2d\u793e\u7b2c1\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
       "\u4e2d\u793e\u7b2c2\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
       "\u7b2c2\u30da\u30a2\u30ea\u30d5\u30c8": "open",
+      "\u7b2c3\u30af\u30ef\u30c3\u30c9\u30ea\u30d5\u30c8": "open",
       "\u7b2c4\u9ad8\u901f\u30da\u30a2\u30ea\u30d5\u30c8": "open",
       "\u7b2c5\u9ad8\u901f\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
       "\u7b2c6\u30af\u30ef\u30c3\u30c9\u30ea\u30d5\u30c8": "closed"
@@ -30,24 +31,14 @@
   ],
   "name": "Togakushi",
   "timestamp": {
-    "lifts": 1798329677714,
-    "opening": 1798327808468,
-    "trails": 1798329677714,
+    "lifts": 1798331469667,
+    "opening": 1798331461049,
+    "trails": 1798331469667,
     "weather": 0,
-    "webcams": 1798328728706
+    "webcams": 1798331461049
   },
   "trails": {
     "list": [
-      {
-        "level": "terrainPark",
-        "name": "\u30ad\u30c3\u30ba\u30d1\u30fc\u30af",
-        "status": "closed"
-      },
-      {
-        "level": "terrainPark",
-        "name": "\u5fcd\u8005\u30b9\u30ed\u30fc\u30d7",
-        "status": "closed"
-      },
       {
         "level": "terrainPark",
         "name": "\u6238\u96a0\u30a6\u30a7\u30fc\u30d6\u30d1\u30fc\u30af",
@@ -67,6 +58,11 @@
         "level": "blue",
         "name": "\u30e1\u30ce\u30a6\u30b3\u30fc\u30b9",
         "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "\u30c9\u30ea\u30fc\u30e0\u30b3\u30fc\u30b9",
+        "status": "open"
       },
       {
         "level": "blue",
@@ -93,11 +89,6 @@
         "status": "closed"
       },
       {
-        "level": "blue",
-        "name": "\u9ad8\u59bb\u30b3\u30fc\u30b9",
-        "status": "closed"
-      },
-      {
         "name": "\u8d8a\u6c34\u4e2d\u592e\u30d0\u30fc\u30f3",
         "status": "open"
       },
@@ -105,6 +96,16 @@
         "level": "green",
         "name": "\u6797\u9593\u30b3\u30fc\u30b9",
         "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "\u3057\u3089\u304b\u3070\u30b3\u30fc\u30b9",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\u30d1\u30ce\u30e9\u30de\u30b3\u30fc\u30b9",
+        "status": "open"
       },
       {
         "level": "blue",
@@ -132,9 +133,9 @@
       }
     ],
     "stats": {
-      "closed": 17,
+      "closed": 14,
       "hold": 0,
-      "open": 2,
+      "open": 5,
       "scheduled": 0
     }
   }
