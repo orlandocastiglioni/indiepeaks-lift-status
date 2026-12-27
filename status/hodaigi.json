@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-27T03:30:14Z",
+  "fetchedAt": "2026-12-27T22:15:52Z",
   "href": "https://hodaigi.jp/",
   "id": "hodaigi",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 3,
       "hold": 0,
-      "open": 2,
+      "open": 0,
       "percentage": {
-        "closed": 71.4,
+        "closed": 42.8,
         "hold": 0,
-        "open": 28.5,
-        "scheduled": 0
+        "open": 0,
+        "scheduled": 57.1
       },
-      "scheduled": 0
+      "scheduled": 4
     },
     "status": {
-      "\u30b9\u30ce\u30fc\u30a8\u30b9\u30ab\u30ec\u30fc\u30bf\u30fc": "open",
+      "\u30b9\u30ce\u30fc\u30a8\u30b9\u30ab\u30ec\u30fc\u30bf\u30fc": "scheduled",
       "\u7b2c1\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
-      "\u7b2c2\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
-      "\u7b2c6\u30da\u30a2\u30ea\u30d5\u30c8": "open",
+      "\u7b2c2\u30da\u30a2\u30ea\u30d5\u30c8": "scheduled",
+      "\u7b2c6\u30da\u30a2\u30ea\u30d5\u30c8": "scheduled",
       "\u7b2c7\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
-      "\u7b2c8\u30da\u30a2\u30ea\u30d5\u30c8": "closed",
+      "\u7b2c8\u30da\u30a2\u30ea\u30d5\u30c8": "scheduled",
       "\u7b2c9\u30da\u30a2\u30ea\u30d5\u30c8": "closed"
     }
   },
@@ -31,11 +31,11 @@
   ],
   "name": "Hodaigi Mountain Resort",
   "timestamp": {
-    "lifts": 1798341364432,
-    "opening": 1798338618522,
-    "trails": 1798341364432,
+    "lifts": 1798408868358,
+    "opening": 1798407942222,
+    "trails": 1798408868358,
     "weather": 0,
-    "webcams": 1798341360584
+    "webcams": 1798408863408
   },
   "trails": {
     "list": [
@@ -62,12 +62,12 @@
       {
         "level": "green",
         "name": "\u7b2c2\u897f\u30b3\u30fc\u30b9",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "green",
         "name": "\u30d5\u30a1\u30df\u30ea\u30fc\u30b2\u30ec\u30f3\u30c7",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "blue",
@@ -77,7 +77,7 @@
       {
         "level": "blue",
         "name": "\u30b9\u30e9\u30ed\u30fc\u30e0\u30b3\u30fc\u30b9\u2461",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "black",
@@ -151,10 +151,10 @@
       }
     ],
     "stats": {
-      "closed": 20,
+      "closed": 18,
       "hold": 0,
-      "open": 1,
-      "scheduled": 1
+      "open": 0,
+      "scheduled": 4
     }
   }
 }
