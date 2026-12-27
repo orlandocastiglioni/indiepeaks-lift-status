@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-27T08:31:07Z",
+  "fetchedAt": "2026-12-27T08:45:07Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
-      "closed": 3,
+      "closed": 4,
       "hold": 0,
-      "open": 17,
+      "open": 25,
       "percentage": {
-        "closed": 7.8,
+        "closed": 10.5,
         "hold": 0,
-        "open": 44.7,
-        "scheduled": 47.3
+        "open": 65.7,
+        "scheduled": 23.6
       },
-      "scheduled": 18
+      "scheduled": 9
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "open",
@@ -23,36 +23,36 @@
       "Tk chalet neuf 2": "scheduled",
       "Tk chermeu": "scheduled",
       "Tk de chaux longe": "scheduled",
-      "Tk de covagnys": "scheduled",
+      "Tk de covagnys": "closed",
       "Tk des bossons": "closed",
       "Tk des contrebandiers": "scheduled",
       "Tk des coqs 1": "open",
       "Tk des coqs 2": "open",
       "Tk des coquelets": "open",
       "Tk des debutants": "open",
-      "Tk des poussinets": "closed",
+      "Tk des poussinets": "open",
       "Tk des poussins": "open",
       "Tk du douanier": "scheduled",
       "Tk du lac": "open",
-      "Tk du queyset": "scheduled",
-      "Tk du rubis": "scheduled",
+      "Tk du queyset": "open",
+      "Tk du rubis": "closed",
       "Tk du stade": "closed",
       "Tk onnaz": "scheduled",
       "Tk pre la vieille": "scheduled",
       "Tk tour de don": "scheduled",
-      "Ts de barbossine": "scheduled",
+      "Ts de barbossine": "open",
       "Ts petit-ch\u00e2tel": "open",
-      "Tsd chaux des ros\u00e9es": "scheduled",
+      "Tsd chaux des ros\u00e9es": "open",
       "Tsd conche": "open",
-      "Tsd de cornebois": "scheduled",
+      "Tsd de cornebois": "open",
       "Tsd de l'echo alpin": "open",
       "Tsd de pierre longue": "open",
       "Tsd de pr\u00e9 la joux": "open",
-      "Tsd des rochassons": "scheduled",
+      "Tsd des rochassons": "open",
       "Tsd du linga": "open",
       "Tsd gabelou": "open",
-      "Tsd les combes": "scheduled",
-      "Tsd morclan": "scheduled",
+      "Tsd les combes": "open",
+      "Tsd morclan": "open",
       "Tsd portes du soleil": "open"
     }
   },
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798359383233,
+    "lifts": 1798360291688,
     "opening": 1798359365715,
-    "trails": 1798359383232,
+    "trails": 1798360291688,
     "weather": 0,
-    "webcams": 1798359365715
+    "webcams": 1798360276905
   },
   "trails": {
     "list": [
@@ -182,7 +182,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Chermillon inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -194,7 +194,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La variante",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -212,7 +212,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "L'itin\u00e9raire superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -290,19 +290,19 @@
         "grade": "verte",
         "level": "green",
         "name": "Douanier",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Panoramique superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Douanier",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -320,19 +320,19 @@
         "grade": "rouge",
         "level": "black",
         "name": "Contrebandiers",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "L'epervier",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "L'ecureuil",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -392,7 +392,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La perdrix blanche superieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -434,19 +434,19 @@
         "grade": "rouge",
         "level": "black",
         "name": "Pr\u00e9 la joux inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Pr\u00e9 la joux intermediaire",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Les renards superieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
@@ -458,7 +458,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Les renards inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
@@ -494,7 +494,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Aire de luges super chatel",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "La franco suisse",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 3,
+      "closed": 8,
       "hold": 0,
-      "open": 38,
-      "scheduled": 35
+      "open": 48,
+      "scheduled": 20
     }
   }
 }
