@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-27T08:15:58Z",
+  "fetchedAt": "2026-12-27T08:31:07Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 0,
       "hold": 0,
-      "open": 6,
+      "open": 7,
       "percentage": {
-        "closed": 14.2,
+        "closed": 0,
         "hold": 0,
-        "open": 85.7,
+        "open": 100,
         "scheduled": 0
       },
       "scheduled": 0
@@ -18,7 +18,7 @@
     "status": {
       "F\u00f6rderband Rodelpark": "open",
       "Koblat": "open",
-      "Nebelhorn Gipfelbahn": "closed",
+      "Nebelhorn Gipfelbahn": "open",
       "Nebelhornbahn I": "open",
       "Nebelhornbahn II": "open",
       "Seealp-Lift": "open",
@@ -31,11 +31,11 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798358437531,
-    "opening": 1798354861931,
-    "trails": 1798358437531,
+    "lifts": 1798359390205,
+    "opening": 1798359365719,
+    "trails": 1798359390205,
     "weather": 0,
-    "webcams": 1798358415194
+    "webcams": 1798359365719
   },
   "trails": {
     "list": [
@@ -70,6 +70,12 @@
         "status": "open"
       },
       {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Talabfahrt-Seealpe",
+        "status": "open"
+      },
+      {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Seealp-Wintersportgel\u00e4nde",
@@ -85,12 +91,6 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Lifttrasse",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Talabfahrt-Seealpe",
         "status": "closed"
       },
       {
@@ -113,9 +113,9 @@
       }
     ],
     "stats": {
-      "closed": 5,
+      "closed": 4,
       "hold": 0,
-      "open": 7,
+      "open": 8,
       "scheduled": 0
     }
   }
