@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-23T15:15:14Z",
+  "fetchedAt": "2026-12-27T12:30:44Z",
   "href": "https://www.massresort.com/snow-sports/conditions-webcams/",
   "id": "massanutten",
   "lifts": {
     "stats": {
-      "closed": 8,
+      "closed": 2,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 100,
+        "closed": 25,
         "hold": 0,
         "open": 0,
-        "scheduled": 0
+        "scheduled": 75
       },
-      "scheduled": 0
+      "scheduled": 6
     },
     "status": {
-      "Creekside": "closed",
-      "Easy Rider": "closed",
+      "Creekside": "scheduled",
+      "Easy Rider": "scheduled",
       "Flying Carpet": "closed",
-      "Magic Carpet": "closed",
-      "Peak Express": "closed",
-      "Ridge Triple": "closed",
-      "Sunkid": "closed",
+      "Magic Carpet": "scheduled",
+      "Peak Express": "scheduled",
+      "Ridge Triple": "scheduled",
+      "Sunkid": "scheduled",
       "Windrow Rope Tow": "closed"
     }
   },
@@ -32,11 +32,11 @@
   ],
   "name": "Massanutten Resort",
   "timestamp": {
-    "lifts": 1798038119434,
-    "opening": 1798038057331,
-    "trails": 1798038119434,
+    "lifts": 1798373781852,
+    "opening": 1798371938281,
+    "trails": 1798373781851,
     "weather": 0,
-    "webcams": 1798038057331
+    "webcams": 1798373719739
   },
   "trails": {
     "list": [
@@ -48,7 +48,7 @@
       {
         "level": "green",
         "name": "Easy Street",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -58,17 +58,17 @@
       {
         "level": "green",
         "name": "Paul's Way",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Southern Comfort",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Upper Nutten-To-It",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -83,7 +83,7 @@
       {
         "level": "blue",
         "name": "Lower Showtime",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -108,7 +108,7 @@
       {
         "level": "blue",
         "name": "Upper Showtime",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -118,7 +118,7 @@
       {
         "level": "black",
         "name": "Lower Diamond Jim",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -133,7 +133,7 @@
       {
         "level": "black",
         "name": "Upper Diamond Jim",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -148,7 +148,7 @@
       {
         "level": "terrainPark",
         "name": "Lower Nutten-To-It",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "terrainPark",
@@ -157,9 +157,9 @@
       }
     ],
     "stats": {
-      "closed": 23,
+      "closed": 14,
       "hold": 0,
-      "open": 0,
+      "open": 9,
       "scheduled": 0
     }
   }
