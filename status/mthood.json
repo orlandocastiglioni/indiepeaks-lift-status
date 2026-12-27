@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T21:15:51Z",
+  "fetchedAt": "2026-12-27T21:45:34Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798405256369,
+    "lifts": 1798407028095,
     "opening": 1798403458457,
-    "trails": 1798405257844,
+    "trails": 1798407029236,
     "weather": 1798401653832,
-    "webcams": 1798405249812
+    "webcams": 1798407021500
   },
   "trails": {
     "list": [
@@ -145,6 +145,11 @@
       },
       {
         "level": "doubleBlack",
+        "name": "Jack's Woods",
+        "status": "open"
+      },
+      {
+        "level": "doubleBlack",
         "name": "1/2 Moon Bowl",
         "status": "closed"
       },
@@ -162,11 +167,6 @@
         "level": "doubleBlack",
         "name": "Heather Lift Line",
         "status": "scheduled"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Jack's Woods",
-        "status": "closed"
       },
       {
         "level": "doubleBlack",
@@ -205,9 +205,9 @@
       }
     ],
     "stats": {
-      "closed": 11,
+      "closed": 10,
       "hold": 0,
-      "open": 15,
+      "open": 16,
       "scheduled": 6
     }
   },
