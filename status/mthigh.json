@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-27T14:00:32Z",
+  "fetchedAt": "2026-12-27T16:30:02Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 21.4,
         "hold": 0,
-        "open": 0,
-        "scheduled": 78.5
+        "open": 7.1,
+        "scheduled": 71.4
       },
-      "scheduled": 11
+      "scheduled": 10
     },
     "status": {
       "Blue Ridge Express": "scheduled",
@@ -25,7 +25,7 @@
       "Exhibition": "scheduled",
       "Mountain High Express": "scheduled",
       "Moving Carpet East": "scheduled",
-      "Moving Carpet West Long": "scheduled",
+      "Moving Carpet West Long": "open",
       "Moving Carpet West Short": "scheduled",
       "On Standby": "scheduled",
       "Roadrunner": "scheduled",
@@ -38,11 +38,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1798379176846,
-    "opening": 1798379165675,
-    "trails": 1798379176845,
-    "weather": 1798372860757,
-    "webcams": 1798379165675
+    "lifts": 1798388175534,
+    "opening": 1798387242817,
+    "trails": 1798388175534,
+    "weather": 1798388173322,
+    "webcams": 1798388163927
   },
   "trails": {
     "list": [
@@ -305,11 +305,11 @@
     }
   },
   "weather": {
-    "conditions": "Clear",
+    "conditions": "Sunny",
     "date": "2026-12-27",
     "icon": [
       "basenone",
-      "icon-moon"
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -318,8 +318,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 37
+      "max": 53
     },
-    "text": "Clear, with a low around 37. Northwest wind around 5 mph."
+    "text": "Sunny, with a high near 53. Northeast wind 5 to 10 mph."
   }
 }
