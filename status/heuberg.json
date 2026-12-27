@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T08:30:09Z",
+  "fetchedAt": "2026-12-27T07:45:39Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "heuberg",
   "lifts": {
@@ -33,11 +33,11 @@
   ],
   "name": "Heuberg (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798272957954,
-    "opening": 1798269352055,
-    "trails": 1798272957954,
+    "lifts": 1798356684473,
+    "opening": 1798354861928,
+    "trails": 1798356684472,
     "weather": 0,
-    "webcams": 1798272935478
+    "webcams": 1798356663309
   },
   "trails": {
     "list": [
@@ -50,30 +50,36 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
+        "name": "Heuberg-Abfahrt",
+        "status": "scheduled"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
         "name": "Heubergmulde-Piste",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Sch\u00f6ntal-Piste",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Heuberg-Parsenn-Piste",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Parsenn-Heuberg-Piste",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "name": "Skikulipiste",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "name": "Zaferna Waldabfahrt",
@@ -89,12 +95,6 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Hubertus-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Heuberg-Abfahrt",
         "status": "closed"
       },
       {
@@ -129,10 +129,10 @@
       }
     ],
     "stats": {
-      "closed": 9,
+      "closed": 8,
       "hold": 0,
-      "open": 6,
-      "scheduled": 0
+      "open": 1,
+      "scheduled": 6
     }
   }
 }

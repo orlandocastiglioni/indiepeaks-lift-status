@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-26T09:30:59Z",
+  "fetchedAt": "2026-12-27T07:45:39Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 7,
+      "open": 2,
       "percentage": {
-        "closed": 0,
+        "closed": 14.2,
         "hold": 0,
-        "open": 100,
-        "scheduled": 0
+        "open": 28.5,
+        "scheduled": 57.1
       },
-      "scheduled": 0
+      "scheduled": 4
     },
     "status": {
-      "F\u00f6rderband Rodelpark": "open",
-      "Koblat": "open",
-      "Nebelhorn Gipfelbahn": "open",
+      "F\u00f6rderband Rodelpark": "scheduled",
+      "Koblat": "scheduled",
+      "Nebelhorn Gipfelbahn": "closed",
       "Nebelhornbahn I": "open",
       "Nebelhornbahn II": "open",
-      "Seealp-Lift": "open",
-      "Sonngehren": "open"
+      "Seealp-Lift": "scheduled",
+      "Sonngehren": "scheduled"
     }
   },
   "ll": [
@@ -31,11 +31,11 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798276572175,
-    "opening": 1798273817125,
-    "trails": 1798276572175,
+    "lifts": 1798356684473,
+    "opening": 1798354861931,
+    "trails": 1798356684473,
     "weather": 0,
-    "webcams": 1798276549209
+    "webcams": 1798356663311
   },
   "trails": {
     "list": [
@@ -43,54 +43,54 @@
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Nebelhorn-Gipfelhang",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Nebelhorn-Gipfelskiweg",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Gipfelmulde",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Pfannenh\u00f6lzle",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Sonngehren",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Talabfahrt-Seealpe",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Seealp-Wintersportgel\u00e4nde",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Route",
         "level": "black",
         "name": "Talabfahrt Oberstdorf Skiroute",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Lifttrasse",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Talabfahrt-Seealpe",
         "status": "closed"
       },
       {
@@ -113,10 +113,10 @@
       }
     ],
     "stats": {
-      "closed": 4,
+      "closed": 5,
       "hold": 0,
-      "open": 8,
-      "scheduled": 0
+      "open": 0,
+      "scheduled": 7
     }
   }
 }

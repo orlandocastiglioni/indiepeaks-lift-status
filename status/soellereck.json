@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-24T15:00:14Z",
+  "fetchedAt": "2026-12-27T07:45:39Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "soellereck",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 0,
       "hold": 0,
-      "open": 6,
+      "open": 7,
       "percentage": {
-        "closed": 14.2,
+        "closed": 0,
         "hold": 0,
-        "open": 85.7,
+        "open": 100,
         "scheduled": 0
       },
       "scheduled": 0
@@ -22,7 +22,7 @@
       "S\u00f6llereckbahn": "open",
       "S\u00f6llis Winterwelt 1": "open",
       "S\u00f6llis Winterwelt 2": "open",
-      "Wannenk\u00f6pflelift": "closed"
+      "Wannenk\u00f6pflelift": "open"
     }
   },
   "ll": [
@@ -31,14 +31,20 @@
   ],
   "name": "S\u00f6llereck (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798123548758,
-    "opening": 1798122627115,
-    "trails": 1798123548757,
+    "lifts": 1798356684473,
+    "opening": 1798354861933,
+    "trails": 1798356684473,
     "weather": 0,
-    "webcams": 1798123527866
+    "webcams": 1798356663313
   },
   "trails": {
     "list": [
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Zauberwald",
+        "status": "open"
+      },
       {
         "grade": "Piste Leicht",
         "level": "blue",
@@ -66,7 +72,19 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
+        "name": "Himmelfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
         "name": "H\u00f6llenritt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Wannebe",
         "status": "open"
       },
       {
@@ -90,38 +108,20 @@
       {
         "grade": "Piste Leicht",
         "level": "blue",
-        "name": "S\u00f6llis Winterwelt",
+        "name": "S\u00f6llis Home-Run",
         "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
-        "name": "Zauberwald",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Himmelfahrt",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Wannebe",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "S\u00f6llis Home-Run",
-        "status": "closed"
+        "name": "S\u00f6llis Winterwelt",
+        "status": "open"
       }
     ],
     "stats": {
-      "closed": 4,
+      "closed": 0,
       "hold": 0,
-      "open": 9,
+      "open": 13,
       "scheduled": 0
     }
   }
