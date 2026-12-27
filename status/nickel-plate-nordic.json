@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T15:15:37Z",
+  "fetchedAt": "2026-12-27T15:30:02Z",
   "href": "https://nickelplatenordic.org/",
   "id": "nickel-plate-nordic",
   "ll": [
@@ -10,12 +10,13 @@
   "timestamp": {
     "lifts": 0,
     "opening": 1798383619042,
-    "trails": 1798383648646,
+    "trails": 1798384570940,
     "weather": 0,
-    "webcams": 1798383619042
+    "webcams": 1798384540264
   },
   "trails": {
     "hazards": {
+      "Buck's East": true,
       "Buck's West": true,
       "Reimer's East": true,
       "Winter's Meadows": true
@@ -99,7 +100,7 @@
       {
         "level": "blue",
         "name": "Cannonball",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -169,7 +170,7 @@
       {
         "level": "blue",
         "name": "Buck's East",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -182,10 +183,10 @@
         "status": "open"
       }
     ],
-    "reportedAt": "2026-12-27T14:45:40.000Z",
+    "reportedAt": "2026-12-27T14:55:13.000Z",
     "stats": {
-      "closed": 4,
-      "hold": 3,
+      "closed": 3,
+      "hold": 4,
       "open": 25,
       "scheduled": 0
     }

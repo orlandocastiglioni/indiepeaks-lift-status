@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T03:30:37Z",
+  "fetchedAt": "2026-12-27T15:30:02Z",
   "href": "https://www.huffhills.com/snowreport",
   "id": "huff-hills",
   "lifts": {
@@ -28,38 +28,100 @@
   ],
   "name": "Huff Hills Ski Area",
   "timestamp": {
-    "lifts": 1798254927750,
-    "opening": 1798253157934,
-    "trails": 1798254927750,
+    "lifts": 1798384549634,
+    "opening": 1798383619040,
+    "trails": 1798384549634,
     "weather": 0,
-    "webcams": 1798254919859
+    "webcams": 1798384540262
   },
   "trails": {
-    "list": {
-      "Antelope": "closed",
-      "Bad Business": "closed",
-      "Badger": "closed",
-      "Big Rock": "closed",
-      "Buffalo Jump": "open",
-      "Bunny": "open",
-      "Cougar": "closed",
-      "Coyote": "closed",
-      "Donut Hole Hiking Area": "closed",
-      "Haux Hill": "open",
-      "Lower Lift Line": "closed",
-      "Pheasant Run": "open",
-      "Race Hill": "closed",
-      "Rattlesnake": "closed",
-      "Rattlesnake Glades": "closed",
-      "South Face": "closed",
-      "Uphill Traffic": "closed",
-      "Upper Lift Line": "closed",
-      "Wild Turkey": "closed"
-    },
+    "list": [
+      {
+        "name": "Bunny",
+        "status": "open"
+      },
+      {
+        "name": "Buffalo Jump",
+        "status": "open"
+      },
+      {
+        "name": "Haux Hill",
+        "status": "open"
+      },
+      {
+        "name": "Pheasant Run",
+        "status": "open"
+      },
+      {
+        "name": "Wild Turkey",
+        "status": "closed"
+      },
+      {
+        "name": "Rattlesnake",
+        "status": "closed"
+      },
+      {
+        "name": "Rattlesnake Glades",
+        "status": "closed"
+      },
+      {
+        "name": "Upper Lift Line",
+        "status": "closed"
+      },
+      {
+        "name": "Lower Lift Line",
+        "status": "closed"
+      },
+      {
+        "name": "Coyote",
+        "status": "closed"
+      },
+      {
+        "name": "South Face",
+        "status": "closed"
+      },
+      {
+        "name": "Race Hill",
+        "status": "closed"
+      },
+      {
+        "name": "Cougar",
+        "status": "closed"
+      },
+      {
+        "name": "Big Rock",
+        "status": "closed"
+      },
+      {
+        "name": "Badger",
+        "status": "closed"
+      },
+      {
+        "name": "Antelope",
+        "status": "closed"
+      },
+      {
+        "name": "Bad Business",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "Terrain Park",
+        "status": "open"
+      },
+      {
+        "name": "Uphill Traffic",
+        "status": "closed"
+      },
+      {
+        "name": "Donut Hole Hiking Area",
+        "status": "closed"
+      }
+    ],
     "stats": {
       "closed": 15,
       "hold": 0,
-      "open": 4,
+      "open": 5,
       "scheduled": 0
     }
   }
