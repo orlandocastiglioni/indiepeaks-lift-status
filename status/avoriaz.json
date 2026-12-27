@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-27T08:00:10Z",
+  "fetchedAt": "2026-12-27T08:15:58Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 4,
+      "open": 8,
       "percentage": {
         "closed": 2.8,
         "hold": 0,
-        "open": 11.4,
-        "scheduled": 85.7
+        "open": 22.8,
+        "scheduled": 74.2
       },
-      "scheduled": 30
+      "scheduled": 26
     },
     "status": {
       "Td4 choucas": "scheduled",
       "Td4 lindarets": "scheduled",
       "Td4 mossettes": "scheduled",
-      "Td4 zore": "scheduled",
+      "Td4 zore": "open",
       "Td6 brochaux": "scheduled",
       "Td6 cases": "scheduled",
       "Td6 chaux fleurie": "scheduled",
@@ -27,7 +27,7 @@
       "Td6 grandes combes": "scheduled",
       "Td6 lac-intrets": "scheduled",
       "Td6 lechere": "scheduled",
-      "Td6 proclou": "scheduled",
+      "Td6 proclou": "open",
       "Td6 prolays": "scheduled",
       "Td6 seraussaix": "scheduled",
       "Tk arare 2": "scheduled",
@@ -38,12 +38,12 @@
       "Tk chavanette 1": "scheduled",
       "Tk chavanette 2": "scheduled",
       "Tk des trashers": "scheduled",
-      "Tk dromonts 1": "scheduled",
+      "Tk dromonts 1": "open",
       "Tk dromonts 2": "open",
       "Tk ecoles 1": "scheduled",
       "Tk ecoles 2": "scheduled",
       "Tk prodains": "closed",
-      "Tlc ardent": "scheduled",
+      "Tlc ardent": "open",
       "Tlc super": "open",
       "Tph prodains 3s": "open",
       "Ts3 cubore montriond": "scheduled",
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798357560980,
+    "lifts": 1798358431137,
     "opening": 1798354861925,
-    "trails": 1798357560980,
+    "trails": 1798358431136,
     "weather": 0,
-    "webcams": 1798357544346
+    "webcams": 1798358415190
   },
   "trails": {
     "list": [
@@ -71,7 +71,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Aller chavanette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -137,13 +137,13 @@
         "grade": "verte",
         "level": "green",
         "name": "Lecherette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Abricotine",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -155,7 +155,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Cascade",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -167,13 +167,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Covagnes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Grand plan",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -191,13 +191,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Sapinette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Stade francois dides",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -239,7 +239,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Frontaliere snowcross",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "name": "Snowpark stash",
@@ -269,7 +269,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Proclou",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -293,19 +293,19 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Tetras",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Zore",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Plan des bolles",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Snowpark lil stash",
@@ -315,7 +315,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Champ ski plateau",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -327,7 +327,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Trashers",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -361,7 +361,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le crot",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -447,7 +447,7 @@
       },
       {
         "name": "Rando jordieres",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Rando montee de la becque",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 8,
+      "closed": 9,
       "hold": 0,
-      "open": 3,
-      "scheduled": 56
+      "open": 19,
+      "scheduled": 39
     }
   }
 }
