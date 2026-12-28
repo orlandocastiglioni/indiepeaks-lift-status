@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-28T06:30:32Z",
+  "fetchedAt": "2026-12-28T16:30:57Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 21.4,
         "hold": 0,
-        "open": 0,
-        "scheduled": 78.5
+        "open": 7.1,
+        "scheduled": 71.4
       },
-      "scheduled": 11
+      "scheduled": 10
     },
     "status": {
       "Blue Ridge Express": "scheduled",
@@ -25,7 +25,7 @@
       "Exhibition": "scheduled",
       "Mountain High Express": "scheduled",
       "Moving Carpet East": "scheduled",
-      "Moving Carpet West Long": "scheduled",
+      "Moving Carpet West Long": "open",
       "Moving Carpet West Short": "scheduled",
       "On Standby": "scheduled",
       "Roadrunner": "scheduled",
@@ -38,11 +38,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1798438561669,
-    "opening": 1798437640939,
-    "trails": 1798438561669,
-    "weather": 1798434956789,
-    "webcams": 1798438551728
+    "lifts": 1798474538727,
+    "opening": 1798474536449,
+    "trails": 1798474538727,
+    "weather": 1798474537849,
+    "webcams": 1798474536449
   },
   "trails": {
     "list": [
@@ -305,11 +305,11 @@
     }
   },
   "weather": {
-    "conditions": "Partly Cloudy",
+    "conditions": "Mostly Cloudy then Slight Chance Light Snow",
     "date": "2026-12-28",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -318,8 +318,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 35
+      "max": 48
     },
-    "text": "Partly cloudy, with a low around 35. North northeast wind around 5 mph."
+    "text": "A slight chance of snow after 4pm. Mostly cloudy, with a high near 48. South wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 20%."
   }
 }
