@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-28T21:45:44Z",
+  "fetchedAt": "2026-12-28T23:45:46Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 9,
+      "open": 8,
       "percentage": {
         "closed": 9,
         "hold": 0,
-        "open": 81.8,
-        "scheduled": 9
+        "open": 72.7,
+        "scheduled": 18.1
       },
-      "scheduled": 1
+      "scheduled": 2
     },
     "status": {
       "Ballroom Carpet": "open",
@@ -21,7 +21,7 @@
       "Cascade Express": "closed",
       "Daisy": "scheduled",
       "Easy Rider": "open",
-      "Heather": "open",
+      "Heather": "scheduled",
       "Hood River Express": "open",
       "Mt. Hood Express": "open",
       "Shooting Star Express": "open",
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798493462757,
-    "opening": 1798491624357,
-    "trails": 1798493464241,
-    "weather": 1798488072281,
-    "webcams": 1798493455686
+    "lifts": 1798500628925,
+    "opening": 1798498850525,
+    "trails": 1798500630257,
+    "weather": 1798496125219,
+    "webcams": 1798500622050
   },
   "trails": {
     "list": [
@@ -145,37 +145,12 @@
       },
       {
         "level": "doubleBlack",
-        "name": "Absolute Magnitude",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Heather Lift Line",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Jack's Woods",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Moon Bowl",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Pluto",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Twilight Bowl",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
         "name": "1/2 Moon Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Absolute Magnitude",
         "status": "closed"
       },
       {
@@ -185,7 +160,32 @@
       },
       {
         "level": "doubleBlack",
+        "name": "Heather Lift Line",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Jack's Woods",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Moon Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Pluto",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
         "name": "Silver Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Twilight Bowl",
         "status": "closed"
       },
       {
@@ -205,9 +205,9 @@
       }
     ],
     "stats": {
-      "closed": 6,
+      "closed": 12,
       "hold": 0,
-      "open": 21,
+      "open": 15,
       "scheduled": 5
     }
   },
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 35
     },
-    "text": "A slight chance of snow showers after 4pm. Mostly cloudy. High near 35, with temperatures falling to around 33 in the afternoon. Southeast wind 1 to 6 mph. Chance of precipitation is 20%."
+    "text": "A slight chance of snow showers after 4pm. Mostly cloudy. High near 35, with temperatures falling to around 33 in the afternoon. Southeast wind around 3 mph. Chance of precipitation is 20%."
   }
 }

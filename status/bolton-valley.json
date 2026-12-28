@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-27T13:45:57Z",
+  "fetchedAt": "2026-12-28T23:45:46Z",
   "href": "https://www.boltonvalley.com/winter/trail-maps-snow-reports/snow-reports/",
   "id": "bolton-valley",
   "lifts": {
     "stats": {
       "closed": 3,
-      "hold": 0,
-      "open": 3,
+      "hold": 1,
+      "open": 2,
       "percentage": {
         "closed": 50,
-        "hold": 0,
-        "open": 50,
+        "hold": 16.6,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
@@ -20,7 +20,7 @@
       "Mighty Mite": "open",
       "Snowflake": "closed",
       "Timberline": "closed",
-      "Vista": "open",
+      "Vista": "hold",
       "Wilderness": "closed"
     }
   },
@@ -30,11 +30,11 @@
   ],
   "name": "Bolton Valley",
   "timestamp": {
-    "lifts": 1798378212497,
-    "opening": 1798375562963,
-    "trails": 1798378212500,
-    "weather": 1798375569939,
-    "webcams": 1798378205332
+    "lifts": 1798500629491,
+    "opening": 1798497909540,
+    "trails": 1798500629494,
+    "weather": 1798493462472,
+    "webcams": 1798500622047
   },
   "trails": {
     "list": [
@@ -402,11 +402,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-27",
+    "conditions": "Rain And Snow",
+    "date": "2026-12-28",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.421673&lon=-72.84948",
@@ -415,8 +415,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 35
+      "max": 36
     },
-    "text": "Mostly cloudy, with a high near 35. West wind 1 to 5 mph."
+    "text": "Rain and snow. Cloudy, with a high near 36. Northeast wind around 21 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible."
   }
 }
