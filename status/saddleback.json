@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-27T21:15:51Z",
+  "fetchedAt": "2026-12-28T12:00:14Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 1,
+      "open": 0,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 16.6,
-        "scheduled": 83.3
+        "open": 0,
+        "scheduled": 100
       },
-      "scheduled": 5
+      "scheduled": 6
     },
     "status": {
       "Cupsuptic": "scheduled",
       "Kennebago": "scheduled",
       "Molly Chunkamunk": "scheduled",
       "Rangeley": "scheduled",
-      "Sandy": "open",
+      "Sandy": "scheduled",
       "South Branch": "scheduled"
     }
   },
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1798405265393,
-    "opening": 1798403458458,
-    "trails": 1798405265443,
-    "weather": 1798401654076,
-    "webcams": 1798405249813
+    "lifts": 1798458378694,
+    "opening": 1798458361861,
+    "trails": 1798458378681,
+    "weather": 1798457417604,
+    "webcams": 1798458361861
   },
   "trails": {
     "list": [
@@ -599,11 +599,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-27",
+    "conditions": "Chance Light Snow",
+    "date": "2026-12-28",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.983387&lon=-70.632965",
@@ -612,8 +612,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 39
+      "max": 33
     },
-    "text": "Mostly cloudy, with a high near 39. West wind around 0 mph."
+    "text": "A chance of snow between 10am and 1pm, then rain and snow. Cloudy, with a high near 33. Northeast wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible."
   }
 }
