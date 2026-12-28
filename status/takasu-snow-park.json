@@ -1,23 +1,25 @@
 {
-  "fetchedAt": "2026-12-08T00:45:24Z",
+  "fetchedAt": "2026-12-28T09:30:29Z",
   "href": "https://www.takasu.gr.jp/condition/",
   "id": "takasu-snow-park",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 50,
         "hold": 0,
-        "open": 0,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "SP\u30b4\u30f3\u30c9\u30e9": "closed",
-      "\u30c0\u30a4\u30e4\u30e2\u30f3\u30c9\u30af\u30ef\u30c3\u30c9": "closed"
+      "SP\u30b4\u30f3\u30c9\u30e9": "open",
+      "\u30c0\u30a4\u30e4\u30e2\u30f3\u30c9\u30af\u30ef\u30c3\u30c9": "open",
+      "\u30c1\u30e3\u30f3\u30d4\u30aa\u30f3\u30af\u30ef\u30c3\u30c9": "closed",
+      "\u30d1\u30ce\u30e9\u30de\u30af\u30ef\u30c3\u30c9": "closed"
     }
   },
   "ll": [
@@ -26,24 +28,144 @@
   ],
   "name": "Takasu Snow Park",
   "timestamp": {
-    "lifts": 1796689859109,
-    "opening": 1796688038796,
-    "trails": 1796689859109,
+    "lifts": 1798449373565,
+    "opening": 1798445768276,
+    "trails": 1798449373565,
     "weather": 0,
-    "webcams": 1796689850013
+    "webcams": 1798449361606
   },
   "trails": {
     "list": [
       {
+        "level": "green",
+        "name": "\u30d0\u30f3\u30d6\u30fc\u30b3\u30fc\u30b9\u4e0a\u90e8",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "\u30d0\u30f3\u30d6\u30fc\u30b3\u30fc\u30b9\u4e0b\u90e8",
+        "status": "hold"
+      },
+      {
+        "level": "green",
+        "name": "\u30d3\u30ae\u30ca\u30fc\u30ba\u30b3\u30fc\u30b9",
+        "status": "closed"
+      },
+      {
+        "level": "green",
+        "name": "\u30c0\u30a4\u30ca\u30df\u30c3\u30af\u30b3\u30fc\u30b9\u4e0b\u90e8",
+        "status": "closed"
+      },
+      {
         "level": "blue",
         "name": "\u30c0\u30a4\u30e4\u30e2\u30f3\u30c9\u30b3\u30fc\u30b9",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\u30d1\u30ce\u30e9\u30de\u30b3\u30fc\u30b9",
         "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "\u30c0\u30a4\u30ca\u30df\u30c3\u30af\u30b3\u30fc\u30b9\u4e0a\u90e8",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\u30b4\u30fc\u30eb\u30c9\u30b3\u30fc\u30b9",
+        "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "\u30b9\u30fc\u30d1\u30fc\u30b3\u30fc\u30b9",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\u30a8\u30ad\u30b9\u30d1\u30fc\u30c8\u30b3\u30fc\u30b9",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\u30c0\u30a4\u30ca\u30e9\u30f3\u30c9\u3068\u306e\u5c71\u9802\u5f80\u6765",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "\u30c1\u30e3\u30f3\u30d4\u30aa\u30f3\u30b3\u30fc\u30b9",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "\u30c1\u30e3\u30ec\u30f3\u30b8\u30b3\u30fc\u30b9",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "\u30a8\u30ad\u30b5\u30a4\u30c6\u30a3\u30f3\u30b0A\u30b3\u30fc\u30b9",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "\u30a8\u30ad\u30b5\u30a4\u30c6\u30a3\u30f3\u30b0B\u30b3\u30fc\u30b9",
+        "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "\u30c6\u30af\u30cb\u30ab\u30eb\u30b3\u30fc\u30b9",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "\u30ec\u30ae\u30e5\u30e9\u30fc\u30d1\u30a4\u30d7",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "\u30b9\u30fc\u30d1\u30fc\u30d1\u30a4\u30d7",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "MIXED UP BANKS",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "THE WAVE X",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "\u30c4\u30ea\u30fc\u30e9\u30f3\u6a45\uff08BUNA\uff09",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "\u30c4\u30ea\u30fc\u30e9\u30f3\u6962\uff08NARA\uff09",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "\u30c4\u30ea\u30fc\u30e9\u30f3\u6803\uff08TOCHI)",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "\u30c4\u30ea\u30fc\u30e9\u30f3\u685c\uff08SAKURA)",
+        "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "\u30d5\u30a1\u30df\u30ea\u30fc\u30b9\u30ce\u30fc\u30a8\u30ea\u30a2\u300cyukinos(\u30e6\u30ad\u30ce\u30b9)\u300d",
+        "status": "hold"
       }
     ],
     "stats": {
-      "closed": 1,
-      "hold": 0,
-      "open": 0,
+      "closed": 18,
+      "hold": 2,
+      "open": 5,
       "scheduled": 0
     }
   }
