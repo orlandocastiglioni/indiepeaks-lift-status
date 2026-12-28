@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-27T11:45:32Z",
+  "fetchedAt": "2026-12-28T18:00:28Z",
   "href": "https://www.cannonmt.com/trails-lifts",
   "id": "cannon",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 9,
       "hold": 0,
-      "open": 4,
+      "open": 0,
       "percentage": {
-        "closed": 55.5,
+        "closed": 100,
         "hold": 0,
-        "open": 44.4,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Brookside Triple": "open",
-      "Cannonball Quad Chair": "open",
-      "Eagle Cliff Triple Chair": "open",
+      "Brookside Triple": "closed",
+      "Cannonball Quad Chair": "closed",
+      "Eagle Cliff Triple Chair": "closed",
       "Huckerbrook Handle Tow": "closed",
       "Mittersill Double": "closed",
-      "Peabody Express Quad": "open",
+      "Peabody Express Quad": "closed",
       "Tuckerbrook Quad": "closed",
       "Valar T-Bar": "closed",
       "Zoomer Triple": "closed"
@@ -33,11 +33,11 @@
   ],
   "name": "Cannon",
   "timestamp": {
-    "lifts": 1798371061435,
-    "opening": 1798367463733,
-    "trails": 1798371061435,
-    "weather": 1798367469639,
-    "webcams": 1798371047474
+    "lifts": 1798479947989,
+    "opening": 1798477251101,
+    "trails": 1798479947989,
+    "weather": 1798477258536,
+    "webcams": 1798479933231
   },
   "trails": {
     "list": [
@@ -49,7 +49,7 @@
       {
         "level": "black",
         "name": "PROFILE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -64,7 +64,7 @@
       {
         "level": "blue",
         "name": "TRAMWAY",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -94,7 +94,7 @@
       {
         "level": "green",
         "name": "BROOKSIDE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -169,7 +169,7 @@
       {
         "level": "blue",
         "name": "EASY LINK",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -184,17 +184,17 @@
       {
         "level": "blue",
         "name": "UPPER GREMLIN",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "LOWER GREMLIN",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "LOWER CANNON",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -204,12 +204,12 @@
       {
         "level": "blue",
         "name": "LOWER RAVINE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "MIDDLE CANNON",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -224,12 +224,12 @@
       {
         "level": "blue",
         "name": "MIDDLE RAVINE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "MISSING LINK",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -249,7 +249,7 @@
       {
         "level": "blue",
         "name": "ROCK GARDEN",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -259,7 +259,7 @@
       {
         "level": "blue",
         "name": "SPOOKIE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -553,18 +553,18 @@
       }
     ],
     "stats": {
-      "closed": 89,
+      "closed": 102,
       "hold": 0,
-      "open": 13,
+      "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Partly Cloudy",
-    "date": "2026-12-27",
+    "conditions": "Light Snow",
+    "date": "2026-12-28",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.156452&lon=-71.698418",
@@ -573,8 +573,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 21
+      "max": 32
     },
-    "text": "Partly cloudy, with a low around 21. West wind 10 to 15 mph, with gusts as high as 25 mph."
+    "text": "Snow between 8am and 4pm, then rain and snow. Cloudy, with a high near 32. East wind 15 to 35 mph, with gusts as high as 55 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible."
   }
 }
