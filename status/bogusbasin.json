@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-27T18:30:22Z",
+  "fetchedAt": "2026-12-28T14:00:57Z",
   "href": "https://bogusbasin.org/your-mountain/trails-grooming/",
   "id": "bogusbasin",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 3,
       "hold": 0,
-      "open": 9,
+      "open": 7,
       "percentage": {
-        "closed": 10,
+        "closed": 30,
         "hold": 0,
-        "open": 90,
+        "open": 70,
         "scheduled": 0
       },
       "scheduled": 0
@@ -21,11 +21,11 @@
       "Deer Point Express": "open",
       "Discovery Carpet": "open",
       "Easy Rider Carpet": "open",
-      "Explorer Carpet": "open",
+      "Explorer Carpet": "closed",
       "Morning Star Express": "open",
       "Pine Creek Express": "open",
       "Showcase Chair": "closed",
-      "Superior Express": "open"
+      "Superior Express": "closed"
     }
   },
   "ll": [
@@ -34,11 +34,11 @@
   ],
   "name": "Bogus Basin",
   "timestamp": {
-    "lifts": 1798395353105,
-    "opening": 1798395340570,
-    "trails": 1798395353105,
-    "weather": 1798393565817,
-    "webcams": 1798395340570
+    "lifts": 1798465542421,
+    "opening": 1798464647962,
+    "trails": 1798465542421,
+    "weather": 1798464654757,
+    "webcams": 1798465528649
   },
   "trails": {
     "list": [
@@ -170,7 +170,7 @@
       {
         "level": "blue",
         "name": "Shindig",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "blue",
@@ -205,7 +205,7 @@
       {
         "level": "blue",
         "name": "Lower-Bonanza",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -220,12 +220,12 @@
       {
         "level": "blue",
         "name": "Smuggler Cut-off",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Corn Patch",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "black",
@@ -235,7 +235,7 @@
       {
         "level": "black",
         "name": "Majestic",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -250,22 +250,22 @@
       {
         "level": "black",
         "name": "Matchless",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Sunbeam",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Superior",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "War Eagle",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -275,57 +275,57 @@
       {
         "level": "doubleBlack",
         "name": "Tiger",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "doubleBlack",
         "name": "Liberty",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "doubleBlack",
         "name": "Last Chance",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "doubleBlack",
         "name": "Power Line",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "doubleBlack",
         "name": "Omar\u2019s Inspiration",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "doubleBlack",
         "name": "Greenie\u2019s Run",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
         "name": "Tempest",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Independence",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "black",
         "name": "Blackbird",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "level": "black",
         "name": "Lower Triumph",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Lower Majestic",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -509,18 +509,18 @@
       }
     ],
     "stats": {
-      "closed": 0,
+      "closed": 11,
       "hold": 0,
-      "open": 93,
-      "scheduled": 0
+      "open": 73,
+      "scheduled": 9
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
-    "date": "2026-12-27",
+    "conditions": "Partly Sunny",
+    "date": "2026-12-28",
     "icon": [
       "icon-cloud",
-      "icon-sunny"
+      "icon-windy icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.764&lon=-116.104",
@@ -529,8 +529,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 27
+      "max": 37
     },
-    "text": "Mostly sunny, with a high near 27. South southeast wind 2 to 9 mph."
+    "text": "Partly sunny. High near 37, with temperatures falling to around 33 in the afternoon. Southeast wind 20 to 24 mph, with gusts as high as 39 mph."
   }
 }
