@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-28T00:15:34Z",
+  "fetchedAt": "2026-12-28T05:15:44Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 5,
+      "open": 3,
       "percentage": {
         "closed": 21.4,
         "hold": 0,
-        "open": 35.7,
-        "scheduled": 42.8
+        "open": 21.4,
+        "scheduled": 57.1
       },
-      "scheduled": 6
+      "scheduled": 8
     },
     "status": {
       "Blue Ridge Express": "open",
       "Competition": "closed",
-      "Conquest": "open",
+      "Conquest": "scheduled",
       "Coyote": "open",
       "Discovery": "closed",
       "Easy Rider": "closed",
@@ -29,7 +29,7 @@
       "Moving Carpet West Short": "scheduled",
       "On Standby": "scheduled",
       "Roadrunner": "scheduled",
-      "Snowflake": "open"
+      "Snowflake": "scheduled"
     }
   },
   "ll": [
@@ -38,11 +38,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1798416069018,
-    "opening": 1798416060097,
-    "trails": 1798416069018,
-    "weather": 1798411574476,
-    "webcams": 1798416060097
+    "lifts": 1798434056742,
+    "opening": 1798433137087,
+    "trails": 1798434056742,
+    "weather": 1798427738968,
+    "webcams": 1798434047787
   },
   "trails": {
     "list": [
@@ -305,11 +305,11 @@
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2026-12-27",
+    "conditions": "Partly Cloudy",
+    "date": "2026-12-28",
     "icon": [
-      "basenone",
-      "icon-sun"
+      "icon-cloud",
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -318,8 +318,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 53
+      "max": 35
     },
-    "text": "Sunny, with a high near 53. Northeast wind around 5 mph."
+    "text": "Partly cloudy, with a low around 35. North northeast wind around 5 mph."
   }
 }
