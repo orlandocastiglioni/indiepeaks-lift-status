@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T08:15:58Z",
+  "fetchedAt": "2026-12-28T07:45:09Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "heuberg",
   "lifts": {
@@ -33,11 +33,11 @@
   ],
   "name": "Heuberg (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798358437531,
-    "opening": 1798354861928,
-    "trails": 1798358437531,
+    "lifts": 1798443086733,
+    "opening": 1798441234427,
+    "trails": 1798443086733,
     "weather": 0,
-    "webcams": 1798358415193
+    "webcams": 1798443065792
   },
   "trails": {
     "list": [
@@ -54,18 +54,6 @@
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Heubergmulde-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Sch\u00f6ntal-Piste",
-        "status": "open"
-      },
-      {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Heuberg-Parsenn-Piste",
@@ -78,8 +66,20 @@
         "status": "open"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Heubergmulde-Piste",
+        "status": "scheduled"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Sch\u00f6ntal-Piste",
+        "status": "scheduled"
+      },
+      {
         "name": "Skikulipiste",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "name": "Zaferna Waldabfahrt",
@@ -131,8 +131,8 @@
     "stats": {
       "closed": 8,
       "hold": 0,
-      "open": 7,
-      "scheduled": 0
+      "open": 4,
+      "scheduled": 3
     }
   }
 }
