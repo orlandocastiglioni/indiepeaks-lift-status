@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-28T02:30:51Z",
+  "fetchedAt": "2026-12-28T05:45:22Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 4,
+      "open": 2,
       "percentage": {
         "closed": 9,
         "hold": 0,
-        "open": 36.3,
-        "scheduled": 54.5
+        "open": 18.1,
+        "scheduled": 72.7
       },
-      "scheduled": 6
+      "scheduled": 8
     },
     "status": {
       "Ballroom Carpet": "open",
-      "Buttercup": "open",
+      "Buttercup": "scheduled",
       "Cascade Express": "closed",
-      "Daisy": "open",
+      "Daisy": "scheduled",
       "Easy Rider": "scheduled",
       "Heather": "scheduled",
       "Hood River Express": "scheduled",
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798424156301,
-    "opening": 1798424148731,
-    "trails": 1798424157440,
-    "weather": 1798416947710,
-    "webcams": 1798424148731
+    "lifts": 1798435856016,
+    "opening": 1798433137087,
+    "trails": 1798435857359,
+    "weather": 1798433145168,
+    "webcams": 1798435849353
   },
   "trails": {
     "list": [
@@ -213,10 +213,10 @@
   },
   "weather": {
     "conditions": "Mostly Cloudy",
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "icon": [
       "icon-cloud",
-      "icon-sunny"
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 32
+      "max": 25
     },
-    "text": "Mostly cloudy. High near 32, with temperatures falling to around 30 in the afternoon. East northeast wind around 7 mph, with gusts as high as 18 mph."
+    "text": "Mostly cloudy, with a low around 25. North wind around 14 mph, with gusts as high as 28 mph."
   }
 }
