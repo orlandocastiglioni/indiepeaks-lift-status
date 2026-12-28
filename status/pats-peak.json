@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-27T01:45:59Z",
+  "fetchedAt": "2026-12-28T01:30:34Z",
   "href": "https://www.patspeak.com/the-mountain/mountain-info/snow-report/",
   "id": "pats-peak",
   "lifts": {
     "stats": {
-      "closed": 5,
+      "closed": 11,
       "hold": 0,
-      "open": 6,
+      "open": 0,
       "percentage": {
-        "closed": 45.4,
+        "closed": 100,
         "hold": 0,
-        "open": 54.5,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Beginner Carpet": "open",
+      "Beginner Carpet": "closed",
       "Beginner Tow I": "closed",
-      "Bluster Carpet": "open",
+      "Bluster Carpet": "closed",
       "Cascade Basin Triple Chair": "closed",
       "F5 Tow": "closed",
       "Gusty JBar": "closed",
-      "Hurricane Quad Chair": "open",
-      "Peak Triple Chair": "open",
-      "Turbulence Triple Chair": "open",
-      "Valley Double Chair": "open",
+      "Hurricane Quad Chair": "closed",
+      "Peak Triple Chair": "closed",
+      "Turbulence Triple Chair": "closed",
+      "Valley Double Chair": "closed",
       "Vortex Double Chair": "closed"
     }
   },
@@ -35,11 +35,11 @@
   ],
   "name": "Pats Peak",
   "timestamp": {
-    "lifts": 1798335196701,
-    "opening": 1798333273576,
-    "trails": 1798335196701,
-    "weather": 1798330557719,
-    "webcams": 1798335014946
+    "lifts": 1798420687887,
+    "opening": 1798420514326,
+    "trails": 1798420687887,
+    "weather": 1798416947712,
+    "webcams": 1798420514326
   },
   "trails": {
     "list": [
@@ -66,12 +66,12 @@
       {
         "level": "blue",
         "name": "Duster",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Cyclone",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
@@ -81,12 +81,12 @@
       {
         "level": "green",
         "name": "Lower Tornado",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Squall Line",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -121,17 +121,17 @@
       {
         "level": "green",
         "name": "Beginners Area",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Bluster",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Gusty",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -141,12 +141,12 @@
       {
         "level": "green",
         "name": "Valley Slope",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Whisper",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -195,18 +195,18 @@
       }
     ],
     "stats": {
-      "closed": 21,
+      "closed": 30,
       "hold": 0,
-      "open": 9,
+      "open": 0,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-27",
+    "conditions": "Cloudy then Slight Chance Light Rain",
+    "date": "2026-12-28",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-rainy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.180679&lon=-71.833412",
@@ -215,8 +215,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 29
+      "max": 31
     },
-    "text": "Mostly cloudy, with a low around 29. Southwest wind 0 to 5 mph."
+    "text": "A slight chance of rain after 5am. Cloudy, with a low around 31. North wind 0 to 5 mph. Chance of precipitation is 20%."
   }
 }
