@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-28T09:30:29Z",
+  "fetchedAt": "2026-12-28T09:45:24Z",
   "href": "https://www.baqueira.es/es/estado-de-la-estacion",
   "id": "baqueira-beret",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 0,
       "hold": 0,
-      "open": 31,
+      "open": 32,
       "percentage": {
-        "closed": 2.7,
+        "closed": 0,
         "hold": 0,
-        "open": 86.1,
+        "open": 88.8,
         "scheduled": 11.1
       },
       "scheduled": 4
@@ -37,7 +37,7 @@
       "TS Argulls": "open",
       "TS Cap del Port": "open",
       "TS Esquir\u00f3s": "open",
-      "TS Manaud": "closed",
+      "TS Manaud": "open",
       "TS Solei": "open",
       "TS Teso dera Mina": "open",
       "TSD Blanhiblar": "open",
@@ -60,11 +60,11 @@
   ],
   "name": "Baqueira Beret",
   "timestamp": {
-    "lifts": 1798449374024,
+    "lifts": 1798450243250,
     "opening": 1798449361600,
-    "trails": 1798449374024,
+    "trails": 1798450243250,
     "weather": 0,
-    "webcams": 1798449361600
+    "webcams": 1798450232427
   },
   "trails": {
     "list": [
@@ -356,7 +356,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Comalada",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -861,10 +861,10 @@
       }
     ],
     "stats": {
-      "closed": 35,
+      "closed": 36,
       "hold": 0,
       "open": 95,
-      "scheduled": 3
+      "scheduled": 2
     }
   }
 }
