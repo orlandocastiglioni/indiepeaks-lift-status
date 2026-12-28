@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-28T14:00:57Z",
+  "fetchedAt": "2026-12-28T14:15:12Z",
   "href": "https://www.massresort.com/snow-sports/conditions-webcams/",
   "id": "massanutten",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 1,
-      "open": 0,
+      "open": 5,
       "percentage": {
         "closed": 25,
         "hold": 12.5,
-        "open": 0,
-        "scheduled": 62.5
+        "open": 62.5,
+        "scheduled": 0
       },
-      "scheduled": 5
+      "scheduled": 0
     },
     "status": {
-      "Creekside": "scheduled",
-      "Easy Rider": "scheduled",
+      "Creekside": "open",
+      "Easy Rider": "open",
       "Flying Carpet": "closed",
-      "Magic Carpet": "scheduled",
+      "Magic Carpet": "open",
       "Peak Express": "hold",
-      "Ridge Triple": "scheduled",
-      "Sunkid": "scheduled",
+      "Ridge Triple": "open",
+      "Sunkid": "open",
       "Windrow Rope Tow": "closed"
     }
   },
@@ -32,11 +32,11 @@
   ],
   "name": "Massanutten Resort",
   "timestamp": {
-    "lifts": 1798465593141,
-    "opening": 1798462826522,
-    "trails": 1798465593141,
+    "lifts": 1798466525633,
+    "opening": 1798466459171,
+    "trails": 1798466525633,
     "weather": 0,
-    "webcams": 1798465528651
+    "webcams": 1798466459171
   },
   "trails": {
     "list": [
@@ -68,7 +68,7 @@
       {
         "level": "green",
         "name": "Upper Nutten-To-It",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -157,9 +157,9 @@
       }
     ],
     "stats": {
-      "closed": 15,
+      "closed": 16,
       "hold": 0,
-      "open": 8,
+      "open": 7,
       "scheduled": 0
     }
   }
