@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-28T08:15:58Z",
+  "fetchedAt": "2026-12-28T08:30:51Z",
   "href": "https://leukerbad.ch",
   "id": "leukerbad-torrent",
   "lifts": {
-    "reportedAt": "2026-12-28T08:00:00.000Z",
+    "reportedAt": "2026-12-28T08:15:00.000Z",
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 7,
+      "open": 6,
       "percentage": {
-        "closed": 0,
+        "closed": 14.2,
         "hold": 0,
-        "open": 100,
+        "open": 85.7,
         "scheduled": 0
       },
       "scheduled": 0
@@ -20,7 +20,7 @@
       "A Leukerbad - Rinderh\u00fctte": "open",
       "B Flaschen - Torrentalp": "open",
       "C Torrentalp - Rinderh\u00fctte": "open",
-      "D Schwalbennest": "open",
+      "D Schwalbennest": "closed",
       "E Kumme": "open",
       "F Rinderhalde": "open",
       "I Rinderh\u00fctte Kinderland": "open"
@@ -32,11 +32,11 @@
   ],
   "name": "Leukerbad Torrent",
   "timestamp": {
-    "lifts": 1798444855463,
+    "lifts": 1798445776952,
     "opening": 1798444847463,
-    "trails": 1798444855463,
+    "trails": 1798445776951,
     "weather": 0,
-    "webcams": 1798444847464
+    "webcams": 1798445768271
   },
   "trails": {
     "list": [
@@ -68,7 +68,7 @@
         "grade": "schwarz",
         "level": "doubleBlack",
         "name": "3a Reservoir",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "schwarz",
@@ -80,13 +80,13 @@
         "grade": "blau",
         "level": "blue",
         "name": "5 Schwalbennest",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rot",
         "level": "black",
         "name": "7 Torrenthotel",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rot",
@@ -98,7 +98,7 @@
         "grade": "rot",
         "level": "black",
         "name": "9 Lingelen",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rot",
@@ -213,11 +213,11 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-28T08:00:00.000Z",
+    "reportedAt": "2026-12-28T08:15:00.000Z",
     "stats": {
-      "closed": 6,
+      "closed": 10,
       "hold": 0,
-      "open": 24,
+      "open": 20,
       "scheduled": 1
     }
   }

@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-28T08:00:41Z",
+  "fetchedAt": "2026-12-28T08:30:51Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 0,
-      "open": 7,
+      "open": 10,
       "percentage": {
         "closed": 15.3,
         "hold": 0,
-        "open": 53.8,
-        "scheduled": 30.7
+        "open": 76.9,
+        "scheduled": 7.6
       },
-      "scheduled": 4
+      "scheduled": 1
     },
     "status": {
-      "Fellhorn-Gipfelbahn": "scheduled",
+      "Fellhorn-Gipfelbahn": "open",
       "Fellhornbahn I": "closed",
       "Fellhornbahn II": "open",
       "Ideallift": "open",
       "Kanzelwandbahn": "open",
       "Kesslerlift": "open",
-      "M\u00f6serbahn": "scheduled",
-      "Scheidtobel": "scheduled",
+      "M\u00f6serbahn": "open",
+      "Scheidtobel": "open",
       "Schwandlift": "closed",
       "See-Eck Bahn": "open",
       "Swisscord": "scheduled",
@@ -37,14 +37,20 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798443937570,
-    "opening": 1798441234426,
-    "trails": 1798443937570,
+    "lifts": 1798445792603,
+    "opening": 1798444847462,
+    "trails": 1798445792601,
     "weather": 0,
-    "webcams": 1798443916464
+    "webcams": 1798445768270
   },
   "trails": {
     "list": [
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Schlappold-Abfahrt",
+        "status": "open"
+      },
       {
         "grade": "Piste Leicht",
         "level": "blue",
@@ -64,6 +70,42 @@
         "status": "open"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Heubichl-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "M\u00f6ser-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Damenabfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Obere Geren-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Walsergund-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Standard-Piste",
+        "status": "open"
+      },
+      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Buckelpiste Haushang",
@@ -76,69 +118,27 @@
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Faistenoy-Abfahrt",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Schlappold-Abfahrt",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Heubichl-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "M\u00f6ser-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Damenabfahrt",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Obere Geren-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Walsergund-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Standard-Piste",
-        "status": "scheduled"
-      },
-      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "M\u00f6serroute",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Route Schwer",
         "level": "doubleBlack",
         "name": "Route Katzenkopf",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Bierenwangpiste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Faistenoy-Abfahrt",
         "status": "scheduled"
       },
       {
@@ -215,8 +215,8 @@
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 10,
-      "scheduled": 11
+      "open": 20,
+      "scheduled": 1
     }
   }
 }
