@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T08:00:02Z",
+  "fetchedAt": "2026-12-29T08:15:14Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/abondance/",
   "id": "abondance",
   "lifts": {
@@ -17,12 +17,12 @@
     },
     "status": {
       "Tapis des lutins": "closed",
-      "Tc de l'essert": "scheduled",
+      "Tc de l'essert": "open",
       "Tk a corde du brion": "scheduled",
       "Tk de covagny": "closed",
       "Tk follys": "scheduled",
       "Tk grand fremoux": "scheduled",
-      "Tk la corne 2": "open",
+      "Tk la corne 2": "scheduled",
       "Tk le lac": "closed",
       "Tk petit fremoux": "scheduled"
     }
@@ -33,11 +33,11 @@
   ],
   "name": "Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798530364257,
+    "lifts": 1798531224147,
     "opening": 1798530349563,
-    "trails": 1798530364256,
+    "trails": 1798531224147,
     "weather": 0,
-    "webcams": 1798529417841
+    "webcams": 1798531210508
   },
   "trails": {
     "list": [
@@ -69,7 +69,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Corne bleue",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -87,7 +87,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La chaux",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -117,13 +117,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Corne rouge",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Corne noire",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "name": "Friend's zone",
@@ -181,8 +181,8 @@
     "stats": {
       "closed": 11,
       "hold": 0,
-      "open": 7,
-      "scheduled": 7
+      "open": 3,
+      "scheduled": 11
     }
   }
 }
