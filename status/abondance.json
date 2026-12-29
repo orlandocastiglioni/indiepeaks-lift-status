@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-29T09:30:51Z",
+  "fetchedAt": "2026-12-29T15:15:14Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/abondance/",
   "id": "abondance",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 5,
+      "open": 4,
       "percentage": {
         "closed": 44.4,
         "hold": 0,
-        "open": 55.5,
-        "scheduled": 0
+        "open": 44.4,
+        "scheduled": 11.1
       },
-      "scheduled": 0
+      "scheduled": 1
     },
     "status": {
       "Tapis des lutins": "closed",
@@ -22,7 +22,7 @@
       "Tk de covagny": "closed",
       "Tk follys": "closed",
       "Tk grand fremoux": "open",
-      "Tk la corne 2": "open",
+      "Tk la corne 2": "scheduled",
       "Tk le lac": "closed",
       "Tk petit fremoux": "open"
     }
@@ -33,11 +33,11 @@
   ],
   "name": "Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798535757926,
-    "opening": 1798533952842,
-    "trails": 1798535757926,
+    "lifts": 1798556478157,
+    "opening": 1798556465049,
+    "trails": 1798556478157,
     "weather": 0,
-    "webcams": 1798535744095
+    "webcams": 1798556465049
   },
   "trails": {
     "list": [
@@ -69,7 +69,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Corne bleue",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -87,7 +87,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La chaux",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "bleue",
@@ -117,13 +117,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Corne rouge",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Corne noire",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "name": "Friend's zone",
@@ -181,8 +181,8 @@
     "stats": {
       "closed": 12,
       "hold": 0,
-      "open": 13,
-      "scheduled": 0
+      "open": 9,
+      "scheduled": 4
     }
   }
 }
