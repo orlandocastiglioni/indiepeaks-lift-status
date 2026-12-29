@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-29T12:30:54Z",
+  "fetchedAt": "2026-12-29T13:45:22Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 0,
-        "scheduled": 100
+        "open": 66.6,
+        "scheduled": 33.3
       },
-      "scheduled": 6
+      "scheduled": 2
     },
     "status": {
       "Cupsuptic": "scheduled",
-      "Kennebago": "scheduled",
+      "Kennebago": "open",
       "Molly Chunkamunk": "scheduled",
-      "Rangeley": "scheduled",
-      "Sandy": "scheduled",
-      "South Branch": "scheduled"
+      "Rangeley": "open",
+      "Sandy": "open",
+      "South Branch": "open"
     }
   },
   "ll": [
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1798546540017,
-    "opening": 1798543813000,
-    "trails": 1798546540026,
-    "weather": 1798543819740,
-    "webcams": 1798546525447
+    "lifts": 1798551056128,
+    "opening": 1798547476541,
+    "trails": 1798551056136,
+    "weather": 1798551047897,
+    "webcams": 1798551040968
   },
   "trails": {
     "list": [
@@ -166,7 +166,7 @@
       {
         "level": "green",
         "name": "Royal Tiger",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -592,14 +592,14 @@
       }
     ],
     "stats": {
-      "closed": 31,
+      "closed": 30,
       "hold": 0,
-      "open": 14,
+      "open": 15,
       "scheduled": 66
     }
   },
   "weather": {
-    "conditions": "Rain And Snow",
+    "conditions": "Rain And Snow Likely then Rain And Snow",
     "date": "2026-12-29",
     "icon": [
       "basecloud",
@@ -614,6 +614,6 @@
     "temperature": {
       "max": 36
     },
-    "text": "Rain and snow before 8am, then rain and snow likely between 8am and 9am, then rain and snow between 9am and 4pm. Mostly cloudy, with a high near 36. North wind 5 to 10 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible."
+    "text": "Rain and snow likely before 9am, then rain and snow between 9am and 4pm. Mostly cloudy, with a high near 36. North wind 5 to 10 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
   }
 }
