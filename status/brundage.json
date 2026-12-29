@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-28T19:45:42Z",
+  "fetchedAt": "2026-12-29T03:30:39Z",
   "href": "https://brundage.com/grooming-report/",
   "id": "brundage",
   "lifts": {
     "stats": {
-      "closed": 0,
-      "hold": 1,
+      "closed": 1,
+      "hold": 0,
       "open": 6,
       "percentage": {
-        "closed": 0,
-        "hold": 14.2,
+        "closed": 14.2,
+        "hold": 0,
         "open": 85.7,
         "scheduled": 0
       },
@@ -20,7 +20,7 @@
       "Blue Bird Express": "open",
       "Centennial Express": "open",
       "Easy Rider Conveyor": "open",
-      "Easy Street Triple Chair Lift": "hold",
+      "Easy Street Triple Chair Lift": "closed",
       "Hidden Valley": "open",
       "Lakeview Triple": "open"
     }
@@ -31,11 +31,11 @@
   ],
   "name": "Brundage Mountain Resort",
   "timestamp": {
-    "lifts": 1798486342332,
-    "opening": 1798486218742,
-    "trails": 1798486342332,
+    "lifts": 1798514255624,
+    "opening": 1798514133936,
+    "trails": 1798514255624,
     "weather": 0,
-    "webcams": 1798486218742
+    "webcams": 1798514133936
   },
   "trails": {
     "list": [
@@ -292,27 +292,27 @@
       {
         "level": "green",
         "name": "Easy Street",
-        "status": "hold"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Tater Tot",
-        "status": "hold"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "French Fry",
-        "status": "hold"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Pizza Pie",
-        "status": "hold"
+        "status": "closed"
       },
       {
         "level": "terrainPark",
         "name": "Roller Coaster Terrain Park",
-        "status": "hold"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -396,8 +396,8 @@
       }
     ],
     "stats": {
-      "closed": 0,
-      "hold": 5,
+      "closed": 5,
+      "hold": 0,
       "open": 64,
       "scheduled": 2
     }
