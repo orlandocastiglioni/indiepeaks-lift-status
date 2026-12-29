@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-29T12:45:07Z",
+  "fetchedAt": "2026-12-29T14:45:44Z",
   "href": "https://www.crystalmountain.com/ski/cams-conditions/mountain-report",
   "id": "crystal-mountain-mi",
   "lifts": {
     "stats": {
       "closed": 3,
-      "hold": 0,
-      "open": 5,
+      "hold": 1,
+      "open": 4,
       "percentage": {
         "closed": 37.5,
-        "hold": 0,
-        "open": 62.5,
+        "hold": 12.5,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,7 +19,7 @@
       "Backyard Triple": "closed",
       "Buck Quad": "open",
       "Crystal Clipper Quad": "open",
-      "Loki Quad": "open",
+      "Loki Quad": "hold",
       "Long Carpet": "open",
       "North Face Quad": "closed",
       "Ridge Triple": "closed",
@@ -32,11 +32,11 @@
   ],
   "name": "Crystal Mountain",
   "timestamp": {
-    "lifts": 1798547465310,
-    "opening": 1798544764025,
-    "trails": 1798547465310,
+    "lifts": 1798554680250,
+    "opening": 1798552862674,
+    "trails": 1798554680250,
     "weather": 0,
-    "webcams": 1798547456009
+    "webcams": 1798554664036
   },
   "trails": {
     "list": [
@@ -102,11 +102,6 @@
       },
       {
         "level": "green",
-        "name": "Jester's Alley",
-        "status": "open"
-      },
-      {
-        "level": "green",
         "name": "Main Street",
         "status": "open"
       },
@@ -129,6 +124,11 @@
         "level": "terrainPark",
         "name": "Basin Street",
         "status": "closed"
+      },
+      {
+        "level": "terrainPark",
+        "name": "Jester's Alley",
+        "status": "open"
       },
       {
         "level": "green",
