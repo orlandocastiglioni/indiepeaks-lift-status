@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-29T16:00:24Z",
+  "fetchedAt": "2026-12-29T16:30:32Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/la-chapelle-dabondance/",
   "id": "la-chapelle-dabondance",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 1,
+      "open": 0,
       "percentage": {
         "closed": 33.3,
         "hold": 0,
-        "open": 11.1,
-        "scheduled": 55.5
+        "open": 0,
+        "scheduled": 66.6
       },
-      "scheduled": 5
+      "scheduled": 6
     },
     "status": {
       "Tc la panthiaz": "scheduled",
       "Tk la combe": "closed",
       "Tk le bambi": "scheduled",
-      "Tk le dahu": "open",
+      "Tk le dahu": "scheduled",
       "Tk les pres 1": "closed",
       "Tk les pres 2": "closed",
       "Ts de braitaz": "scheduled",
@@ -33,11 +33,11 @@
   ],
   "name": "La Chapelle d'Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798559171114,
-    "opening": 1798556465054,
-    "trails": 1798559171114,
+    "lifts": 1798560945111,
+    "opening": 1798560929457,
+    "trails": 1798560945111,
     "weather": 0,
-    "webcams": 1798559156988
+    "webcams": 1798560028108
   },
   "trails": {
     "list": [
@@ -63,7 +63,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Blanchot haut",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -87,7 +87,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Lynx",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "verte",
@@ -99,13 +99,13 @@
         "grade": "verte",
         "level": "green",
         "name": "Dahu",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Ourson",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "verte",
@@ -199,9 +199,9 @@
       }
     ],
     "stats": {
-      "closed": 2,
+      "closed": 6,
       "hold": 0,
-      "open": 9,
+      "open": 5,
       "scheduled": 15
     }
   }
