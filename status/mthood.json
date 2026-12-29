@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-29T16:00:24Z",
+  "fetchedAt": "2026-12-29T17:00:59Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 9,
         "hold": 0,
-        "open": 0,
-        "scheduled": 90.9
+        "open": 9,
+        "scheduled": 81.8
       },
-      "scheduled": 10
+      "scheduled": 9
     },
     "status": {
       "Ballroom Carpet": "scheduled",
@@ -22,7 +22,7 @@
       "Daisy": "scheduled",
       "Easy Rider": "scheduled",
       "Heather": "scheduled",
-      "Hood River Express": "scheduled",
+      "Hood River Express": "open",
       "Mt. Hood Express": "scheduled",
       "Shooting Star Express": "scheduled",
       "Stadium Express": "scheduled",
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798559164256,
+    "lifts": 1798562748417,
     "opening": 1798559156995,
-    "trails": 1798559165919,
-    "weather": 1798552869116,
-    "webcams": 1798559156995
+    "trails": 1798562750077,
+    "weather": 1798560936945,
+    "webcams": 1798562740969
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
+    "conditions": "Heavy Snow",
     "date": "2026-12-29",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 28
+      "max": 32
     },
-    "text": "Mostly cloudy. Low around 28, with temperatures rising to around 30 overnight. South southwest wind around 2 mph."
+    "text": "Snow after 11am. Mostly cloudy, with a high near 32. East southeast wind 6 to 12 mph, with gusts as high as 28 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible."
   }
 }
