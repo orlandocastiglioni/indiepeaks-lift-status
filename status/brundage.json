@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T14:15:32Z",
+  "fetchedAt": "2026-12-29T14:30:59Z",
   "href": "https://brundage.com/grooming-report/",
   "id": "brundage",
   "lifts": {
@@ -31,11 +31,11 @@
   ],
   "name": "Brundage Mountain Resort",
   "timestamp": {
-    "lifts": 1798552988127,
+    "lifts": 1798553870042,
     "opening": 1798552862674,
-    "trails": 1798552988127,
+    "trails": 1798553870042,
     "weather": 0,
-    "webcams": 1798551931864
+    "webcams": 1798553743240
   },
   "trails": {
     "list": [
@@ -210,6 +210,26 @@
         "status": "open"
       },
       {
+        "level": "green",
+        "name": "Tater Tot",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "French Fry",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Pizza Pie",
+        "status": "open"
+      },
+      {
+        "level": "terrainPark",
+        "name": "Roller Coaster Terrain Park",
+        "status": "open"
+      },
+      {
         "level": "black",
         "name": "North of North",
         "status": "open"
@@ -295,26 +315,6 @@
         "status": "open"
       },
       {
-        "level": "green",
-        "name": "Tater Tot",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "French Fry",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Pizza Pie",
-        "status": "closed"
-      },
-      {
-        "level": "terrainPark",
-        "name": "Roller Coaster Terrain Park",
-        "status": "closed"
-      },
-      {
         "level": "blue",
         "name": "Kickback",
         "status": "open"
@@ -396,9 +396,9 @@
       }
     ],
     "stats": {
-      "closed": 4,
+      "closed": 0,
       "hold": 0,
-      "open": 65,
+      "open": 69,
       "scheduled": 2
     }
   }

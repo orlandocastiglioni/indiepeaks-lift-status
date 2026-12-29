@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T21:45:34Z",
+  "fetchedAt": "2026-12-29T14:30:59Z",
   "href": "https://www.smuggs.com/conditions/winter-report/",
   "id": "smuggs",
   "lifts": {
@@ -32,11 +32,11 @@
   ],
   "name": "Smugglers' Notch",
   "timestamp": {
-    "lifts": 1798407028233,
-    "opening": 1798403458459,
-    "trails": 1798407030125,
-    "weather": 1798401653203,
-    "webcams": 1798407021513
+    "lifts": 1798553750121,
+    "opening": 1798551931869,
+    "trails": 1798553751419,
+    "weather": 1798551047902,
+    "webcams": 1798553743245
   },
   "trails": {
     "list": [
@@ -313,7 +313,7 @@
       {
         "level": "blue",
         "name": "Dan\u2019s Ford",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -323,7 +323,7 @@
       {
         "level": "blue",
         "name": "Father Bob\u2019s",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -358,7 +358,7 @@
       {
         "level": "blue",
         "name": "Lower F.I.S.",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -368,7 +368,7 @@
       {
         "level": "blue",
         "name": "McPherson\u2019s",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -457,18 +457,18 @@
       }
     ],
     "stats": {
-      "closed": 78,
+      "closed": 74,
       "hold": 0,
-      "open": 5,
+      "open": 9,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Cloudy",
-    "date": "2026-12-27",
+    "conditions": "Light Snow",
+    "date": "2026-12-29",
     "icon": [
-      "basenone",
-      "icon-cloud"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.589092&lon=-72.78833",
@@ -477,8 +477,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 39
+      "max": 31
     },
-    "text": "Cloudy, with a high near 39. Northwest wind around 1 mph."
+    "text": "Snow. Cloudy, with a high near 31. Northwest wind 13 to 21 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible."
   }
 }
