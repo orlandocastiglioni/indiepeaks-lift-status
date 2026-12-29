@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-28T19:00:47Z",
+  "fetchedAt": "2026-12-29T14:00:52Z",
   "href": "https://www.mtspokane.com/trail-maps",
   "id": "mt-spokane",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 0,
+        "closed": 12.5,
         "hold": 0,
         "open": 0,
-        "scheduled": 100
+        "scheduled": 87.5
       },
-      "scheduled": 8
+      "scheduled": 7
     },
     "status": {
       "Beginner's Luck, Chair 5": "scheduled",
       "Half Hitch Handle Tow": "scheduled",
       "Hidden Treasure, Chair 4": "scheduled",
-      "Illuminator, Chair 2": "scheduled",
+      "Illuminator, Chair 2": "closed",
       "Northwood, Chair 6": "scheduled",
       "Parkway Express, Chair 3": "scheduled",
       "Sunkid Conveyor": "scheduled",
@@ -32,11 +32,11 @@
   ],
   "name": "Mt Spokane",
   "timestamp": {
-    "lifts": 1798483558666,
-    "opening": 1798482656075,
-    "trails": 1798483558665,
-    "weather": 1798480842545,
-    "webcams": 1798483546727
+    "lifts": 1798551945927,
+    "opening": 1798551931867,
+    "trails": 1798551945927,
+    "weather": 1798544771433,
+    "webcams": 1798551931867
   },
   "trails": {
     "list": {
@@ -111,11 +111,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
-    "date": "2026-12-28",
+    "conditions": "Mostly Cloudy",
+    "date": "2026-12-29",
     "icon": [
       "icon-cloud",
-      "icon-sunny"
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=47.921261&lon=-117.096107",
@@ -124,8 +124,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 32
+      "max": 24
     },
-    "text": "Mostly sunny. High near 32, with temperatures falling to around 28 in the afternoon. South wind 6 to 9 mph."
+    "text": "Mostly cloudy, with a low around 24. South wind around 8 mph."
   }
 }
