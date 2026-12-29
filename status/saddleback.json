@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-29T17:00:59Z",
+  "fetchedAt": "2026-12-29T21:15:37Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 4,
+      "open": 0,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 66.6,
-        "scheduled": 33.3
+        "open": 0,
+        "scheduled": 100
       },
-      "scheduled": 2
+      "scheduled": 6
     },
     "status": {
       "Cupsuptic": "scheduled",
-      "Kennebago": "open",
+      "Kennebago": "scheduled",
       "Molly Chunkamunk": "scheduled",
-      "Rangeley": "open",
-      "Sandy": "open",
-      "South Branch": "open"
+      "Rangeley": "scheduled",
+      "Sandy": "scheduled",
+      "South Branch": "scheduled"
     }
   },
   "ll": [
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1798562757848,
-    "opening": 1798559156997,
-    "trails": 1798562758582,
-    "weather": 1798558290119,
-    "webcams": 1798562740970
+    "lifts": 1798578060708,
+    "opening": 1798577144339,
+    "trails": 1798578060697,
+    "weather": 1798574477724,
+    "webcams": 1798578044976
   },
   "trails": {
     "list": [
@@ -599,11 +599,11 @@
     }
   },
   "weather": {
-    "conditions": "Snow Showers",
+    "conditions": "Mostly Cloudy",
     "date": "2026-12-29",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.983387&lon=-70.632965",
@@ -614,6 +614,6 @@
     "temperature": {
       "max": 33
     },
-    "text": "Snow showers before 11am, then rain and snow showers likely between 11am and 4pm. Mostly cloudy. High near 33, with temperatures falling to around 27 in the afternoon. North wind 5 to 10 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible."
+    "text": "Mostly cloudy, with a high near 33. Northwest wind 5 to 10 mph. New rainfall amounts less than a tenth of an inch possible."
   }
 }
