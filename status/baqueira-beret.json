@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-29T08:30:57Z",
+  "fetchedAt": "2026-12-29T08:45:47Z",
   "href": "https://www.baqueira.es/es/estado-de-la-estacion",
   "id": "baqueira-beret",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
       "open": 35,
       "percentage": {
-        "closed": 0,
+        "closed": 2.7,
         "hold": 0,
         "open": 97.2,
-        "scheduled": 2.7
+        "scheduled": 0
       },
-      "scheduled": 1
+      "scheduled": 0
     },
     "status": {
       "CT Bosque": "open",
@@ -27,7 +27,7 @@
       "TC Baqueira": "open",
       "TCD Dossau": "open",
       "TCD Saboredo": "open",
-      "TQ Baciver": "scheduled",
+      "TQ Baciver": "closed",
       "TQ Costarj\u00e0s": "open",
       "TQ Fern\u00e1ndez Ochoa": "open",
       "TQ Pla de Beret": "open",
@@ -60,11 +60,11 @@
   ],
   "name": "Baqueira Beret",
   "timestamp": {
-    "lifts": 1798532132317,
+    "lifts": 1798533072156,
     "opening": 1798530349563,
-    "trails": 1798532132317,
+    "trails": 1798533072156,
     "weather": 0,
-    "webcams": 1798532121261
+    "webcams": 1798533061930
   },
   "trails": {
     "list": [
@@ -433,13 +433,13 @@
         "grade": "azul",
         "level": "blue",
         "name": "Molins",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "roja",
         "level": "black",
         "name": "Montgarri",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "roja",
@@ -861,9 +861,9 @@
       }
     ],
     "stats": {
-      "closed": 37,
+      "closed": 39,
       "hold": 0,
-      "open": 90,
+      "open": 88,
       "scheduled": 6
     }
   }

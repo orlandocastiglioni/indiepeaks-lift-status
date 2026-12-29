@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-29T08:30:57Z",
+  "fetchedAt": "2026-12-29T08:45:47Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/abondance/",
   "id": "abondance",
   "lifts": {
     "stats": {
-      "closed": 3,
+      "closed": 4,
       "hold": 0,
       "open": 5,
       "percentage": {
-        "closed": 33.3,
+        "closed": 44.4,
         "hold": 0,
         "open": 55.5,
-        "scheduled": 11.1
+        "scheduled": 0
       },
-      "scheduled": 1
+      "scheduled": 0
     },
     "status": {
       "Tapis des lutins": "closed",
       "Tc de l'essert": "open",
       "Tk a corde du brion": "open",
       "Tk de covagny": "closed",
-      "Tk follys": "scheduled",
+      "Tk follys": "closed",
       "Tk grand fremoux": "open",
       "Tk la corne 2": "open",
       "Tk le lac": "closed",
@@ -33,11 +33,11 @@
   ],
   "name": "Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798532135200,
+    "lifts": 1798533075159,
     "opening": 1798530349563,
-    "trails": 1798532135200,
+    "trails": 1798533075159,
     "weather": 0,
-    "webcams": 1798532121261
+    "webcams": 1798533061930
   },
   "trails": {
     "list": [
@@ -81,7 +81,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "L'ecuelle",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -93,7 +93,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La variante",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -105,7 +105,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les follys",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -179,10 +179,10 @@
       }
     ],
     "stats": {
-      "closed": 11,
+      "closed": 12,
       "hold": 0,
-      "open": 11,
-      "scheduled": 3
+      "open": 12,
+      "scheduled": 1
     }
   }
 }

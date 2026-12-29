@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-29T08:30:57Z",
+  "fetchedAt": "2026-12-29T08:45:47Z",
   "href": "https://www.lesgets.com/live/",
   "id": "les-gets",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 0,
-      "open": 9,
+      "open": 16,
       "percentage": {
         "closed": 8.6,
         "hold": 0,
-        "open": 39.1,
-        "scheduled": 52.1
+        "open": 69.5,
+        "scheduled": 21.7
       },
-      "scheduled": 12
+      "scheduled": 5
     },
     "status": {
       "Fil-neige ebauds": "scheduled",
@@ -21,24 +21,24 @@
       "Tapis platais": "scheduled",
       "Tc chavannes": "open",
       "Tc chery": "open",
-      "Telecorde mouille au ble": "scheduled",
+      "Telecorde mouille au ble": "open",
       "Tk boule de gomme": "closed",
       "Tk grand cry": "scheduled",
       "Tk mouille au roi": "scheduled",
       "Tk stade": "closed",
-      "Tk tete des crets": "scheduled",
+      "Tk tete des crets": "open",
       "Tk turche": "open",
-      "Tk vieux chene": "open",
-      "Ts chery nord": "scheduled",
+      "Tk vieux chene": "scheduled",
+      "Ts chery nord": "open",
       "Ts croix": "open",
-      "Ts folliets du golf": "scheduled",
-      "Ts planeys": "scheduled",
+      "Ts folliets du golf": "open",
+      "Ts planeys": "open",
       "Tsd chavannes express": "open",
-      "Tsd nauchets express": "scheduled",
+      "Tsd nauchets express": "open",
       "Tsd perrieres express": "open",
       "Tsd ranfoilly express": "open",
-      "Tsd rosta express": "scheduled",
-      "Tsf pointe": "scheduled"
+      "Tsd rosta express": "open",
+      "Tsf pointe": "open"
     }
   },
   "ll": [
@@ -47,11 +47,11 @@
   ],
   "name": "Les Gets (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798532134702,
+    "lifts": 1798533074745,
     "opening": 1798530349567,
-    "trails": 1798532134702,
+    "trails": 1798533074745,
     "weather": 0,
-    "webcams": 1798532121264
+    "webcams": 1798533061933
   },
   "trails": {
     "list": [
@@ -71,7 +71,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Bruyere",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -95,25 +95,25 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Gentiane",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Vieux chene",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Perce-neige",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Orchis",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "name": "Ski de fond chavannes",
@@ -193,7 +193,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Renardiere",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -205,7 +205,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Eglantine",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -217,7 +217,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Myrtilles",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -229,7 +229,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Cyclamen",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -247,13 +247,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Ambresalles",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Arnica",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -277,25 +277,25 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Ourson",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Chamois",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Epervier",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Lievre",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -433,10 +433,10 @@
       }
     ],
     "stats": {
-      "closed": 25,
+      "closed": 26,
       "hold": 0,
-      "open": 34,
-      "scheduled": 17
+      "open": 48,
+      "scheduled": 2
     }
   }
 }
