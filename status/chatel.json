@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-29T06:45:24Z",
+  "fetchedAt": "2026-12-29T08:00:02Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 5,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 13.1,
         "hold": 0,
-        "open": 0,
-        "scheduled": 86.8
+        "open": 2.6,
+        "scheduled": 84.2
       },
-      "scheduled": 33
+      "scheduled": 32
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "scheduled",
       "Tapis super-ch\u00e2tel": "scheduled",
-      "Tc super-ch\u00e2tel": "scheduled",
+      "Tc super-ch\u00e2tel": "open",
       "Tk chalet neuf 1": "scheduled",
       "Tk chalet neuf 2": "scheduled",
       "Tk chermeu": "scheduled",
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798525889980,
-    "opening": 1798525875932,
-    "trails": 1798525889980,
+    "lifts": 1798530365778,
+    "opening": 1798530349566,
+    "trails": 1798530365777,
     "weather": 0,
-    "webcams": 1798525875932
+    "webcams": 1798529417843
   },
   "trails": {
     "list": [
@@ -74,25 +74,25 @@
         "grade": "verte",
         "level": "green",
         "name": "Coquelet",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "D\u00e9butant",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Poussin",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Tapis super",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -110,7 +110,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Chanterelle",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -140,7 +140,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Maxime",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -218,7 +218,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La forgne",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -254,13 +254,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Le linga inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Le linga intermediaire",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -272,7 +272,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Le stade de la forgne",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 0,
-      "scheduled": 76
+      "open": 9,
+      "scheduled": 66
     }
   }
 }

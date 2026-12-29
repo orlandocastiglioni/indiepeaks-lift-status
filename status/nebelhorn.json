@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-28T15:30:22Z",
+  "fetchedAt": "2026-12-29T08:00:02Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 7,
+      "open": 3,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 100,
-        "scheduled": 0
+        "open": 42.8,
+        "scheduled": 57.1
       },
-      "scheduled": 0
+      "scheduled": 4
     },
     "status": {
-      "F\u00f6rderband Rodelpark": "open",
+      "F\u00f6rderband Rodelpark": "scheduled",
       "Koblat": "open",
-      "Nebelhorn Gipfelbahn": "open",
-      "Nebelhornbahn I": "open",
-      "Nebelhornbahn II": "open",
+      "Nebelhorn Gipfelbahn": "scheduled",
+      "Nebelhornbahn I": "scheduled",
+      "Nebelhornbahn II": "scheduled",
       "Seealp-Lift": "open",
       "Sonngehren": "open"
     }
@@ -31,11 +31,11 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798470936270,
-    "opening": 1798470912942,
-    "trails": 1798470936270,
+    "lifts": 1798530372637,
+    "opening": 1798527637241,
+    "trails": 1798530372637,
     "weather": 0,
-    "webcams": 1798470912942
+    "webcams": 1798529428397
   },
   "trails": {
     "list": [
@@ -82,12 +82,6 @@
         "status": "open"
       },
       {
-        "grade": "Route",
-        "level": "black",
-        "name": "Talabfahrt Oberstdorf Skiroute",
-        "status": "open"
-      },
-      {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Lifttrasse",
@@ -110,12 +104,18 @@
         "level": "black",
         "name": "Nebelhornclassic Skiroute",
         "status": "closed"
+      },
+      {
+        "grade": "Route",
+        "level": "black",
+        "name": "Talabfahrt Oberstdorf Skiroute",
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 4,
+      "closed": 5,
       "hold": 0,
-      "open": 8,
+      "open": 7,
       "scheduled": 0
     }
   }
