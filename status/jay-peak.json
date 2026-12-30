@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-29T16:30:32Z",
+  "fetchedAt": "2026-12-30T21:45:57Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 3,
-      "hold": 0,
-      "open": 6,
+      "closed": 8,
+      "hold": 1,
+      "open": 0,
       "percentage": {
-        "closed": 33.3,
-        "hold": 0,
-        "open": 66.6,
+        "closed": 88.8,
+        "hold": 11.1,
+        "open": 0,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Aerial Tram": "closed",
-      "Bonaventure Quad": "open",
-      "Flyer Quad": "closed",
-      "Jet Triple": "open",
-      "Metro Quad": "open",
-      "Stateside Carpet": "open",
-      "Taxi Quad": "open",
-      "Tramside Carpet": "open",
+      "Bonaventure Quad": "closed",
+      "Flyer Quad": "hold",
+      "Jet Triple": "closed",
+      "Metro Quad": "closed",
+      "Stateside Carpet": "closed",
+      "Taxi Quad": "closed",
+      "Tramside Carpet": "closed",
       "Village Double": "closed"
     }
   },
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1798560937751,
-    "opening": 1798560929457,
-    "trails": 1798560937750,
-    "weather": 1798560936494,
-    "webcams": 1798560929457
+    "lifts": 1798666244220,
+    "opening": 1798662653453,
+    "trails": 1798666244220,
+    "weather": 1798663540928,
+    "webcams": 1798666236715
   },
   "trails": {
     "list": [
@@ -102,16 +102,6 @@
         "status": "closed"
       },
       {
-        "level": "green",
-        "name": "Subway",
-        "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "The Boulevard",
-        "status": "open"
-      },
-      {
         "level": "blue",
         "name": "Alligator Alley",
         "status": "closed"
@@ -134,11 +124,6 @@
       {
         "level": "blue",
         "name": "Heaven's Road",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Hell's Crossing",
         "status": "open"
       },
       {
@@ -159,12 +144,7 @@
       {
         "level": "blue",
         "name": "Lower Milk Run",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
-        "name": "Lower Northway",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -179,7 +159,7 @@
       {
         "level": "blue",
         "name": "Micky",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -213,11 +193,6 @@
       },
       {
         "level": "blue",
-        "name": "Purgatory",
-        "status": "closed"
-      },
-      {
-        "level": "blue",
         "name": "Racer",
         "status": "closed"
       },
@@ -228,12 +203,22 @@
       },
       {
         "level": "blue",
+        "name": "Subway",
+        "status": "open"
+      },
+      {
+        "level": "blue",
         "name": "Sweetheart",
         "status": "open"
       },
       {
         "level": "blue",
         "name": "Taxi",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "The Boulevard",
         "status": "open"
       },
       {
@@ -259,7 +244,7 @@
       {
         "level": "blue",
         "name": "Upper Northway",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -289,7 +274,12 @@
       {
         "level": "black",
         "name": "Haynes",
-        "status": "closed"
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Hell's Crossing",
+        "status": "open"
       },
       {
         "level": "black",
@@ -304,12 +294,17 @@
       {
         "level": "black",
         "name": "Kitzbuehel",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Lift Line",
-        "status": "closed"
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "Lower Northway",
+        "status": "open"
       },
       {
         "level": "black",
@@ -320,6 +315,11 @@
         "level": "black",
         "name": "Middle Northwest Passage",
         "status": "closed"
+      },
+      {
+        "level": "black",
+        "name": "Purgatory",
+        "status": "open"
       },
       {
         "level": "black",
@@ -349,7 +349,7 @@
       {
         "level": "black",
         "name": "Upper Milk Run",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -469,7 +469,7 @@
       {
         "level": "doubleBlack",
         "name": "Kitz Woods",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -479,7 +479,7 @@
       {
         "level": "doubleBlack",
         "name": "Show-Off Glade",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -489,7 +489,7 @@
       {
         "level": "doubleBlack",
         "name": "Stateside Glade",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -518,18 +518,18 @@
       }
     ],
     "stats": {
-      "closed": 76,
+      "closed": 64,
       "hold": 0,
-      "open": 19,
+      "open": 31,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Light Snow",
-    "date": "2026-12-29",
+    "conditions": "Mostly Cloudy",
+    "date": "2026-12-30",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-windy icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 29
+      "max": 20
     },
-    "text": "Snow. Cloudy, with a high near 29. North wind 12 to 24 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible."
+    "text": "Mostly cloudy, with a high near 20. Wind chill values as low as -4. Northwest wind 21 to 29 mph."
   }
 }

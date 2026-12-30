@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-29T16:30:32Z",
+  "fetchedAt": "2026-12-30T16:15:59Z",
   "href": "https://www.baqueira.es/es/estado-de-la-estacion",
   "id": "baqueira-beret",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 1,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 5.5,
+        "closed": 2.7,
         "hold": 0,
         "open": 0,
-        "scheduled": 94.4
+        "scheduled": 97.2
       },
-      "scheduled": 34
+      "scheduled": 35
     },
     "status": {
       "CT Bosque": "scheduled",
@@ -48,7 +48,7 @@
       "TSD Dossau": "scheduled",
       "TSD Era Cabana": "scheduled",
       "TSD Jes\u00fas Serra": "scheduled",
-      "TSD Jorge Jordana": "closed",
+      "TSD Jorge Jordana": "scheduled",
       "TSD La Pe\u00fclla": "scheduled",
       "TSD Mirador": "scheduled",
       "TSD Pla de Baqueira": "scheduled"
@@ -60,11 +60,11 @@
   ],
   "name": "Baqueira Beret",
   "timestamp": {
-    "lifts": 1798560941316,
-    "opening": 1798560929454,
-    "trails": 1798560941316,
+    "lifts": 1798646480273,
+    "opening": 1798646469778,
+    "trails": 1798646480273,
     "weather": 0,
-    "webcams": 1798560028105
+    "webcams": 1798646469778
   },
   "trails": {
     "list": [
@@ -219,7 +219,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Perdiu Blanca",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -338,7 +338,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Boardercross",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -356,7 +356,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Comalada",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -398,7 +398,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Esmelig\u00e0s",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -523,7 +523,7 @@
         "grade": "azul",
         "level": "blue",
         "name": "Ta Baqueira 2",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "azul",
@@ -559,7 +559,7 @@
         "grade": "roja",
         "level": "black",
         "name": "Ticolet",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "azul",
@@ -779,7 +779,7 @@
         "grade": "roja",
         "level": "black",
         "name": "La Perdiu",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "roja",
@@ -861,10 +861,10 @@
       }
     ],
     "stats": {
-      "closed": 41,
+      "closed": 40,
       "hold": 0,
-      "open": 88,
-      "scheduled": 4
+      "open": 91,
+      "scheduled": 2
     }
   }
 }

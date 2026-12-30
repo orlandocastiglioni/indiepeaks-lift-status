@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-30T00:15:43Z",
+  "fetchedAt": "2026-12-30T19:45:41Z",
   "href": "https://www.mountwashington.ca/the-mountain/snow-report/",
   "id": "mt-washington-bc",
   "lifts": {
     "stats": {
-      "closed": 8,
+      "closed": 2,
       "hold": 0,
-      "open": 2,
+      "open": 8,
       "percentage": {
-        "closed": 80,
+        "closed": 20,
         "hold": 0,
-        "open": 20,
+        "open": 80,
         "scheduled": 0
       },
       "scheduled": 0
@@ -19,13 +19,13 @@
       "Boomerang Quad": "closed",
       "Eagle Quad": "closed",
       "Hawk 6 Pack": "open",
-      "Lower Carpet": "closed",
-      "Mid Carpet": "closed",
+      "Lower Carpet": "open",
+      "Mid Carpet": "open",
       "Sunrise Quad": "open",
-      "Training Carpet": "closed",
-      "Tube Carpet": "closed",
-      "Upper Carpet": "closed",
-      "Whiskey Jack": "closed"
+      "Training Carpet": "open",
+      "Tube Carpet": "open",
+      "Upper Carpet": "open",
+      "Whiskey Jack": "open"
     }
   },
   "ll": [
@@ -34,11 +34,11 @@
   ],
   "name": "Mt. Washington Alpine Resort",
   "timestamp": {
-    "lifts": 1798588837370,
-    "opening": 1798585242333,
-    "trails": 1798588837370,
+    "lifts": 1798659072623,
+    "opening": 1798659050101,
+    "trails": 1798659072623,
     "weather": 0,
-    "webcams": 1798588815986
+    "webcams": 1798659050101
   },
   "trails": {
     "list": [
@@ -129,7 +129,7 @@
       {
         "grade": "blue",
         "level": "blue",
-        "name": "Parkview",
+        "name": "Easy Rider",
         "status": "open"
       },
       {
@@ -141,13 +141,13 @@
       {
         "grade": "blue",
         "level": "blue",
-        "name": "Good Time Glades",
+        "name": "Parkview",
         "status": "open"
       },
       {
         "grade": "blue",
         "level": "blue",
-        "name": "Easy Rider",
+        "name": "Good Time Glades",
         "status": "open"
       },
       {
@@ -226,7 +226,7 @@
         "grade": "blue",
         "level": "blue",
         "name": "Coaster Upper",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "blue",
@@ -255,6 +255,12 @@
       {
         "grade": "blue",
         "level": "blue",
+        "name": "Milky Way",
+        "status": "closed"
+      },
+      {
+        "grade": "blue",
+        "level": "blue",
         "name": "O'Henry Lower",
         "status": "open"
       },
@@ -267,68 +273,62 @@
       {
         "grade": "blue",
         "level": "blue",
-        "name": "Milky Way",
-        "status": "open"
+        "name": "Upper Retirement",
+        "status": "closed"
       },
       {
         "grade": "blue",
         "level": "blue",
         "name": "Upper Whiskey Jack",
-        "status": "open"
-      },
-      {
-        "grade": "blue",
-        "level": "blue",
-        "name": "Upper Retirement",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "black",
         "level": "black",
         "name": "East Bull Upper",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "black",
         "level": "black",
         "name": "Chimney",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "black",
         "level": "black",
         "name": "Hawk Upper",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "black",
         "level": "black",
         "name": "Tyee Upper",
-        "status": "open"
-      },
-      {
-        "grade": "black",
-        "level": "black",
-        "name": "Eagle",
-        "status": "open"
-      },
-      {
-        "grade": "black",
-        "level": "black",
-        "name": "O'Henry Upper",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "black",
         "level": "black",
         "name": "Powder Face",
-        "status": "open"
+        "status": "closed"
+      },
+      {
+        "grade": "black",
+        "level": "black",
+        "name": "O'Henry Upper",
+        "status": "closed"
       },
       {
         "grade": "black",
         "level": "black",
         "name": "Harry's Trees",
-        "status": "open"
+        "status": "closed"
+      },
+      {
+        "grade": "black",
+        "level": "black",
+        "name": "Eagle",
+        "status": "closed"
       },
       {
         "grade": "black",
@@ -340,19 +340,19 @@
         "grade": "black",
         "level": "black",
         "name": "Westerly Upper",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "double-black",
         "level": "doubleBlack",
         "name": "West Basin",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "double-black",
         "level": "doubleBlack",
         "name": "Top of the World Chutes",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "green",
@@ -364,13 +364,13 @@
         "grade": "blue",
         "level": "blue",
         "name": "Upper Park View",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "blue",
         "level": "blue",
         "name": "Dingo",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "black",
@@ -626,9 +626,9 @@
       }
     ],
     "stats": {
-      "closed": 24,
+      "closed": 41,
       "hold": 0,
-      "open": 73,
+      "open": 56,
       "scheduled": 0
     }
   }

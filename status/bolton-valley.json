@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-29T19:45:10Z",
+  "fetchedAt": "2026-12-30T23:45:33Z",
   "href": "https://www.boltonvalley.com/winter/trail-maps-snow-reports/snow-reports/",
   "id": "bolton-valley",
   "lifts": {
     "stats": {
       "closed": 2,
-      "hold": 0,
-      "open": 4,
+      "hold": 1,
+      "open": 3,
       "percentage": {
         "closed": 33.3,
-        "hold": 0,
-        "open": 66.6,
+        "hold": 16.6,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
@@ -20,7 +20,7 @@
       "Mighty Mite": "open",
       "Snowflake": "open",
       "Timberline": "closed",
-      "Vista": "open",
+      "Vista": "hold",
       "Wilderness": "closed"
     }
   },
@@ -30,18 +30,18 @@
   ],
   "name": "Bolton Valley",
   "timestamp": {
-    "lifts": 1798572637094,
-    "opening": 1798572629338,
-    "trails": 1798572637098,
-    "weather": 1798565439733,
-    "webcams": 1798572629338
+    "lifts": 1798673453343,
+    "opening": 1798671641698,
+    "trails": 1798673453345,
+    "weather": 1798667174169,
+    "webcams": 1798673452194
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Abenaki Trail",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -76,7 +76,7 @@
       {
         "level": "green",
         "name": "Lower Fanny Hill",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -106,7 +106,7 @@
       {
         "level": "green",
         "name": "Primer Loop",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -136,7 +136,7 @@
       {
         "level": "green",
         "name": "Swing",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -191,12 +191,12 @@
       {
         "level": "blue",
         "name": "Enchanted Forest",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Fanny Hill",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -211,12 +211,12 @@
       {
         "level": "blue",
         "name": "Glades",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Hard Luck Lane",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -231,12 +231,12 @@
       {
         "level": "blue",
         "name": "Moose Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Mousehole",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -256,7 +256,7 @@
       {
         "level": "blue",
         "name": "Spillway Lane",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -395,18 +395,18 @@
       }
     ],
     "stats": {
-      "closed": 63,
+      "closed": 54,
       "hold": 0,
-      "open": 8,
+      "open": 17,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Light Snow",
-    "date": "2026-12-29",
+    "conditions": "Mostly Cloudy",
+    "date": "2026-12-30",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.421673&lon=-72.84948",
@@ -415,8 +415,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 30
+      "max": 23
     },
-    "text": "Snow. Cloudy, with a high near 30. North wind 15 to 22 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible."
+    "text": "Mostly cloudy. High near 23, with temperatures falling to around 16 in the afternoon. Northwest wind around 18 mph, with gusts as high as 33 mph."
   }
 }

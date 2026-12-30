@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T15:45:54Z",
+  "fetchedAt": "2026-12-30T16:30:59Z",
   "href": "https://telemarknordic.com/",
   "id": "telemark-nordic",
   "ll": [
@@ -9,12 +9,15 @@
   "name": "Telemark Nordic Centre",
   "timestamp": {
     "lifts": 0,
-    "opening": 1798556465057,
-    "trails": 1798558300557,
+    "opening": 1798646469786,
+    "trails": 1798647396207,
     "weather": 0,
-    "webcams": 1798558286522
+    "webcams": 1798647370343
   },
   "trails": {
+    "hazards": {
+      "Panorama Ridge": true
+    },
     "list": [
       {
         "level": "black",
@@ -99,7 +102,7 @@
       {
         "level": "black",
         "name": "Panorama Ridge",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -137,10 +140,10 @@
         "status": "open"
       }
     ],
-    "reportedAt": "2026-12-29T15:00:56.000Z",
+    "reportedAt": "2026-12-30T14:59:43.000Z",
     "stats": {
-      "closed": 1,
-      "hold": 0,
+      "closed": 0,
+      "hold": 1,
       "open": 23,
       "scheduled": 0
     }

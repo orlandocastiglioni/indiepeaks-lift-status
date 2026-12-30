@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-30T00:30:44Z",
+  "fetchedAt": "2026-12-30T23:45:33Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 2,
       "hold": 0,
-      "open": 7,
+      "open": 8,
       "percentage": {
-        "closed": 9,
+        "closed": 18.1,
         "hold": 0,
-        "open": 63.6,
-        "scheduled": 27.2
+        "open": 72.7,
+        "scheduled": 9
       },
-      "scheduled": 3
+      "scheduled": 1
     },
     "status": {
       "Ballroom Carpet": "open",
@@ -21,12 +21,12 @@
       "Cascade Express": "closed",
       "Daisy": "scheduled",
       "Easy Rider": "open",
-      "Heather": "scheduled",
+      "Heather": "open",
       "Hood River Express": "open",
       "Mt. Hood Express": "open",
       "Shooting Star Express": "open",
       "Stadium Express": "open",
-      "Vista Express": "scheduled"
+      "Vista Express": "closed"
     }
   },
   "ll": [
@@ -35,88 +35,88 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798589754024,
-    "opening": 1798589746559,
-    "trails": 1798589755235,
-    "weather": 1798585250362,
-    "webcams": 1798589746559
+    "lifts": 1798673469242,
+    "opening": 1798671641703,
+    "trails": 1798673469821,
+    "weather": 1798671648940,
+    "webcams": 1798673463541
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "HRM Meadows",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Meadows Creek",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Sahalie Falls Road",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Sprint Loop",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Stump Lane",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Upper HRM Lodge Access",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Wizard's Way",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Beargrass Crossover",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Beargrass Loop",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Lower HRM Lodge Access",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Lower Hanel Loop",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Raven Way",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Upper Hanel Loop",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Inner Cheeseroll",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Outer Cheeseroll",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -205,15 +205,15 @@
       }
     ],
     "stats": {
-      "closed": 27,
+      "closed": 12,
       "hold": 0,
-      "open": 0,
+      "open": 15,
       "scheduled": 5
     }
   },
   "weather": {
-    "conditions": "Snow",
-    "date": "2026-12-29",
+    "conditions": "Slight Chance Light Snow",
+    "date": "2026-12-30",
     "icon": [
       "basecloud",
       "icon-snowy"
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 32
+      "max": 31
     },
-    "text": "Snow. Cloudy, with a high near 32. Southeast wind around 10 mph, with gusts as high as 26 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible."
+    "text": "A slight chance of snow before 4pm. Mostly cloudy. High near 31, with temperatures falling to around 26 in the afternoon. Southwest wind 9 to 13 mph, with gusts as high as 33 mph. Chance of precipitation is 20%. New snow accumulation of 1 to 2 inches possible."
   }
 }

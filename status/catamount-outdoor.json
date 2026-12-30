@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T15:15:14Z",
+  "fetchedAt": "2026-12-30T16:15:59Z",
   "href": "https://catamountoutdoor.org/maps-conditions/",
   "id": "catamount-outdoor",
   "ll": [
@@ -9,20 +9,39 @@
   "name": "Catamount Outdoor Family Center",
   "timestamp": {
     "lifts": 0,
-    "opening": 1798038057327,
-    "trails": 1798038082534,
+    "opening": 1798646469779,
+    "trails": 1798646497737,
     "weather": 0,
-    "webcams": 1798038057327
+    "webcams": 1798646469780
   },
   "trails": {
-    "list": {},
+    "list": [
+      {
+        "level": "green",
+        "name": "Liquid Velvet",
+        "status": "open"
+      },
+      {
+        "level": "green",
+        "name": "Sandmans",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Slick Rock",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "Taiga's Pines",
+        "status": "open"
+      }
+    ],
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "scheduled": 0
-    },
-    "suppressed": "offseason",
-    "suppressedDate": "2026-12-23T12:00:00.000Z"
+    }
   }
 }
