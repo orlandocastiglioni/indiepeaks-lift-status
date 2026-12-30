@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-29T20:00:59Z",
+  "fetchedAt": "2026-12-30T00:30:44Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 8,
+      "open": 7,
       "percentage": {
         "closed": 9,
         "hold": 0,
-        "open": 72.7,
-        "scheduled": 18.1
+        "open": 63.6,
+        "scheduled": 27.2
       },
-      "scheduled": 2
+      "scheduled": 3
     },
     "status": {
       "Ballroom Carpet": "open",
@@ -21,7 +21,7 @@
       "Cascade Express": "closed",
       "Daisy": "scheduled",
       "Easy Rider": "open",
-      "Heather": "open",
+      "Heather": "scheduled",
       "Hood River Express": "open",
       "Mt. Hood Express": "open",
       "Shooting Star Express": "open",
@@ -35,88 +35,88 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798573527459,
-    "opening": 1798572629342,
-    "trails": 1798573529131,
-    "weather": 1798569024123,
-    "webcams": 1798573519992
+    "lifts": 1798589754024,
+    "opening": 1798589746559,
+    "trails": 1798589755235,
+    "weather": 1798585250362,
+    "webcams": 1798589746559
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "HRM Meadows",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Meadows Creek",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Sahalie Falls Road",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Sprint Loop",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Stump Lane",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Upper HRM Lodge Access",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Wizard's Way",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Beargrass Crossover",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Beargrass Loop",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Lower HRM Lodge Access",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Lower Hanel Loop",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Raven Way",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "Upper Hanel Loop",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Inner Cheeseroll",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
         "name": "Outer Cheeseroll",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
@@ -146,31 +146,26 @@
       {
         "level": "doubleBlack",
         "name": "1/2 Moon Bowl",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
         "name": "Absolute Magnitude",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Heather Lift Line",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Jack's Woods",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Timberline Trail Gate",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
         "name": "Gold Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Heather Lift Line",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Jack's Woods",
         "status": "closed"
       },
       {
@@ -200,19 +195,24 @@
       },
       {
         "level": "doubleBlack",
+        "name": "Timberline Trail Gate",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
         "name": "Super Bowl",
         "status": "closed"
       }
     ],
     "stats": {
-      "closed": 7,
+      "closed": 27,
       "hold": 0,
-      "open": 20,
+      "open": 0,
       "scheduled": 5
     }
   },
   "weather": {
-    "conditions": "Heavy Snow",
+    "conditions": "Snow",
     "date": "2026-12-29",
     "icon": [
       "basecloud",
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 32
     },
-    "text": "Snow after 11am. Mostly cloudy, with a high near 32. East southeast wind 8 to 12 mph, with gusts as high as 28 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible."
+    "text": "Snow. Cloudy, with a high near 32. Southeast wind around 10 mph, with gusts as high as 26 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible."
   }
 }
