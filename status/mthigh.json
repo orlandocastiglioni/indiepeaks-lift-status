@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-31T06:15:15Z",
+  "fetchedAt": "2026-12-31T13:30:02Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 3,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 0,
+        "closed": 33.3,
         "hold": 0,
         "open": 0,
-        "scheduled": 100
+        "scheduled": 66.6
       },
-      "scheduled": 9
+      "scheduled": 6
     },
     "status": {
       "Blue Ridge Express": "scheduled",
-      "Conquest": "scheduled",
+      "Conquest": "closed",
       "Coyote": "scheduled",
       "Exhibition": "scheduled",
       "Moving Carpet West Long": "scheduled",
-      "Moving Carpet West Short": "scheduled",
+      "Moving Carpet West Short": "closed",
       "On Standby": "scheduled",
       "Roadrunner": "scheduled",
-      "Snowflake": "scheduled"
+      "Snowflake": "closed"
     }
   },
   "ll": [
@@ -33,11 +33,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1798696878499,
-    "opening": 1798695029463,
-    "trails": 1798696878499,
-    "weather": 1798695036182,
-    "webcams": 1798696870755
+    "lifts": 1798722936201,
+    "opening": 1798721143342,
+    "trails": 1798722936201,
+    "weather": 1798718458820,
+    "webcams": 1798722925828
   },
   "trails": {
     "list": [
@@ -79,7 +79,7 @@
       {
         "level": "blue",
         "name": "Conquest",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -213,9 +213,9 @@
       }
     ],
     "stats": {
-      "closed": 23,
+      "closed": 24,
       "hold": 0,
-      "open": 11,
+      "open": 10,
       "scheduled": 0
     }
   },
@@ -235,6 +235,6 @@
     "temperature": {
       "max": 38
     },
-    "text": "Rain. Cloudy, with a low around 38. South southwest wind 15 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible."
+    "text": "Rain. Cloudy, with a low around 38. South southwest wind around 20 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
   }
 }
