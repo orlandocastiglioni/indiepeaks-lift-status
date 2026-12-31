@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-31T09:15:23Z",
+  "fetchedAt": "2026-12-31T09:30:32Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 21,
+      "open": 20,
       "percentage": {
         "closed": 25.7,
         "hold": 0,
-        "open": 60,
-        "scheduled": 14.2
+        "open": 57.1,
+        "scheduled": 17.1
       },
-      "scheduled": 5
+      "scheduled": 6
     },
     "status": {
       "Td4 choucas": "scheduled",
@@ -48,7 +48,7 @@
       "Tph prodains 3s": "open",
       "Ts3 cubore montriond": "closed",
       "Ts3 cubore morzine": "closed",
-      "Ts3 plateau": "open",
+      "Ts3 plateau": "scheduled",
       "Ts6 tour": "open",
       "Tsd stade": "scheduled"
     }
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798707646120,
-    "opening": 1798704057235,
-    "trails": 1798707646119,
+    "lifts": 1798708547916,
+    "opening": 1798708531730,
+    "trails": 1798708547916,
     "weather": 0,
-    "webcams": 1798707630669
+    "webcams": 1798708531730
   },
   "trails": {
     "list": [
@@ -361,7 +361,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le crot",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -385,7 +385,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Jean vuarnet",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -397,19 +397,19 @@
         "grade": "rouge",
         "level": "black",
         "name": "Vaineuve",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Creux de la neige",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Arete des intrets",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
@@ -427,7 +427,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Coupe du monde",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 24,
+      "closed": 26,
       "hold": 0,
-      "open": 37,
-      "scheduled": 6
+      "open": 41,
+      "scheduled": 0
     }
   }
 }
