@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T21:15:37Z",
+  "fetchedAt": "2026-12-31T13:45:59Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1798664480732,
-    "opening": 1798662653458,
-    "trails": 1798664480742,
-    "weather": 1798661769798,
-    "webcams": 1798664464924
+    "lifts": 1798723822624,
+    "opening": 1798721143343,
+    "trails": 1798723822632,
+    "weather": 1798716676048,
+    "webcams": 1798723806854
   },
   "trails": {
     "list": [
@@ -430,6 +430,11 @@
       },
       {
         "level": "black",
+        "name": "Professor",
+        "status": "open"
+      },
+      {
+        "level": "black",
         "name": "Tight Line",
         "status": "scheduled"
       },
@@ -594,16 +599,16 @@
     "stats": {
       "closed": 30,
       "hold": 0,
-      "open": 15,
+      "open": 16,
       "scheduled": 66
     }
   },
   "weather": {
-    "conditions": "Slight Chance Snow Showers",
-    "date": "2026-12-30",
+    "conditions": "Partly Sunny",
+    "date": "2026-12-31",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.983387&lon=-70.632965",
@@ -612,8 +617,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 24
+      "max": 22
     },
-    "text": "A slight chance of snow showers before 5pm. Mostly cloudy. High near 24, with temperatures falling to around 18 in the afternoon. Northwest wind around 15 mph, with gusts as high as 25 mph. Chance of precipitation is 20%."
+    "text": "Partly sunny, with a high near 22. Wind chill values as low as -3. West wind 5 to 10 mph."
   }
 }
