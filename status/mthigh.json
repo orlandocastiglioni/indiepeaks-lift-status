@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-31T13:30:02Z",
+  "fetchedAt": "2026-12-31T17:30:42Z",
   "href": "http://www.mthigh.com/site/trails-and-conditions/conditions/alpine-grooming/@@alpine-grooming",
   "id": "mthigh",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
         "closed": 33.3,
         "hold": 0,
-        "open": 0,
-        "scheduled": 66.6
+        "open": 33.3,
+        "scheduled": 33.3
       },
-      "scheduled": 6
+      "scheduled": 3
     },
     "status": {
-      "Blue Ridge Express": "scheduled",
+      "Blue Ridge Express": "open",
       "Conquest": "closed",
-      "Coyote": "scheduled",
+      "Coyote": "open",
       "Exhibition": "scheduled",
-      "Moving Carpet West Long": "scheduled",
+      "Moving Carpet West Long": "open",
       "Moving Carpet West Short": "closed",
       "On Standby": "scheduled",
       "Roadrunner": "scheduled",
@@ -33,11 +33,11 @@
   ],
   "name": "Mountain High",
   "timestamp": {
-    "lifts": 1798722936201,
-    "opening": 1798721143342,
-    "trails": 1798722936201,
-    "weather": 1798718458820,
-    "webcams": 1798722925828
+    "lifts": 1798737386505,
+    "opening": 1798737380406,
+    "trails": 1798737386505,
+    "weather": 1798734664597,
+    "webcams": 1798737380406
   },
   "trails": {
     "list": [
@@ -224,7 +224,7 @@
     "date": "2026-12-31",
     "icon": [
       "basecloud",
-      "icon-rainy icon-night"
+      "icon-thunder"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=34.376888&lon=-117.691544",
@@ -233,8 +233,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 38
+      "max": 47
     },
-    "text": "Rain. Cloudy, with a low around 38. South southwest wind around 20 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+    "text": "Rain before 10am, then rain and a slight chance of thunderstorms. Cloudy, with a high near 47. Wind chill values as low as 30. South southwest wind 15 to 20 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible."
   }
 }
