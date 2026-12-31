@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-31T08:00:53Z",
+  "fetchedAt": "2026-12-31T08:15:23Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 1,
+      "open": 4,
       "percentage": {
         "closed": 10.5,
         "hold": 0,
-        "open": 2.6,
-        "scheduled": 86.8
+        "open": 10.5,
+        "scheduled": 78.9
       },
-      "scheduled": 33
+      "scheduled": 30
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "scheduled",
@@ -49,11 +49,11 @@
       "Tsd de pierre longue": "scheduled",
       "Tsd de pr\u00e9 la joux": "scheduled",
       "Tsd des rochassons": "scheduled",
-      "Tsd du linga": "scheduled",
-      "Tsd gabelou": "scheduled",
+      "Tsd du linga": "open",
+      "Tsd gabelou": "open",
       "Tsd les combes": "scheduled",
       "Tsd morclan": "scheduled",
-      "Tsd portes du soleil": "scheduled"
+      "Tsd portes du soleil": "open"
     }
   },
   "ll": [
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798703121025,
-    "opening": 1798699522898,
-    "trails": 1798703121025,
+    "lifts": 1798704072083,
+    "opening": 1798704057238,
+    "trails": 1798704072083,
     "weather": 0,
-    "webcams": 1798703106039
+    "webcams": 1798704057238
   },
   "trails": {
     "list": [
@@ -338,7 +338,7 @@
         "grade": "verte",
         "level": "green",
         "name": "La belette superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -356,13 +356,13 @@
         "grade": "verte",
         "level": "green",
         "name": "Tapis",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "La belette inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -398,7 +398,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les rennes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -520,8 +520,8 @@
     "stats": {
       "closed": 11,
       "hold": 0,
-      "open": 9,
-      "scheduled": 56
+      "open": 13,
+      "scheduled": 52
     }
   }
 }
