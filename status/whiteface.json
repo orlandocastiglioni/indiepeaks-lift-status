@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-31T14:31:00Z",
+  "fetchedAt": "2026-12-31T15:00:58Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
       "closed": 5,
-      "hold": 3,
-      "open": 4,
+      "hold": 1,
+      "open": 6,
       "percentage": {
         "closed": 41.6,
-        "hold": 25,
-        "open": 33.3,
+        "hold": 8.3,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
@@ -25,8 +25,8 @@
       "Freeway": "closed",
       "Little Whiteface": "closed",
       "Lookout Mountain": "closed",
-      "Summit Quad": "hold",
-      "The Notch": "hold",
+      "Summit Quad": "open",
+      "The Notch": "open",
       "Warhorse": "hold"
     }
   },
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1798726851710,
+    "lifts": 1798728616599,
     "opening": 1798725637995,
-    "trails": 1798726851710,
+    "trails": 1798728616599,
     "weather": 1798724776074,
-    "webcams": 1798726558753
+    "webcams": 1798728320758
   },
   "trails": {
     "list": [
@@ -87,7 +87,7 @@
       {
         "level": "blue",
         "name": "Ladies Bridge",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -112,7 +112,7 @@
       {
         "level": "blue",
         "name": "Tom Cat",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -247,7 +247,7 @@
       {
         "level": "blue",
         "name": "Draper\u2019s Drop",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -267,7 +267,7 @@
       {
         "level": "blue",
         "name": "High Country Road",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -282,7 +282,7 @@
       {
         "level": "blue",
         "name": "Lower Mackenzie",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -312,7 +312,7 @@
       {
         "level": "blue",
         "name": "On Ramp",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -327,7 +327,7 @@
       {
         "level": "blue",
         "name": "Tollhouse",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -427,7 +427,7 @@
       {
         "level": "black",
         "name": "Lower Skyward",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -472,7 +472,7 @@
       {
         "level": "blue",
         "name": "Victoria Shoot",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -482,7 +482,7 @@
       {
         "level": "black",
         "name": "Yellow Dot",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -512,7 +512,7 @@
       {
         "level": "black",
         "name": "High Country Glades",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -546,9 +546,9 @@
       }
     ],
     "stats": {
-      "closed": 48,
+      "closed": 49,
       "hold": 0,
-      "open": 52,
+      "open": 51,
       "scheduled": 0
     }
   },
