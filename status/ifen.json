@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:45:40Z",
+  "fetchedAt": "2026-12-31T13:15:20Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "ifen",
   "lifts": {
@@ -28,18 +28,42 @@
   ],
   "name": "Ifen (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798720242897,
-    "opening": 1798716669498,
-    "trails": 1798720242896,
+    "lifts": 1798722064115,
+    "opening": 1798721143340,
+    "trails": 1798722064115,
     "weather": 0,
-    "webcams": 1798720222495
+    "webcams": 1798722044395
   },
   "trails": {
     "list": [
       {
         "grade": "Piste Mittel",
         "level": "black",
+        "name": "Ifen-Abfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Hahnenk\u00f6pfle-Abfahrt (obere Sektion)",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
         "name": "Hahnenk\u00f6pfle-Abfahrt (untere Sektion)",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Sch\u00e4falp-Abfahrt (blau)",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Ski-Gleitweg Gottesacker",
         "status": "open"
       },
       {
@@ -55,8 +79,8 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Ifen-Abfahrt",
-        "status": "closed"
+        "name": "Ifenh\u00fctte-Abfahrt",
+        "status": "open"
       },
       {
         "grade": "Piste Schwer",
@@ -65,27 +89,9 @@
         "status": "closed"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Hahnenk\u00f6pfle-Abfahrt (obere Sektion)",
-        "status": "closed"
-      },
-      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Kellerloch-Abfahrt",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Sch\u00e4falp-Abfahrt (blau)",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Ski-Gleitweg Gottesacker",
         "status": "closed"
       },
       {
@@ -99,18 +105,12 @@
         "level": "black",
         "name": "Sch\u00e4falp-Abfahrt (rot)",
         "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Ifenh\u00fctte-Abfahrt",
-        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 9,
+      "closed": 4,
       "hold": 0,
-      "open": 3,
+      "open": 8,
       "scheduled": 0
     }
   }
