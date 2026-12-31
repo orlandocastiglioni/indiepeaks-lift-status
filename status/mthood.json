@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-31T01:00:03Z",
+  "fetchedAt": "2026-12-31T01:30:03Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 0,
-      "open": 7,
+      "open": 5,
       "percentage": {
         "closed": 18.1,
         "hold": 0,
-        "open": 63.6,
-        "scheduled": 18.1
+        "open": 45.4,
+        "scheduled": 36.3
       },
-      "scheduled": 2
+      "scheduled": 4
     },
     "status": {
       "Ballroom Carpet": "open",
@@ -22,9 +22,9 @@
       "Daisy": "scheduled",
       "Easy Rider": "open",
       "Heather": "scheduled",
-      "Hood River Express": "open",
+      "Hood River Express": "scheduled",
       "Mt. Hood Express": "open",
-      "Shooting Star Express": "open",
+      "Shooting Star Express": "scheduled",
       "Stadium Express": "open",
       "Vista Express": "closed"
     }
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798677965046,
+    "lifts": 1798679740333,
     "opening": 1798677505940,
-    "trails": 1798677966428,
-    "weather": 1798671648940,
-    "webcams": 1798677961971
+    "trails": 1798679742604,
+    "weather": 1798679740730,
+    "webcams": 1798679732747
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Slight Chance Light Snow",
+    "conditions": "Partly Sunny",
     "date": "2026-12-30",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -227,6 +227,6 @@
     "temperature": {
       "max": 31
     },
-    "text": "A slight chance of snow before 4pm. Mostly cloudy. High near 31, with temperatures falling to around 26 in the afternoon. Southwest wind 9 to 13 mph, with gusts as high as 33 mph. Chance of precipitation is 20%. New snow accumulation of 1 to 2 inches possible."
+    "text": "Partly sunny. High near 31, with temperatures falling to around 26 in the afternoon. South southwest wind around 12 mph, with gusts as high as 31 mph. New snow accumulation of less than half an inch possible."
   }
 }
