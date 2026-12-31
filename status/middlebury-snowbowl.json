@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-31T05:30:21Z",
+  "fetchedAt": "2026-12-31T14:00:32Z",
   "href": "https://middleburysnowbowl.com/conditions/",
   "id": "middlebury-snowbowl",
   "lifts": {
     "stats": {
-      "closed": 4,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 50,
         "hold": 0,
-        "open": 0,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "Bailey Falls Lift": "closed",
-      "Disco Carpet": "closed",
-      "Sheehan Lift": "closed",
+      "Disco Carpet": "open",
+      "Sheehan Lift": "open",
       "Worth Mountain Lift": "closed"
     }
   },
@@ -28,11 +28,11 @@
   ],
   "name": "Middlebury Snowbowl",
   "timestamp": {
-    "lifts": 1798694135110,
-    "opening": 1798690535021,
-    "trails": 1798694141000,
+    "lifts": 1798724776016,
+    "opening": 1798724767801,
+    "trails": 1798724783643,
     "weather": 0,
-    "webcams": 1798693238290
+    "webcams": 1798723806853
   },
   "trails": {
     "list": [
@@ -69,17 +69,17 @@
       {
         "level": "black",
         "name": "Cameron",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Carpet Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Discovery Trail",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
@@ -89,17 +89,17 @@
       {
         "level": "blue",
         "name": "Game Trail",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "Hadley",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Kelton",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -109,7 +109,7 @@
       {
         "level": "green",
         "name": "Lang",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -178,9 +178,9 @@
       }
     ],
     "stats": {
-      "closed": 28,
-      "hold": 0,
-      "open": 0,
+      "closed": 21,
+      "hold": 1,
+      "open": 6,
       "scheduled": 0
     }
   }

@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-31T13:45:59Z",
+  "fetchedAt": "2026-12-31T14:00:32Z",
   "href": "https://www.saddlebackmaine.com/mountain-report/",
   "id": "saddleback",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 0,
-        "scheduled": 100
+        "open": 66.6,
+        "scheduled": 33.3
       },
-      "scheduled": 6
+      "scheduled": 2
     },
     "status": {
       "Cupsuptic": "scheduled",
-      "Kennebago": "scheduled",
+      "Kennebago": "open",
       "Molly Chunkamunk": "scheduled",
-      "Rangeley": "scheduled",
-      "Sandy": "scheduled",
-      "South Branch": "scheduled"
+      "Rangeley": "open",
+      "Sandy": "open",
+      "South Branch": "open"
     }
   },
   "ll": [
@@ -30,11 +30,11 @@
   ],
   "name": "Saddleback",
   "timestamp": {
-    "lifts": 1798723822624,
-    "opening": 1798721143343,
-    "trails": 1798723822632,
-    "weather": 1798716676048,
-    "webcams": 1798723806854
+    "lifts": 1798724785460,
+    "opening": 1798724767802,
+    "trails": 1798724785468,
+    "weather": 1798724776057,
+    "webcams": 1798724767802
   },
   "trails": {
     "list": [
@@ -604,7 +604,7 @@
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
+    "conditions": "Mostly Cloudy",
     "date": "2026-12-31",
     "icon": [
       "icon-cloud",
@@ -619,6 +619,6 @@
     "temperature": {
       "max": 22
     },
-    "text": "Partly sunny, with a high near 22. Wind chill values as low as -3. West wind 5 to 10 mph."
+    "text": "Mostly cloudy, with a high near 22. Wind chill values as low as -1. West wind 5 to 10 mph."
   }
 }
