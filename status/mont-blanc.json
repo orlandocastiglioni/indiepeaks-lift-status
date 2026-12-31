@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-31T10:45:10Z",
+  "fetchedAt": "2026-12-31T14:15:53Z",
   "href": "https://skimontblanc.com/en/infos-et-conditions-montagne/",
   "id": "mont-blanc",
   "lifts": {
-    "reportedAt": "2026-12-31T10:30:00.000Z",
+    "reportedAt": "2026-12-31T14:00:00.000Z",
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
         "closed": 42.8,
         "hold": 0,
-        "open": 0,
-        "scheduled": 57.1
+        "open": 57.1,
+        "scheduled": 0
       },
-      "scheduled": 4
+      "scheduled": 0
     },
     "status": {
-      "Quad Blanc | Mont Blanc": "scheduled",
-      "Quad Faustin | Mont Faustin": "scheduled",
+      "Quad Blanc | Mont Blanc": "open",
+      "Quad Faustin | Mont Faustin": "open",
       "Quad Nord | Mont Blanc Nord": "closed",
-      "Tapis Blanc | Mont Blanc": "scheduled",
+      "Tapis Blanc | Mont Blanc": "open",
       "Tapis Faustin | Mont Faustin": "closed",
-      "Triple Blanc | Mont Blanc": "scheduled",
+      "Triple Blanc | Mont Blanc": "open",
       "Triple Faustin | Mont Faustin": "closed"
     }
   },
@@ -32,22 +32,18 @@
   ],
   "name": "Ski Mont Blanc",
   "timestamp": {
-    "lifts": 1798713063245,
-    "opening": 1798712155315,
-    "trails": 1798713063245,
+    "lifts": 1798725655758,
+    "opening": 1798724767801,
+    "trails": 1798725655758,
     "weather": 0,
-    "webcams": 1798713046353
+    "webcams": 1798725637993
   },
   "trails": {
     "list": [
       {
-        "name": "Chalet Principal",
-        "status": "scheduled"
-      },
-      {
         "level": "green",
         "name": "1 - Yodel",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "green",
@@ -62,7 +58,7 @@
       {
         "level": "green",
         "name": "42 - Grand-Maman",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -72,7 +68,7 @@
       {
         "level": "blue",
         "name": "2 - Boulevard",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -82,7 +78,7 @@
       {
         "level": "blue",
         "name": "9 - Slalom G\u00e9ant",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -116,7 +112,7 @@
       {
         "level": "black",
         "name": "7 - Mambo",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "black",
@@ -156,7 +152,7 @@
       {
         "level": "green",
         "name": "22 - Suisse",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "level": "green",
@@ -294,12 +290,12 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2026-12-31T10:30:00.000Z",
+    "reportedAt": "2026-12-31T14:00:00.000Z",
     "stats": {
       "closed": 44,
       "hold": 0,
-      "open": 0,
-      "scheduled": 7
+      "open": 6,
+      "scheduled": 0
     }
   }
 }
