@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:15:54Z",
+  "fetchedAt": "2026-12-31T12:15:13Z",
   "href": "https://winterplace.com/real-time-snow-report-mountain-conditions-winterplace",
   "id": "winterplace",
   "lifts": {
@@ -35,11 +35,11 @@
   ],
   "name": "Winterplace",
   "timestamp": {
-    "lifts": 1798632057209,
-    "opening": 1798630285454,
-    "trails": 1798632057209,
-    "weather": 1798629371550,
-    "webcams": 1798632047435
+    "lifts": 1798718461832,
+    "opening": 1798716669501,
+    "trails": 1798718461832,
+    "weather": 1798716676083,
+    "webcams": 1798718450775
   },
   "trails": {
     "list": [
@@ -91,7 +91,7 @@
       {
         "level": "green",
         "name": "Over Easy",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -185,18 +185,18 @@
       }
     ],
     "stats": {
-      "closed": 11,
+      "closed": 10,
       "hold": 0,
-      "open": 17,
+      "open": 18,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-12-30",
+    "conditions": "Sunny",
+    "date": "2026-12-31",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=37.59594&lon=-81.11824",
@@ -205,8 +205,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 28
+      "max": 36
     },
-    "text": "Partly sunny, with a high near 28. Northwest wind 8 to 13 mph, with gusts as high as 24 mph."
+    "text": "Sunny. High near 36, with temperatures falling to around 31 in the afternoon. North wind 0 to 3 mph."
   }
 }
