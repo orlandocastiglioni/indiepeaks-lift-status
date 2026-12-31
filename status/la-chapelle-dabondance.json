@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-31T08:30:08Z",
+  "fetchedAt": "2026-12-31T08:45:13Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/la-chapelle-dabondance/",
   "id": "la-chapelle-dabondance",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 3,
+      "open": 6,
       "percentage": {
         "closed": 33.3,
         "hold": 0,
-        "open": 33.3,
-        "scheduled": 33.3
+        "open": 66.6,
+        "scheduled": 0
       },
-      "scheduled": 3
+      "scheduled": 0
     },
     "status": {
       "Tc la panthiaz": "open",
       "Tk la combe": "closed",
-      "Tk le bambi": "scheduled",
+      "Tk le bambi": "open",
       "Tk le dahu": "open",
       "Tk les pres 1": "closed",
       "Tk les pres 2": "closed",
-      "Ts de braitaz": "scheduled",
-      "Ts les fontaines": "scheduled",
+      "Ts de braitaz": "open",
+      "Ts les fontaines": "open",
       "Tsd cret-beni": "open"
     }
   },
@@ -33,11 +33,11 @@
   ],
   "name": "La Chapelle d'Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798704942862,
+    "lifts": 1798705832348,
     "opening": 1798704057240,
-    "trails": 1798704942862,
+    "trails": 1798705832348,
     "weather": 0,
-    "webcams": 1798704927846
+    "webcams": 1798705818934
   },
   "trails": {
     "list": [
@@ -57,13 +57,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Belette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Blanchot haut",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -81,13 +81,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "Stade slalom",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Lynx",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -201,8 +201,8 @@
     "stats": {
       "closed": 13,
       "hold": 0,
-      "open": 6,
-      "scheduled": 7
+      "open": 10,
+      "scheduled": 3
     }
   }
 }
