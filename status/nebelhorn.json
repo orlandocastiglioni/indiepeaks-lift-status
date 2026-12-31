@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T11:15:23Z",
+  "fetchedAt": "2026-12-31T11:31:00Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "nebelhorn",
   "lifts": {
@@ -31,38 +31,14 @@
   ],
   "name": "Nebelhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798714858021,
+    "lifts": 1798715751303,
     "opening": 1798712155316,
-    "trails": 1798714858021,
+    "trails": 1798715751303,
     "weather": 0,
-    "webcams": 1798714837865
+    "webcams": 1798715728501
   },
   "trails": {
     "list": [
-      {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Nebelhorn-Gipfelhang",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Nebelhorn-Gipfelskiweg",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Gipfelmulde",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Pfannenh\u00f6lzle",
-        "status": "open"
-      },
       {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
@@ -82,9 +58,33 @@
         "status": "open"
       },
       {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Nebelhorn-Gipfelhang",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Nebelhorn-Gipfelskiweg",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Gipfelmulde",
+        "status": "closed"
+      },
+      {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Lifttrasse",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Pfannenh\u00f6lzle",
         "status": "closed"
       },
       {
@@ -113,9 +113,9 @@
       }
     ],
     "stats": {
-      "closed": 5,
+      "closed": 9,
       "hold": 0,
-      "open": 7,
+      "open": 3,
       "scheduled": 0
     }
   }
