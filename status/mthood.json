@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-31T01:30:03Z",
+  "fetchedAt": "2026-12-31T06:15:15Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 0,
-      "open": 5,
+      "open": 4,
       "percentage": {
         "closed": 18.1,
         "hold": 0,
-        "open": 45.4,
-        "scheduled": 36.3
+        "open": 36.3,
+        "scheduled": 45.4
       },
-      "scheduled": 4
+      "scheduled": 5
     },
     "status": {
       "Ballroom Carpet": "open",
@@ -23,7 +23,7 @@
       "Easy Rider": "open",
       "Heather": "scheduled",
       "Hood River Express": "scheduled",
-      "Mt. Hood Express": "open",
+      "Mt. Hood Express": "scheduled",
       "Shooting Star Express": "scheduled",
       "Stadium Express": "open",
       "Vista Express": "closed"
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798679740333,
-    "opening": 1798677505940,
-    "trails": 1798679742604,
-    "weather": 1798679740730,
-    "webcams": 1798679732747
+    "lifts": 1798696876677,
+    "opening": 1798695029464,
+    "trails": 1798696877922,
+    "weather": 1798695036184,
+    "webcams": 1798696870755
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-12-30",
+    "conditions": "Slight Chance Light Snow",
+    "date": "2026-12-31",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 31
+      "max": 19
     },
-    "text": "Partly sunny. High near 31, with temperatures falling to around 26 in the afternoon. South southwest wind around 12 mph, with gusts as high as 31 mph. New snow accumulation of less than half an inch possible."
+    "text": "A slight chance of snow between 10pm and 5am. Mostly cloudy. Low around 19, with temperatures rising to around 21 overnight. Southwest wind 2 to 7 mph, with gusts as high as 23 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible."
   }
 }
