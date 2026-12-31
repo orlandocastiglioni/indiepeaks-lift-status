@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-31T08:15:23Z",
+  "fetchedAt": "2026-12-31T08:30:08Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 4,
+      "open": 15,
       "percentage": {
         "closed": 10.5,
         "hold": 0,
-        "open": 10.5,
-        "scheduled": 78.9
+        "open": 39.4,
+        "scheduled": 50
       },
-      "scheduled": 30
+      "scheduled": 19
     },
     "status": {
-      "Tapis de pr\u00e9 la joux": "scheduled",
-      "Tapis super-ch\u00e2tel": "scheduled",
+      "Tapis de pr\u00e9 la joux": "open",
+      "Tapis super-ch\u00e2tel": "open",
       "Tc super-ch\u00e2tel": "open",
       "Tk chalet neuf 1": "scheduled",
       "Tk chalet neuf 2": "scheduled",
@@ -26,14 +26,14 @@
       "Tk de covagnys": "closed",
       "Tk des bossons": "closed",
       "Tk des contrebandiers": "scheduled",
-      "Tk des coqs 1": "scheduled",
-      "Tk des coqs 2": "scheduled",
-      "Tk des coquelets": "scheduled",
-      "Tk des debutants": "scheduled",
+      "Tk des coqs 1": "open",
+      "Tk des coqs 2": "open",
+      "Tk des coquelets": "open",
+      "Tk des debutants": "open",
       "Tk des poussinets": "scheduled",
-      "Tk des poussins": "scheduled",
+      "Tk des poussins": "open",
       "Tk du douanier": "scheduled",
-      "Tk du lac": "scheduled",
+      "Tk du lac": "open",
       "Tk du queyset": "scheduled",
       "Tk du rubis": "closed",
       "Tk du stade": "closed",
@@ -41,16 +41,16 @@
       "Tk pre la vieille": "scheduled",
       "Tk tour de don": "scheduled",
       "Ts de barbossine": "scheduled",
-      "Ts petit-ch\u00e2tel": "scheduled",
+      "Ts petit-ch\u00e2tel": "open",
       "Tsd chaux des ros\u00e9es": "scheduled",
-      "Tsd conche": "scheduled",
+      "Tsd conche": "open",
       "Tsd de cornebois": "scheduled",
       "Tsd de l'echo alpin": "scheduled",
-      "Tsd de pierre longue": "scheduled",
-      "Tsd de pr\u00e9 la joux": "scheduled",
-      "Tsd des rochassons": "scheduled",
-      "Tsd du linga": "open",
-      "Tsd gabelou": "open",
+      "Tsd de pierre longue": "open",
+      "Tsd de pr\u00e9 la joux": "open",
+      "Tsd des rochassons": "open",
+      "Tsd du linga": "scheduled",
+      "Tsd gabelou": "scheduled",
       "Tsd les combes": "scheduled",
       "Tsd morclan": "scheduled",
       "Tsd portes du soleil": "open"
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798704072083,
+    "lifts": 1798704944439,
     "opening": 1798704057238,
-    "trails": 1798704072083,
+    "trails": 1798704944439,
     "weather": 0,
-    "webcams": 1798704057238
+    "webcams": 1798704927845
   },
   "trails": {
     "list": [
@@ -164,7 +164,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Chermillon superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -242,7 +242,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les combes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -380,7 +380,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "L'itineraire inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -392,7 +392,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La perdrix blanche superieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -422,7 +422,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "La perdrix blanche inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -510,7 +510,7 @@
       },
       {
         "name": "La serpentine",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Happy valley",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 11,
+      "closed": 12,
       "hold": 0,
-      "open": 13,
-      "scheduled": 52
+      "open": 18,
+      "scheduled": 46
     }
   }
 }
