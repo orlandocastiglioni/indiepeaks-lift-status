@@ -1,46 +1,46 @@
 {
-  "fetchedAt": "2026-12-31T07:30:22Z",
+  "fetchedAt": "2026-12-31T10:15:45Z",
   "href": "https://www.lescontamines.net/ouverture.html",
   "id": "domaine-skiable-des-contamines",
   "lifts": {
     "stats": {
-      "closed": 7,
+      "closed": 9,
       "hold": 0,
-      "open": 0,
+      "open": 15,
       "percentage": {
-        "closed": 28,
+        "closed": 36,
         "hold": 0,
-        "open": 0,
-        "scheduled": 72
+        "open": 60,
+        "scheduled": 4
       },
-      "scheduled": 18
+      "scheduled": 1
     },
     "status": {
-      "TC DE LA GORGE": "scheduled",
-      "TC DE LA RUELLE": "scheduled",
-      "TC DE MONTJOIE LAY": "scheduled",
-      "TC DU SIGNAL": "scheduled",
+      "TC DE LA GORGE": "open",
+      "TC DE LA RUELLE": "open",
+      "TC DE MONTJOIE LAY": "open",
+      "TC DU SIGNAL": "closed",
       "TELEBABY": "closed",
-      "TK DE LA GREVETTAZ": "scheduled",
-      "TK DE LA RUELLE": "scheduled",
-      "TK DE ROSELETTE": "scheduled",
-      "TK DES FOYERES": "scheduled",
+      "TK DE LA GREVETTAZ": "open",
+      "TK DE LA RUELLE": "open",
+      "TK DE ROSELETTE": "open",
+      "TK DES FOYERES": "open",
       "TK DES LOYERS": "closed",
-      "TK DU CHOTON": "scheduled",
+      "TK DU CHOTON": "open",
       "TK DU MONUMENT": "closed",
-      "TK DU PLAN": "scheduled",
-      "TK DU SIGNAL": "scheduled",
+      "TK DU PLAN": "open",
+      "TK DU SIGNAL": "open",
       "TK DU VELERAY": "closed",
-      "TK PIERRE BLANCHE": "scheduled",
+      "TK PIERRE BLANCHE": "open",
       "TLC DES FEUX": "closed",
       "TS AIGUILLE CROCHE": "closed",
-      "TS DE JONCTION": "scheduled",
+      "TS DE JONCTION": "open",
       "TSD BUCHE CROISEE": "scheduled",
-      "TSD DE MONTJOIE": "scheduled",
-      "TSD DE NANT ROUGE": "scheduled",
+      "TSD DE MONTJOIE": "open",
+      "TSD DE NANT ROUGE": "closed",
       "TSD DES TIERCES": "closed",
-      "TSD DU COL": "scheduled",
-      "TSD OLYMPIQUE": "scheduled"
+      "TSD DU COL": "open",
+      "TSD OLYMPIQUE": "open"
     }
   },
   "ll": [
@@ -49,11 +49,11 @@
   ],
   "name": "Domaine Skiable des Contamines",
   "timestamp": {
-    "lifts": 1798701333704,
-    "opening": 1798699522899,
-    "trails": 1798701333704,
+    "lifts": 1798711283622,
+    "opening": 1798708531732,
+    "trails": 1798711283622,
     "weather": 0,
-    "webcams": 1798701325292
+    "webcams": 1798711264813
   },
   "trails": {
     "list": [
@@ -145,7 +145,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "LA COMBE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "verte",
@@ -205,13 +205,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "LES COINS BAS",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "LES COINS HAUT",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -253,7 +253,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES RHODOS",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -355,14 +355,14 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "LES PRES",
-        "status": "scheduled"
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 14,
+      "closed": 18,
       "hold": 0,
-      "open": 34,
-      "scheduled": 2
+      "open": 32,
+      "scheduled": 0
     }
   }
 }

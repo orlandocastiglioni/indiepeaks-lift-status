@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T03:15:47Z",
+  "fetchedAt": "2026-12-31T10:15:45Z",
   "href": "https://www.oakhilloutdoorcenter.org/trail-conditions",
   "id": "oak-hill-outdoor-center",
   "ll": [
@@ -9,12 +9,16 @@
   "name": "Oak Hill Outdoor Center",
   "timestamp": {
     "lifts": 0,
-    "opening": 1798597815099,
-    "trails": 1798599654080,
+    "opening": 1798708531737,
+    "trails": 1798711290775,
     "weather": 0,
-    "webcams": 1798599627430
+    "webcams": 1798711264816
   },
   "trails": {
+    "hazards": {
+      "Early Season Loop": true,
+      "Silver Fox South": true
+    },
     "list": [
       {
         "level": "blue",
@@ -179,7 +183,7 @@
       {
         "level": "blue",
         "name": "Early Season Loop",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -204,7 +208,7 @@
       {
         "level": "blue",
         "name": "Silver Fox South",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -215,8 +219,8 @@
     "reportedAt": "2026-12-30T02:40:30.000Z",
     "stats": {
       "closed": 34,
-      "hold": 0,
-      "open": 5,
+      "hold": 2,
+      "open": 3,
       "scheduled": 0
     }
   }
