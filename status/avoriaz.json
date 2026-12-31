@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-31T08:45:13Z",
+  "fetchedAt": "2026-12-31T09:00:21Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 9,
       "hold": 0,
-      "open": 22,
+      "open": 23,
       "percentage": {
         "closed": 25.7,
         "hold": 0,
-        "open": 62.8,
-        "scheduled": 11.4
+        "open": 65.7,
+        "scheduled": 8.5
       },
-      "scheduled": 4
+      "scheduled": 3
     },
     "status": {
       "Td4 choucas": "scheduled",
@@ -26,9 +26,9 @@
       "Td6 fornet": "closed",
       "Td6 grandes combes": "closed",
       "Td6 lac-intrets": "scheduled",
-      "Td6 lechere": "scheduled",
+      "Td6 lechere": "open",
       "Td6 proclou": "open",
-      "Td6 prolays": "scheduled",
+      "Td6 prolays": "open",
       "Td6 seraussaix": "open",
       "Tk arare 2": "open",
       "Tk arare1": "open",
@@ -50,7 +50,7 @@
       "Ts3 cubore morzine": "closed",
       "Ts3 plateau": "open",
       "Ts6 tour": "open",
-      "Tsd stade": "open"
+      "Tsd stade": "scheduled"
     }
   },
   "ll": [
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798705833828,
+    "lifts": 1798706735647,
     "opening": 1798704057235,
-    "trails": 1798705833828,
+    "trails": 1798706735647,
     "weather": 0,
-    "webcams": 1798705818930
+    "webcams": 1798706719614
   },
   "trails": {
     "list": [
@@ -83,13 +83,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Bleue chavanette",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Fornet",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -101,19 +101,19 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Retour chavanette",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Alpages",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Lanches",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -137,13 +137,13 @@
         "grade": "verte",
         "level": "green",
         "name": "Lecherette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Abricotine",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -233,7 +233,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Vautna",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "noire",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 14,
+      "closed": 21,
       "hold": 0,
       "open": 35,
-      "scheduled": 18
+      "scheduled": 11
     }
   }
 }
