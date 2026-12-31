@@ -1,21 +1,27 @@
 {
-  "fetchedAt": "2026-12-31T18:30:11Z",
+  "fetchedAt": "2026-12-31T18:45:53Z",
   "href": "https://www.powderhorn.com/conditions/",
   "id": "powderhorn",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 0,
+      "open": 4,
       "percentage": {
-        "closed": 25,
-        "hold": 25,
-        "open": 25,
-        "scheduled": 25
+        "closed": 20,
+        "hold": 0,
+        "open": 80,
+        "scheduled": 0
       },
       "scheduled": 0
     },
-    "status": {}
+    "status": {
+      "Discovery Conveyor": "open",
+      "Easy Rider": "open",
+      "Explorer Conveyor": "open",
+      "Flat Top Flyer": "open",
+      "Wild West Express": "closed"
+    }
   },
   "ll": [
     -108.1506,
@@ -23,11 +29,11 @@
   ],
   "name": "Powderhorn",
   "timestamp": {
-    "lifts": 1798740946919,
-    "opening": 1798737380408,
-    "trails": 1798740946918,
+    "lifts": 1798741835706,
+    "opening": 1798741815457,
+    "trails": 1798741835706,
     "weather": 0,
-    "webcams": 1798740043040
+    "webcams": 1798741815457
   },
   "trails": {
     "list": [
