@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2027-01-01T01:45:13Z",
+  "fetchedAt": "2027-01-01T06:45:23Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 0,
-      "open": 4,
+      "open": 1,
       "percentage": {
         "closed": 18.1,
         "hold": 0,
-        "open": 36.3,
-        "scheduled": 45.4
+        "open": 9,
+        "scheduled": 72.7
       },
-      "scheduled": 5
+      "scheduled": 8
     },
     "status": {
       "Ballroom Carpet": "open",
-      "Buttercup": "open",
+      "Buttercup": "scheduled",
       "Cascade Express": "closed",
       "Daisy": "scheduled",
-      "Easy Rider": "open",
+      "Easy Rider": "scheduled",
       "Heather": "scheduled",
       "Hood River Express": "scheduled",
-      "Mt. Hood Express": "open",
+      "Mt. Hood Express": "scheduled",
       "Shooting Star Express": "scheduled",
       "Stadium Express": "scheduled",
       "Vista Express": "closed"
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798767056424,
-    "opening": 1798766158847,
-    "trails": 1798767057681,
-    "weather": 1798766167321,
-    "webcams": 1798767049514
+    "lifts": 1798785042292,
+    "opening": 1798783254131,
+    "trails": 1798785043543,
+    "weather": 1798782329661,
+    "webcams": 1798785035130
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Sunny",
-    "date": "2026-12-31",
+    "conditions": "Mostly Cloudy",
+    "date": "2027-01-01",
     "icon": [
       "icon-cloud",
-      "icon-sunny"
+      "icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 30
+      "max": 18
     },
-    "text": "Mostly sunny. High near 30, with temperatures falling to around 25 in the afternoon. Wind around 0 mph."
+    "text": "Mostly cloudy. Low around 18, with temperatures rising to around 20 overnight. West wind around 2 mph."
   }
 }
