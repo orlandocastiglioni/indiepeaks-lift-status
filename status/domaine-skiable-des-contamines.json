@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2027-01-01T15:00:25Z",
+  "fetchedAt": "2027-01-01T15:15:58Z",
   "href": "https://www.lescontamines.net/ouverture.html",
   "id": "domaine-skiable-des-contamines",
   "lifts": {
     "stats": {
-      "closed": 14,
+      "closed": 17,
       "hold": 0,
-      "open": 11,
+      "open": 7,
       "percentage": {
-        "closed": 56,
+        "closed": 68,
         "hold": 0,
-        "open": 44,
-        "scheduled": 0
+        "open": 28,
+        "scheduled": 4
       },
-      "scheduled": 0
+      "scheduled": 1
     },
     "status": {
       "TC DE LA GORGE": "open",
@@ -21,7 +21,7 @@
       "TC DE MONTJOIE LAY": "open",
       "TC DU SIGNAL": "closed",
       "TELEBABY": "closed",
-      "TK DE LA GREVETTAZ": "open",
+      "TK DE LA GREVETTAZ": "closed",
       "TK DE LA RUELLE": "open",
       "TK DE ROSELETTE": "closed",
       "TK DES FOYERES": "open",
@@ -29,12 +29,12 @@
       "TK DU CHOTON": "open",
       "TK DU MONUMENT": "closed",
       "TK DU PLAN": "closed",
-      "TK DU SIGNAL": "open",
+      "TK DU SIGNAL": "scheduled",
       "TK DU VELERAY": "closed",
-      "TK PIERRE BLANCHE": "open",
+      "TK PIERRE BLANCHE": "closed",
       "TLC DES FEUX": "closed",
       "TS AIGUILLE CROCHE": "closed",
-      "TS DE JONCTION": "open",
+      "TS DE JONCTION": "closed",
       "TSD BUCHE CROISEE": "closed",
       "TSD DE MONTJOIE": "open",
       "TSD DE NANT ROUGE": "closed",
@@ -49,11 +49,11 @@
   ],
   "name": "Domaine Skiable des Contamines",
   "timestamp": {
-    "lifts": 1798814733893,
+    "lifts": 1798815644191,
     "opening": 1798812931716,
-    "trails": 1798814733893,
+    "trails": 1798815644191,
     "weather": 0,
-    "webcams": 1798814723223
+    "webcams": 1798815634011
   },
   "trails": {
     "list": [
@@ -109,7 +109,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "JONCTION",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -133,13 +133,13 @@
         "grade": "verte",
         "level": "green",
         "name": "SIGNAL",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "BOULEVARD",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -151,13 +151,13 @@
         "grade": "verte",
         "level": "green",
         "name": "COL SIGNAL",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LES CHAMOIS",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -175,13 +175,13 @@
         "grade": "rouge",
         "level": "black",
         "name": "LA BRETELLE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "COL",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -193,7 +193,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "OLYMPIQUE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "noire",
@@ -205,13 +205,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "LES COINS BAS",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "LES COINS HAUT",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -229,31 +229,31 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES TIERCES",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "NANT ROUGE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LES BESOENS",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "BARTAVELLE",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LES RHODOS",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -337,7 +337,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES MARMOTTES",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -359,9 +359,9 @@
       }
     ],
     "stats": {
-      "closed": 18,
+      "closed": 34,
       "hold": 0,
-      "open": 31,
+      "open": 15,
       "scheduled": 1
     }
   }

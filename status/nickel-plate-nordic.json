@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T15:00:25Z",
+  "fetchedAt": "2027-01-01T15:15:58Z",
   "href": "https://nickelplatenordic.org/",
   "id": "nickel-plate-nordic",
   "ll": [
@@ -10,16 +10,17 @@
   "timestamp": {
     "lifts": 0,
     "opening": 1798812931720,
-    "trails": 1798814752006,
+    "trails": 1798815659933,
     "weather": 0,
-    "webcams": 1798814723225
+    "webcams": 1798815634014
   },
   "trails": {
     "hazards": {
       "Buck's East": true,
       "Buck's West": true,
       "Reimer's East": true,
-      "Winter's Meadows": true
+      "Reimer's Reach": true,
+      "Reimer's West": true
     },
     "list": [
       {
@@ -50,7 +51,7 @@
       {
         "level": "black",
         "name": "Reimer's Reach",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -60,7 +61,7 @@
       {
         "level": "green",
         "name": "Winter's Meadows",
-        "status": "hold"
+        "status": "open"
       },
       {
         "level": "green",
@@ -150,7 +151,7 @@
       {
         "level": "blue",
         "name": "Reimer's West",
-        "status": "closed"
+        "status": "hold"
       },
       {
         "level": "green",
@@ -183,11 +184,11 @@
         "status": "open"
       }
     ],
-    "reportedAt": "2027-01-01T14:30:20.000Z",
+    "reportedAt": "2027-01-01T14:39:19.000Z",
     "stats": {
-      "closed": 3,
-      "hold": 4,
-      "open": 25,
+      "closed": 1,
+      "hold": 5,
+      "open": 26,
       "scheduled": 0
     }
   }
