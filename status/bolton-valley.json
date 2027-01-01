@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T20:00:19Z",
+  "fetchedAt": "2027-01-01T18:00:35Z",
   "href": "https://www.boltonvalley.com/winter/trail-maps-snow-reports/snow-reports/",
   "id": "bolton-valley",
   "lifts": {
@@ -30,11 +30,11 @@
   ],
   "name": "Bolton Valley",
   "timestamp": {
-    "lifts": 1798746378423,
-    "opening": 1798745428742,
-    "trails": 1798746378425,
-    "weather": 1798746377290,
-    "webcams": 1798746369768
+    "lifts": 1798825521218,
+    "opening": 1798824672567,
+    "trails": 1798825521220,
+    "weather": 1798818343324,
+    "webcams": 1798825513654
   },
   "trails": {
     "list": [
@@ -161,7 +161,7 @@
       {
         "level": "blue",
         "name": "Alta Vista",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -191,7 +191,7 @@
       {
         "level": "blue",
         "name": "Enchanted Forest",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -266,7 +266,7 @@
       {
         "level": "blue",
         "name": "TFR",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -351,12 +351,12 @@
       {
         "level": "black",
         "name": "Vermont 200",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "black",
         "name": "Vista Glades",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
@@ -376,12 +376,12 @@
       {
         "level": "doubleBlack",
         "name": "TNT",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "terrainPark",
         "name": "Hide Away",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "terrainPark",
@@ -395,18 +395,18 @@
       }
     ],
     "stats": {
-      "closed": 48,
+      "closed": 45,
       "hold": 0,
-      "open": 23,
+      "open": 26,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-31",
+    "conditions": "Sunny",
+    "date": "2027-01-01",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.421673&lon=-72.84948",
@@ -415,8 +415,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 19
+      "max": 26
     },
-    "text": "Mostly cloudy, with a high near 19. Northwest wind around 5 mph."
+    "text": "Sunny, with a high near 26. Northwest wind around 1 mph."
   }
 }
