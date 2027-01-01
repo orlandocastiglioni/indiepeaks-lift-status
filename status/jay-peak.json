@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-31T18:15:13Z",
+  "fetchedAt": "2027-01-01T12:30:45Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 1,
       "hold": 0,
-      "open": 7,
+      "open": 8,
       "percentage": {
-        "closed": 22.2,
+        "closed": 11.1,
         "hold": 0,
-        "open": 77.7,
+        "open": 88.8,
         "scheduled": 0
       },
       "scheduled": 0
@@ -24,7 +24,7 @@
       "Stateside Carpet": "open",
       "Taxi Quad": "open",
       "Tramside Carpet": "open",
-      "Village Double": "closed"
+      "Village Double": "open"
     }
   },
   "ll": [
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1798740050844,
-    "opening": 1798737380404,
-    "trails": 1798740050844,
-    "weather": 1798734664495,
-    "webcams": 1798740043039
+    "lifts": 1798805723831,
+    "opening": 1798804825176,
+    "trails": 1798805723831,
+    "weather": 1798805723070,
+    "webcams": 1798805715714
   },
   "trails": {
     "list": [
@@ -139,7 +139,7 @@
       {
         "level": "blue",
         "name": "Lower Goat Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -239,7 +239,7 @@
       {
         "level": "blue",
         "name": "Upper Goat Run",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -518,18 +518,18 @@
       }
     ],
     "stats": {
-      "closed": 64,
+      "closed": 62,
       "hold": 0,
-      "open": 31,
+      "open": 33,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-12-31",
+    "conditions": "Sunny",
+    "date": "2027-01-01",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 18
+      "max": 23
     },
-    "text": "Partly sunny, with a high near 18. Wind chill values as low as 0. Northwest wind 5 to 9 mph."
+    "text": "Sunny, with a high near 23. Wind chill values as low as 0. Northwest wind 0 to 9 mph."
   }
 }
