@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2027-01-01T08:30:23Z",
+  "fetchedAt": "2027-01-01T08:45:55Z",
   "href": "https://www.lescontamines.net/ouverture.html",
   "id": "domaine-skiable-des-contamines",
   "lifts": {
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 8,
+      "open": 14,
       "percentage": {
         "closed": 28,
         "hold": 0,
-        "open": 32,
-        "scheduled": 40
+        "open": 56,
+        "scheduled": 16
       },
-      "scheduled": 10
+      "scheduled": 4
     },
     "status": {
       "TC DE LA GORGE": "open",
@@ -21,14 +21,14 @@
       "TC DE MONTJOIE LAY": "open",
       "TC DU SIGNAL": "open",
       "TELEBABY": "closed",
-      "TK DE LA GREVETTAZ": "scheduled",
+      "TK DE LA GREVETTAZ": "open",
       "TK DE LA RUELLE": "open",
       "TK DE ROSELETTE": "scheduled",
-      "TK DES FOYERES": "scheduled",
+      "TK DES FOYERES": "open",
       "TK DES LOYERS": "closed",
       "TK DU CHOTON": "open",
       "TK DU MONUMENT": "closed",
-      "TK DU PLAN": "scheduled",
+      "TK DU PLAN": "open",
       "TK DU SIGNAL": "scheduled",
       "TK DU VELERAY": "closed",
       "TK PIERRE BLANCHE": "scheduled",
@@ -37,10 +37,10 @@
       "TS DE JONCTION": "open",
       "TSD BUCHE CROISEE": "scheduled",
       "TSD DE MONTJOIE": "open",
-      "TSD DE NANT ROUGE": "scheduled",
+      "TSD DE NANT ROUGE": "open",
       "TSD DES TIERCES": "closed",
-      "TSD DU COL": "scheduled",
-      "TSD OLYMPIQUE": "scheduled"
+      "TSD DU COL": "open",
+      "TSD OLYMPIQUE": "open"
     }
   },
   "ll": [
@@ -49,11 +49,11 @@
   ],
   "name": "Domaine Skiable des Contamines",
   "timestamp": {
-    "lifts": 1798791321308,
-    "opening": 1798787717551,
-    "trails": 1798791321308,
+    "lifts": 1798792241702,
+    "opening": 1798792231263,
+    "trails": 1798792241702,
     "weather": 0,
-    "webcams": 1798791310292
+    "webcams": 1798792231263
   },
   "trails": {
     "list": [
@@ -253,7 +253,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES RHODOS",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -361,8 +361,8 @@
     "stats": {
       "closed": 16,
       "hold": 0,
-      "open": 32,
-      "scheduled": 2
+      "open": 33,
+      "scheduled": 1
     }
   }
 }
