@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2027-01-01T09:30:55Z",
+  "fetchedAt": "2027-01-01T10:15:42Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 4,
       "hold": 0,
-      "open": 11,
+      "open": 9,
       "percentage": {
-        "closed": 15.3,
+        "closed": 30.7,
         "hold": 0,
-        "open": 84.6,
+        "open": 69.2,
         "scheduled": 0
       },
       "scheduled": 0
@@ -27,8 +27,8 @@
       "Schwandlift": "closed",
       "See-Eck Bahn": "open",
       "Swisscord": "open",
-      "Zweil\u00e4nderbahn": "open",
-      "Zwerenalpbahn": "open"
+      "Zweil\u00e4nderbahn": "closed",
+      "Zwerenalpbahn": "closed"
     }
   },
   "ll": [
@@ -37,11 +37,11 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798794987891,
-    "opening": 1798792231263,
-    "trails": 1798794987891,
+    "lifts": 1798797658712,
+    "opening": 1798795865411,
+    "trails": 1798797658712,
     "weather": 0,
-    "webcams": 1798794964550
+    "webcams": 1798797637063
   },
   "trails": {
     "list": [
@@ -166,12 +166,6 @@
         "status": "closed"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "2-L\u00e4nder-Piste",
-        "status": "open"
-      },
-      {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Zwerenalp-Piste",
@@ -196,6 +190,12 @@
         "status": "open"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "2-L\u00e4nder-Piste",
+        "status": "closed"
+      },
+      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Buckelpiste Zweil\u00e4nderbahn",
@@ -213,9 +213,9 @@
       }
     ],
     "stats": {
-      "closed": 6,
+      "closed": 7,
       "hold": 0,
-      "open": 22,
+      "open": 21,
       "scheduled": 0
     }
   }
