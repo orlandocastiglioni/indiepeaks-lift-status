@@ -1,46 +1,46 @@
 {
-  "fetchedAt": "2027-01-01T15:45:28Z",
+  "fetchedAt": "2027-01-01T16:15:55Z",
   "href": "https://www.lescontamines.net/ouverture.html",
   "id": "domaine-skiable-des-contamines",
   "lifts": {
     "stats": {
-      "closed": 17,
+      "closed": 7,
       "hold": 0,
-      "open": 2,
+      "open": 0,
       "percentage": {
-        "closed": 68,
+        "closed": 28,
         "hold": 0,
-        "open": 8,
-        "scheduled": 24
+        "open": 0,
+        "scheduled": 72
       },
-      "scheduled": 6
+      "scheduled": 18
     },
     "status": {
-      "TC DE LA GORGE": "open",
+      "TC DE LA GORGE": "scheduled",
       "TC DE LA RUELLE": "scheduled",
-      "TC DE MONTJOIE LAY": "open",
-      "TC DU SIGNAL": "closed",
+      "TC DE MONTJOIE LAY": "scheduled",
+      "TC DU SIGNAL": "scheduled",
       "TELEBABY": "closed",
-      "TK DE LA GREVETTAZ": "closed",
+      "TK DE LA GREVETTAZ": "scheduled",
       "TK DE LA RUELLE": "scheduled",
-      "TK DE ROSELETTE": "closed",
+      "TK DE ROSELETTE": "scheduled",
       "TK DES FOYERES": "scheduled",
       "TK DES LOYERS": "closed",
       "TK DU CHOTON": "scheduled",
       "TK DU MONUMENT": "closed",
-      "TK DU PLAN": "closed",
+      "TK DU PLAN": "scheduled",
       "TK DU SIGNAL": "scheduled",
       "TK DU VELERAY": "closed",
-      "TK PIERRE BLANCHE": "closed",
+      "TK PIERRE BLANCHE": "scheduled",
       "TLC DES FEUX": "closed",
       "TS AIGUILLE CROCHE": "closed",
-      "TS DE JONCTION": "closed",
-      "TSD BUCHE CROISEE": "closed",
+      "TS DE JONCTION": "scheduled",
+      "TSD BUCHE CROISEE": "scheduled",
       "TSD DE MONTJOIE": "scheduled",
-      "TSD DE NANT ROUGE": "closed",
+      "TSD DE NANT ROUGE": "scheduled",
       "TSD DES TIERCES": "closed",
-      "TSD DU COL": "closed",
-      "TSD OLYMPIQUE": "closed"
+      "TSD DU COL": "scheduled",
+      "TSD OLYMPIQUE": "scheduled"
     }
   },
   "ll": [
@@ -49,11 +49,11 @@
   ],
   "name": "Domaine Skiable des Contamines",
   "timestamp": {
-    "lifts": 1798817436460,
+    "lifts": 1798819257670,
     "opening": 1798816564657,
-    "trails": 1798817436460,
+    "trails": 1798819257669,
     "weather": 0,
-    "webcams": 1798817425341
+    "webcams": 1798819247187
   },
   "trails": {
     "list": [
@@ -109,7 +109,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "JONCTION",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -133,13 +133,13 @@
         "grade": "verte",
         "level": "green",
         "name": "SIGNAL",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "BOULEVARD",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -151,67 +151,67 @@
         "grade": "verte",
         "level": "green",
         "name": "COL SIGNAL",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LES CHAMOIS",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "FREDZE",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "GENTIANES",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LA BRETELLE",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "COL",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LA BUCHE",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "OLYMPIQUE",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "noire",
         "level": "doubleBlack",
         "name": "TOBOGAN",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "LES COINS BAS",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "LES COINS HAUT",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -229,31 +229,31 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES TIERCES",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "NANT ROUGE",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LES BESOENS",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "BARTAVELLE",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LES RHODOS",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "rouge",
@@ -307,13 +307,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "LA CROIX",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "LE COL",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -331,19 +331,19 @@
         "grade": "rouge",
         "level": "black",
         "name": "BOUQUETINS",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LES MARMOTTES",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "LES PLANS",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -359,10 +359,10 @@
       }
     ],
     "stats": {
-      "closed": 39,
+      "closed": 15,
       "hold": 0,
-      "open": 11,
-      "scheduled": 0
+      "open": 34,
+      "scheduled": 1
     }
   }
 }

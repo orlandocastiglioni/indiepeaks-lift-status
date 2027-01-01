@@ -1,22 +1,23 @@
 {
-  "fetchedAt": "2026-10-07T01:30:34Z",
+  "fetchedAt": "2027-01-01T16:15:55Z",
   "href": "https://bousquetmountain.com/lift-trail-status/",
   "id": "bousquet",
   "lifts": {
     "stats": {
-      "closed": 3,
+      "closed": 2,
       "hold": 0,
-      "open": 0,
+      "open": 2,
       "percentage": {
-        "closed": 100,
+        "closed": 50,
         "hold": 0,
-        "open": 0,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Beginner area carpet": "closed",
+      "Beginner area carpet": "open",
+      "Pop-Up terrain Park": "open",
       "Tube town carpet": "closed",
       "yellow chair": "closed"
     }
@@ -27,18 +28,18 @@
   ],
   "name": "Bousquet Mountain",
   "timestamp": {
-    "lifts": 1791335755006,
-    "opening": 1791333057118,
-    "trails": 1791335755006,
+    "lifts": 1798819266411,
+    "opening": 1798816564656,
+    "trails": 1798819266410,
     "weather": 0,
-    "webcams": 0
+    "webcams": 1798819247186
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Cindy's Way - Beginner Area",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -152,9 +153,9 @@
       }
     ],
     "stats": {
-      "closed": 23,
+      "closed": 22,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "scheduled": 0
     }
   }
