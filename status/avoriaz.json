@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2027-01-01T09:00:42Z",
+  "fetchedAt": "2027-01-01T09:15:55Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 5,
       "hold": 0,
-      "open": 29,
+      "open": 30,
       "percentage": {
         "closed": 14.2,
         "hold": 0,
-        "open": 82.8,
-        "scheduled": 2.8
+        "open": 85.7,
+        "scheduled": 0
       },
-      "scheduled": 1
+      "scheduled": 0
     },
     "status": {
       "Td4 choucas": "open",
@@ -23,7 +23,7 @@
       "Td6 brochaux": "open",
       "Td6 cases": "closed",
       "Td6 chaux fleurie": "open",
-      "Td6 fornet": "scheduled",
+      "Td6 fornet": "open",
       "Td6 grandes combes": "open",
       "Td6 lac-intrets": "open",
       "Td6 lechere": "open",
@@ -59,9 +59,9 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798793180000,
+    "lifts": 1798794068147,
     "opening": 1798792231260,
-    "trails": 1798793180000,
+    "trails": 1798794068147,
     "weather": 0,
     "webcams": 1798793162850
   },
@@ -95,7 +95,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Marmotte snowcross",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -107,7 +107,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Alpages",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -125,7 +125,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Pschott snowcross",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "verte",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 10,
+      "closed": 12,
       "hold": 0,
-      "open": 51,
-      "scheduled": 6
+      "open": 52,
+      "scheduled": 3
     }
   }
 }
