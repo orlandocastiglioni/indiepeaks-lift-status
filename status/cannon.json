@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T16:45:58Z",
+  "fetchedAt": "2027-01-01T21:00:33Z",
   "href": "https://www.cannonmt.com/trails-lifts",
   "id": "cannon",
   "lifts": {
@@ -33,11 +33,11 @@
   ],
   "name": "Cannon",
   "timestamp": {
-    "lifts": 1798821041692,
-    "opening": 1798821028649,
-    "trails": 1798821041692,
-    "weather": 1798818343328,
-    "webcams": 1798821028649
+    "lifts": 1798836350215,
+    "opening": 1798832751460,
+    "trails": 1798836350215,
+    "weather": 1798833682814,
+    "webcams": 1798836334946
   },
   "trails": {
     "list": [
@@ -84,7 +84,7 @@
       {
         "level": "blue",
         "name": "VISTA WAY",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -269,7 +269,7 @@
       {
         "level": "blue",
         "name": "TIME ZONE",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -553,18 +553,18 @@
       }
     ],
     "stats": {
-      "closed": 86,
-      "hold": 0,
-      "open": 16,
+      "closed": 87,
+      "hold": 1,
+      "open": 14,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Sunny",
+    "conditions": "Mostly Sunny",
     "date": "2027-01-01",
     "icon": [
-      "basenone",
-      "icon-sun"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.156452&lon=-71.698418",
@@ -573,8 +573,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 26
+      "max": 28
     },
-    "text": "Sunny. High near 26, with temperatures falling to around 19 in the afternoon. Wind chill values as low as -2. Northwest wind 5 to 10 mph."
+    "text": "Mostly sunny. High near 28, with temperatures falling to around 17 in the afternoon. Northwest wind 10 to 15 mph, with gusts as high as 25 mph."
   }
 }
