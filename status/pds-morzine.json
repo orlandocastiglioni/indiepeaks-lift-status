@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2027-01-01T08:00:29Z",
+  "fetchedAt": "2027-01-01T08:15:03Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/morzine/",
   "id": "pds-morzine",
   "lifts": {
     "stats": {
       "closed": 6,
       "hold": 0,
-      "open": 5,
+      "open": 7,
       "percentage": {
         "closed": 30,
         "hold": 0,
-        "open": 25,
-        "scheduled": 45
+        "open": 35,
+        "scheduled": 35
       },
-      "scheduled": 9
+      "scheduled": 7
     },
     "status": {
       "Tapis de l'aiglon": "scheduled",
@@ -24,7 +24,7 @@
       "Tk du poireau 1": "scheduled",
       "Tk du poireau 2": "closed",
       "Tk mas verjus": "closed",
-      "Tph de nyon": "scheduled",
+      "Tph de nyon": "open",
       "Ts de la crusaz": "closed",
       "Ts de nabor": "open",
       "Ts des fys": "closed",
@@ -33,7 +33,7 @@
       "Ts du pr\u00e9 favre": "closed",
       "Ts les t\u00eates": "scheduled",
       "Ts pointe de nyon": "scheduled",
-      "Tsd belv\u00e9d\u00e8re": "scheduled",
+      "Tsd belv\u00e9d\u00e8re": "open",
       "Tsd chamossi\u00e8re": "scheduled",
       "Tsd les troncs": "scheduled"
     }
@@ -44,11 +44,11 @@
   ],
   "name": "Morzine (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798789554460,
+    "lifts": 1798790454943,
     "opening": 1798787717554,
-    "trails": 1798789554460,
+    "trails": 1798790454943,
     "weather": 0,
-    "webcams": 1798789538670
+    "webcams": 1798790439608
   },
   "trails": {
     "list": [
@@ -68,7 +68,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le li\u00e8vre partie haute",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -80,13 +80,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les granges",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les paquerages",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -194,7 +194,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Corbeau",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -260,7 +260,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Hermine partie haute",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -284,7 +284,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Olympique partie haute",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -348,10 +348,10 @@
       }
     ],
     "stats": {
-      "closed": 22,
+      "closed": 23,
       "hold": 0,
-      "open": 4,
-      "scheduled": 23
+      "open": 9,
+      "scheduled": 17
     }
   }
 }
