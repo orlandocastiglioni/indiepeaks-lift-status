@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2027-01-01T08:15:03Z",
+  "fetchedAt": "2027-01-01T08:30:23Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/la-chapelle-dabondance/",
   "id": "la-chapelle-dabondance",
   "lifts": {
     "stats": {
       "closed": 3,
       "hold": 0,
-      "open": 3,
+      "open": 6,
       "percentage": {
         "closed": 33.3,
         "hold": 0,
-        "open": 33.3,
-        "scheduled": 33.3
+        "open": 66.6,
+        "scheduled": 0
       },
-      "scheduled": 3
+      "scheduled": 0
     },
     "status": {
       "Tc la panthiaz": "open",
       "Tk la combe": "closed",
-      "Tk le bambi": "scheduled",
+      "Tk le bambi": "open",
       "Tk le dahu": "open",
       "Tk les pres 1": "closed",
       "Tk les pres 2": "closed",
-      "Ts de braitaz": "scheduled",
-      "Ts les fontaines": "scheduled",
+      "Ts de braitaz": "open",
+      "Ts les fontaines": "open",
       "Tsd cret-beni": "open"
     }
   },
@@ -33,11 +33,11 @@
   ],
   "name": "La Chapelle d'Abondance (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798790454094,
+    "lifts": 1798791323999,
     "opening": 1798787717552,
-    "trails": 1798790454094,
+    "trails": 1798791323998,
     "weather": 0,
-    "webcams": 1798790439606
+    "webcams": 1798791310294
   },
   "trails": {
     "list": [
@@ -147,7 +147,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Renard",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -177,7 +177,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Cerf haut",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -201,8 +201,8 @@
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 5,
-      "scheduled": 21
+      "open": 7,
+      "scheduled": 19
     }
   }
 }

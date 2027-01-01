@@ -1,33 +1,33 @@
 {
-  "fetchedAt": "2027-01-01T08:15:03Z",
+  "fetchedAt": "2027-01-01T08:30:23Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 6,
+      "open": 10,
       "percentage": {
         "closed": 7.6,
         "hold": 0,
-        "open": 46.1,
-        "scheduled": 46.1
+        "open": 76.9,
+        "scheduled": 15.3
       },
-      "scheduled": 6
+      "scheduled": 2
     },
     "status": {
       "Fellhorn-Gipfelbahn": "scheduled",
       "Fellhornbahn I": "open",
-      "Fellhornbahn II": "scheduled",
+      "Fellhornbahn II": "open",
       "Ideallift": "open",
       "Kanzelwandbahn": "open",
       "Kesslerlift": "open",
-      "M\u00f6serbahn": "scheduled",
+      "M\u00f6serbahn": "open",
       "Scheidtobel": "scheduled",
       "Schwandlift": "closed",
       "See-Eck Bahn": "open",
-      "Swisscord": "scheduled",
-      "Zweil\u00e4nderbahn": "scheduled",
+      "Swisscord": "open",
+      "Zweil\u00e4nderbahn": "open",
       "Zwerenalpbahn": "open"
     }
   },
@@ -37,11 +37,11 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798790461583,
+    "lifts": 1798791330649,
     "opening": 1798787717551,
-    "trails": 1798790461582,
+    "trails": 1798791330648,
     "weather": 0,
-    "webcams": 1798790439605
+    "webcams": 1798791310293
   },
   "trails": {
     "list": [
@@ -82,6 +82,42 @@
         "status": "open"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Heubichl-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "M\u00f6ser-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Damenabfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Obere Geren-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Walsergund-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Standard-Piste",
+        "status": "open"
+      },
+      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Buckelpiste Haushang",
@@ -94,58 +130,22 @@
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Heubichl-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "M\u00f6ser-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Damenabfahrt",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Obere Geren-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Walsergund-Piste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Standard-Piste",
-        "status": "scheduled"
-      },
-      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "M\u00f6serroute",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Route Schwer",
         "level": "doubleBlack",
         "name": "Route Katzenkopf",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Bierenwangpiste",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "Piste Mittel",
@@ -164,6 +164,12 @@
         "level": "black",
         "name": "Lifttrasse",
         "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "2-L\u00e4nder-Piste",
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
@@ -190,12 +196,6 @@
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "2-L\u00e4nder-Piste",
-        "status": "closed"
-      },
-      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Buckelpiste Zweil\u00e4nderbahn",
@@ -213,10 +213,10 @@
       }
     ],
     "stats": {
-      "closed": 7,
+      "closed": 6,
       "hold": 0,
-      "open": 12,
-      "scheduled": 9
+      "open": 22,
+      "scheduled": 0
     }
   }
 }

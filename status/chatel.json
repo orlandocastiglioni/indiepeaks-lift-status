@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2027-01-01T08:15:03Z",
+  "fetchedAt": "2027-01-01T08:30:23Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 17,
+      "open": 22,
       "percentage": {
         "closed": 10.5,
         "hold": 0,
-        "open": 44.7,
-        "scheduled": 44.7
+        "open": 57.8,
+        "scheduled": 31.5
       },
-      "scheduled": 17
+      "scheduled": 12
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "open",
@@ -34,13 +34,13 @@
       "Tk des poussins": "open",
       "Tk du douanier": "scheduled",
       "Tk du lac": "open",
-      "Tk du queyset": "scheduled",
+      "Tk du queyset": "open",
       "Tk du rubis": "closed",
       "Tk du stade": "closed",
       "Tk onnaz": "scheduled",
       "Tk pre la vieille": "scheduled",
       "Tk tour de don": "scheduled",
-      "Ts de barbossine": "scheduled",
+      "Ts de barbossine": "open",
       "Ts petit-ch\u00e2tel": "open",
       "Tsd chaux des ros\u00e9es": "scheduled",
       "Tsd conche": "open",
@@ -48,11 +48,11 @@
       "Tsd de l'echo alpin": "open",
       "Tsd de pierre longue": "open",
       "Tsd de pr\u00e9 la joux": "open",
-      "Tsd des rochassons": "scheduled",
+      "Tsd des rochassons": "open",
       "Tsd du linga": "open",
       "Tsd gabelou": "open",
-      "Tsd les combes": "scheduled",
-      "Tsd morclan": "scheduled",
+      "Tsd les combes": "open",
+      "Tsd morclan": "open",
       "Tsd portes du soleil": "open"
     }
   },
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798790455488,
+    "lifts": 1798791324844,
     "opening": 1798787717550,
-    "trails": 1798790455488,
+    "trails": 1798791324844,
     "weather": 0,
-    "webcams": 1798790439604
+    "webcams": 1798791310292
   },
   "trails": {
     "list": [
@@ -134,7 +134,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le lac",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -152,7 +152,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Panoramique inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -170,7 +170,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Foli\u00e8re",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -224,7 +224,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La leiche",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -344,13 +344,13 @@
         "grade": "verte",
         "level": "green",
         "name": "Les covagnys",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "verte",
         "level": "green",
         "name": "Les rubis",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "verte",
@@ -368,25 +368,25 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Le ch\u00e9sery",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Les blattins",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "L'itineraire inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "La casse-noisette superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -404,25 +404,25 @@
         "grade": "rouge",
         "level": "black",
         "name": "Les rochassons superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "Pr\u00e9 la joux superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "La casse-noisette inferieure",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "grade": "rouge",
         "level": "black",
         "name": "La perdrix blanche inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -440,7 +440,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Pr\u00e9 la joux intermediaire",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -464,7 +464,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Les rhododendrons superieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -494,7 +494,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Aire de luges super chatel",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "La franco suisse",
@@ -518,10 +518,10 @@
       }
     ],
     "stats": {
-      "closed": 8,
+      "closed": 11,
       "hold": 0,
-      "open": 28,
-      "scheduled": 40
+      "open": 42,
+      "scheduled": 23
     }
   }
 }
