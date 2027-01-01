@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T17:01:00Z",
+  "fetchedAt": "2027-01-01T17:15:03Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1798821977868,
+    "lifts": 1798822878319,
     "opening": 1798821028652,
-    "trails": 1798821977868,
+    "trails": 1798822878319,
     "weather": 1798820163014,
-    "webcams": 1798821969765
+    "webcams": 1798822871317
   },
   "trails": {
     "list": [
@@ -60,16 +60,6 @@
         "level": "green",
         "name": "Interstate",
         "status": "closed"
-      },
-      {
-        "level": "green",
-        "name": "Kangaroo Trail",
-        "status": "open"
-      },
-      {
-        "level": "green",
-        "name": "Lower Can Am",
-        "status": "open"
       },
       {
         "level": "green",
@@ -128,8 +118,18 @@
       },
       {
         "level": "blue",
+        "name": "Kangaroo Trail",
+        "status": "open"
+      },
+      {
+        "level": "blue",
         "name": "Kokomo",
         "status": "closed"
+      },
+      {
+        "level": "blue",
+        "name": "Lower Can Am",
+        "status": "open"
       },
       {
         "level": "blue",
@@ -209,11 +209,6 @@
       {
         "level": "blue",
         "name": "Sweetheart",
-        "status": "open"
-      },
-      {
-        "level": "blue",
-        "name": "Taxi",
         "status": "open"
       },
       {
@@ -328,6 +323,11 @@
       },
       {
         "level": "black",
+        "name": "Taxi",
+        "status": "open"
+      },
+      {
+        "level": "black",
         "name": "The Jet",
         "status": "open"
       },
@@ -434,7 +434,7 @@
       {
         "level": "doubleBlack",
         "name": "Buck Woods",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "doubleBlack",
@@ -518,9 +518,9 @@
       }
     ],
     "stats": {
-      "closed": 58,
+      "closed": 57,
       "hold": 0,
-      "open": 37,
+      "open": 38,
       "scheduled": 0
     }
   },

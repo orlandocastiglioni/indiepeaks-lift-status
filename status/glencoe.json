@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2027-01-01T09:15:55Z",
+  "fetchedAt": "2027-01-01T17:15:03Z",
   "href": "https://www.glencoemountain.co.uk/snow-report/",
   "id": "glencoe",
   "lifts": {
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 2,
+      "open": 0,
       "percentage": {
         "closed": 70,
         "hold": 0,
-        "open": 20,
-        "scheduled": 10
+        "open": 0,
+        "scheduled": 30
       },
-      "scheduled": 1
+      "scheduled": 3
     },
     "status": {
-      "Access Chairlift": "open",
+      "Access Chairlift": "scheduled",
       "Cliffhanger Chairlift": "closed",
       "Coire Pollach Tow": "scheduled",
       "Dry Slope Magic Carpet": "closed",
       "Main Basin T-Bar Tow": "closed",
-      "Plateau Poma": "open",
+      "Plateau Poma": "scheduled",
       "Rannoch Button Tow": "closed",
       "Rannoch Chairlift": "closed",
       "Sledging Magic Carpet": "closed",
@@ -34,18 +34,18 @@
   ],
   "name": "Glencoe Mountain",
   "timestamp": {
-    "lifts": 1798794066111,
-    "opening": 1798792231263,
-    "trails": 1798794066110,
+    "lifts": 1798822883974,
+    "opening": 1798821028651,
+    "trails": 1798822883974,
     "weather": 0,
-    "webcams": 1798793162853
+    "webcams": 1798822871316
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Plateau Run",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -139,18 +139,18 @@
       },
       {
         "name": "Sledging Area",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Old Mugs Alley",
-        "status": "open"
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 18,
+      "closed": 21,
       "hold": 0,
-      "open": 3,
+      "open": 0,
       "scheduled": 0
     }
   }
