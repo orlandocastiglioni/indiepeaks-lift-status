@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2027-01-01T13:45:40Z",
+  "fetchedAt": "2027-01-01T15:00:25Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "walmendingerhorn",
   "lifts": {
     "stats": {
-      "closed": 3,
+      "closed": 0,
       "hold": 0,
-      "open": 3,
+      "open": 6,
       "percentage": {
-        "closed": 50,
+        "closed": 0,
         "hold": 0,
-        "open": 50,
+        "open": 100,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Doppelsessellift Walmendingerhorn": "closed",
+      "Doppelsessellift Walmendingerhorn": "open",
       "Jedermannlift": "open",
       "Mooslift": "open",
-      "Muttelberg": "closed",
-      "Walmendingerhornbahn": "closed",
+      "Muttelberg": "open",
+      "Walmendingerhornbahn": "open",
       "Wildentallift": "open"
     }
   },
@@ -30,11 +30,11 @@
   ],
   "name": "Walmendingerhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798810271613,
-    "opening": 1798808427611,
-    "trails": 1798810271613,
+    "lifts": 1798814744724,
+    "opening": 1798812931724,
+    "trails": 1798814744724,
     "weather": 0,
-    "webcams": 1798809348224
+    "webcams": 1798814723227
   },
   "trails": {
     "list": [
@@ -42,6 +42,18 @@
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Jedermannpiste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Walmendingerhorn-Abfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Muttelberg-Abfahrt",
         "status": "open"
       },
       {
@@ -63,12 +75,6 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Walmendingerhorn-Abfahrt",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
         "name": "Talabfahrt Walmendingerhorn",
         "status": "closed"
       },
@@ -76,12 +82,6 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Doppelsessellift-Abfahrt",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Muttelberg-Abfahrt",
         "status": "closed"
       },
       {
@@ -126,9 +126,9 @@
       }
     ],
     "stats": {
-      "closed": 12,
+      "closed": 10,
       "hold": 0,
-      "open": 5,
+      "open": 7,
       "scheduled": 0
     }
   }

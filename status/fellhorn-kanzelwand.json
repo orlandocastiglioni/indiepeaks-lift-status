@@ -1,34 +1,34 @@
 {
-  "fetchedAt": "2027-01-01T14:15:25Z",
+  "fetchedAt": "2027-01-01T15:00:25Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 10,
+      "closed": 2,
       "hold": 0,
-      "open": 3,
+      "open": 11,
       "percentage": {
-        "closed": 76.9,
+        "closed": 15.3,
         "hold": 0,
-        "open": 23,
+        "open": 84.6,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Fellhorn-Gipfelbahn": "closed",
-      "Fellhornbahn I": "open",
-      "Fellhornbahn II": "closed",
+      "Fellhorn-Gipfelbahn": "open",
+      "Fellhornbahn I": "closed",
+      "Fellhornbahn II": "open",
       "Ideallift": "open",
-      "Kanzelwandbahn": "closed",
+      "Kanzelwandbahn": "open",
       "Kesslerlift": "open",
-      "M\u00f6serbahn": "closed",
-      "Scheidtobel": "closed",
+      "M\u00f6serbahn": "open",
+      "Scheidtobel": "open",
       "Schwandlift": "closed",
-      "See-Eck Bahn": "closed",
-      "Swisscord": "closed",
-      "Zweil\u00e4nderbahn": "closed",
-      "Zwerenalpbahn": "closed"
+      "See-Eck Bahn": "open",
+      "Swisscord": "open",
+      "Zweil\u00e4nderbahn": "open",
+      "Zwerenalpbahn": "open"
     }
   },
   "ll": [
@@ -37,11 +37,11 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798812032438,
-    "opening": 1798808427605,
-    "trails": 1798812032437,
+    "lifts": 1798814744724,
+    "opening": 1798812931716,
+    "trails": 1798814744724,
     "weather": 0,
-    "webcams": 1798812010996
+    "webcams": 1798814723224
   },
   "trails": {
     "list": [
@@ -76,6 +76,42 @@
         "status": "open"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Heubichl-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "M\u00f6ser-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Damenabfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Obere Geren-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Walsergund-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Standard-Piste",
+        "status": "open"
+      },
+      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Buckelpiste Haushang",
@@ -88,6 +124,12 @@
         "status": "open"
       },
       {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Bierenwangpiste",
+        "status": "open"
+      },
+      {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Faistenoy-Abfahrt",
@@ -96,43 +138,7 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Heubichl-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "M\u00f6ser-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Damenabfahrt",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
         "name": "Katzenkopf-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Obere Geren-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Walsergund-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Standard-Piste",
         "status": "closed"
       },
       {
@@ -160,10 +166,22 @@
         "status": "closed"
       },
       {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "2-L\u00e4nder-Piste",
+        "status": "open"
+      },
+      {
         "grade": "Piste Leicht",
         "level": "blue",
-        "name": "Bierenwangpiste",
-        "status": "closed"
+        "name": "Zwerenalp-Piste",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Kanzelwand Talabfahrt",
+        "status": "open"
       },
       {
         "grade": "Piste Leicht",
@@ -176,24 +194,6 @@
         "level": "blue",
         "name": "Ideallift-Abfahrt",
         "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "2-L\u00e4nder-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Zwerenalp-Piste",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Kanzelwand Talabfahrt",
-        "status": "closed"
       },
       {
         "grade": "Piste Schwer",
@@ -213,9 +213,9 @@
       }
     ],
     "stats": {
-      "closed": 18,
+      "closed": 8,
       "hold": 0,
-      "open": 9,
+      "open": 19,
       "scheduled": 1
     }
   }
