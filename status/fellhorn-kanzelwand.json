@@ -1,34 +1,34 @@
 {
-  "fetchedAt": "2027-01-01T00:15:42Z",
+  "fetchedAt": "2027-01-01T07:45:30Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 1,
       "hold": 0,
-      "open": 11,
+      "open": 2,
       "percentage": {
-        "closed": 15.3,
+        "closed": 7.6,
         "hold": 0,
-        "open": 84.6,
-        "scheduled": 0
+        "open": 15.3,
+        "scheduled": 76.9
       },
-      "scheduled": 0
+      "scheduled": 10
     },
     "status": {
-      "Fellhorn-Gipfelbahn": "open",
-      "Fellhornbahn I": "closed",
-      "Fellhornbahn II": "open",
+      "Fellhorn-Gipfelbahn": "scheduled",
+      "Fellhornbahn I": "open",
+      "Fellhornbahn II": "scheduled",
       "Ideallift": "open",
-      "Kanzelwandbahn": "open",
-      "Kesslerlift": "open",
-      "M\u00f6serbahn": "open",
-      "Scheidtobel": "open",
+      "Kanzelwandbahn": "scheduled",
+      "Kesslerlift": "scheduled",
+      "M\u00f6serbahn": "scheduled",
+      "Scheidtobel": "scheduled",
       "Schwandlift": "closed",
-      "See-Eck Bahn": "open",
-      "Swisscord": "open",
-      "Zweil\u00e4nderbahn": "open",
-      "Zwerenalpbahn": "open"
+      "See-Eck Bahn": "scheduled",
+      "Swisscord": "scheduled",
+      "Zweil\u00e4nderbahn": "scheduled",
+      "Zwerenalpbahn": "scheduled"
     }
   },
   "ll": [
@@ -37,14 +37,20 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798761655014,
-    "opening": 1798758060529,
-    "trails": 1798761655014,
+    "lifts": 1798788648731,
+    "opening": 1798787717551,
+    "trails": 1798788648731,
     "weather": 0,
-    "webcams": 1798761634554
+    "webcams": 1798788628146
   },
   "trails": {
     "list": [
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Faistenoy-Abfahrt",
+        "status": "open"
+      },
       {
         "grade": "Piste Mittel",
         "level": "black",
@@ -70,33 +76,9 @@
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Heubichl-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "M\u00f6ser-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Damenabfahrt",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Obere Geren-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Walsergund-Piste",
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "Branntwein-Piste",
         "status": "open"
       },
       {
@@ -112,45 +94,63 @@
         "status": "open"
       },
       {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Bierenwangpiste",
-        "status": "open"
-      },
-      {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Faistenoy-Abfahrt",
+        "name": "Heubichl-Piste",
         "status": "scheduled"
       },
       {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "Branntwein-Piste",
-        "status": "closed"
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "M\u00f6ser-Piste",
+        "status": "scheduled"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Katzenkopf-Piste",
-        "status": "closed"
+        "name": "Damenabfahrt",
+        "status": "scheduled"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Obere Geren-Piste",
+        "status": "scheduled"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Walsergund-Piste",
+        "status": "scheduled"
       },
       {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Standard-Piste",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "M\u00f6serroute",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "Route Schwer",
         "level": "doubleBlack",
         "name": "Route Katzenkopf",
+        "status": "scheduled"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Bierenwangpiste",
+        "status": "scheduled"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Katzenkopf-Piste",
         "status": "closed"
       },
       {
@@ -166,24 +166,6 @@
         "status": "closed"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "2-L\u00e4nder-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Zwerenalp-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Kanzelwand Talabfahrt",
-        "status": "open"
-      },
-      {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Kessler-Hang",
@@ -194,6 +176,24 @@
         "level": "blue",
         "name": "Ideallift-Abfahrt",
         "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "2-L\u00e4nder-Piste",
+        "status": "scheduled"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Zwerenalp-Piste",
+        "status": "scheduled"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Kanzelwand Talabfahrt",
+        "status": "scheduled"
       },
       {
         "grade": "Piste Schwer",
@@ -213,10 +213,10 @@
       }
     ],
     "stats": {
-      "closed": 10,
+      "closed": 6,
       "hold": 0,
-      "open": 17,
-      "scheduled": 1
+      "open": 10,
+      "scheduled": 12
     }
   }
 }

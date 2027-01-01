@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-31T17:45:03Z",
+  "fetchedAt": "2027-01-01T07:45:30Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/chatel/",
   "id": "chatel",
   "lifts": {
     "stats": {
       "closed": 4,
       "hold": 0,
-      "open": 0,
+      "open": 1,
       "percentage": {
         "closed": 10.5,
         "hold": 0,
-        "open": 0,
-        "scheduled": 89.4
+        "open": 2.6,
+        "scheduled": 86.8
       },
-      "scheduled": 34
+      "scheduled": 33
     },
     "status": {
       "Tapis de pr\u00e9 la joux": "scheduled",
       "Tapis super-ch\u00e2tel": "scheduled",
-      "Tc super-ch\u00e2tel": "scheduled",
+      "Tc super-ch\u00e2tel": "open",
       "Tk chalet neuf 1": "scheduled",
       "Tk chalet neuf 2": "scheduled",
       "Tk chermeu": "scheduled",
@@ -62,11 +62,11 @@
   ],
   "name": "Ch\u00e2tel (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798738265958,
-    "opening": 1798737359304,
-    "trails": 1798738265958,
+    "lifts": 1798788642860,
+    "opening": 1798787717550,
+    "trails": 1798788642860,
     "weather": 0,
-    "webcams": 1798738251304
+    "webcams": 1798788628145
   },
   "trails": {
     "list": [
@@ -98,13 +98,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Bellevue",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Chalet neuf",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -116,7 +116,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Chermeu",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -182,7 +182,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Chermillon inferieure",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -520,8 +520,8 @@
     "stats": {
       "closed": 8,
       "hold": 0,
-      "open": 0,
-      "scheduled": 68
+      "open": 4,
+      "scheduled": 64
     }
   }
 }
