@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T10:15:42Z",
+  "fetchedAt": "2027-01-01T10:30:23Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
@@ -37,20 +37,14 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798797658712,
+    "lifts": 1798798572394,
     "opening": 1798795865411,
-    "trails": 1798797658712,
+    "trails": 1798798572394,
     "weather": 0,
-    "webcams": 1798797637063
+    "webcams": 1798798547938
   },
   "trails": {
     "list": [
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Faistenoy-Abfahrt",
-        "status": "open"
-      },
       {
         "grade": "Piste Mittel",
         "level": "black",
@@ -150,6 +144,12 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
+        "name": "Faistenoy-Abfahrt",
+        "status": "scheduled"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
         "name": "Katzenkopf-Piste",
         "status": "closed"
       },
@@ -215,8 +215,8 @@
     "stats": {
       "closed": 7,
       "hold": 0,
-      "open": 21,
-      "scheduled": 0
+      "open": 20,
+      "scheduled": 1
     }
   }
 }
