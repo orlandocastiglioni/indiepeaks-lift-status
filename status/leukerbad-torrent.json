@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2027-01-01T06:45:23Z",
+  "fetchedAt": "2027-01-01T07:00:09Z",
   "href": "https://leukerbad.ch",
   "id": "leukerbad-torrent",
   "lifts": {
-    "reportedAt": "2027-01-01T06:15:00.000Z",
+    "reportedAt": "2027-01-01T06:43:00.000Z",
     "stats": {
       "closed": 0,
       "hold": 0,
@@ -32,11 +32,11 @@
   ],
   "name": "Leukerbad Torrent",
   "timestamp": {
-    "lifts": 1798785042988,
+    "lifts": 1798785933438,
     "opening": 1798783254129,
-    "trails": 1798785042988,
+    "trails": 1798785933438,
     "weather": 0,
-    "webcams": 1798785035129
+    "webcams": 1798785926003
   },
   "trails": {
     "list": [
@@ -128,7 +128,7 @@
         "grade": "schwarz",
         "level": "doubleBlack",
         "name": "15 Talabfahrt nach Leukerbad",
-        "status": "open"
+        "status": "scheduled"
       },
       {
         "grade": "schwarz",
@@ -144,18 +144,18 @@
       {
         "grade": "gelb",
         "name": "21 Freeride Tschantamaria",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "gelb",
         "name": "22 Freeride Torrentstafel",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "Snowpark",
         "level": "terrainPark",
         "name": "10 Funpark / Tempomessung",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "Schlittelbahn",
@@ -180,17 +180,17 @@
       {
         "grade": "Wanderweg",
         "name": "30 Panoramaweg",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "Wanderweg",
         "name": "30a Rinderh\u00fctte - Bankjini",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "Wanderweg",
         "name": "30b Bankjini - Torrentalp",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "Schneeschuh-Wandern",
@@ -205,7 +205,7 @@
       {
         "grade": "Tourenski",
         "name": "2 MOVEMENT Tracks Rinderh\u00fctte",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "Tourenski",
@@ -213,12 +213,12 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2027-01-01T06:15:00.000Z",
+    "reportedAt": "2027-01-01T06:43:00.000Z",
     "stats": {
-      "closed": 7,
+      "closed": 12,
       "hold": 0,
-      "open": 24,
-      "scheduled": 0
+      "open": 17,
+      "scheduled": 2
     }
   }
 }

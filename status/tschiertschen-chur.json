@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-31T22:45:40Z",
+  "fetchedAt": "2027-01-01T07:00:09Z",
   "href": "https://www.siscontrol.ch/report/tschiertschen",
   "id": "tschiertschen-chur",
   "lifts": {
     "stats": {
       "closed": 0,
       "hold": 0,
-      "open": 6,
+      "open": 5,
       "percentage": {
         "closed": 0,
         "hold": 0,
-        "open": 100,
-        "scheduled": 0
+        "open": 83.3,
+        "scheduled": 16.6
       },
-      "scheduled": 0
+      "scheduled": 1
     },
     "status": {
       "A Waldstafel": "open",
       "B H\u00fcenerch\u00f6pf": "open",
-      "C G\u00fcrgaletsch": "open",
+      "C G\u00fcrgaletsch": "scheduled",
       "D Jochalp": "open",
       "Ponylift": "open",
       "Zauberteppich": "open"
@@ -30,11 +30,11 @@
   ],
   "name": "Tschiertschen - Chur",
   "timestamp": {
-    "lifts": 1798756384423,
-    "opening": 1798753556094,
-    "trails": 1798756384423,
+    "lifts": 1798786083364,
+    "opening": 1798783254136,
+    "trails": 1798786083364,
     "weather": 0,
-    "webcams": 1798756248721
+    "webcams": 1798785926006
   },
   "trails": {
     "list": [
@@ -60,7 +60,7 @@
         "grade": "rot",
         "level": "black",
         "name": "6 Fr\u00fceschluocht",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "grade": "blau",
@@ -129,10 +129,10 @@
       }
     ],
     "stats": {
-      "closed": 4,
+      "closed": 3,
       "hold": 0,
       "open": 11,
-      "scheduled": 0
+      "scheduled": 1
     }
   }
 }
