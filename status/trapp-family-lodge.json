@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T13:30:38Z",
+  "fetchedAt": "2027-01-01T13:45:40Z",
   "href": "https://www.vontrappresort.com/",
   "id": "trapp-family-lodge",
   "ll": [
@@ -10,13 +10,15 @@
   "timestamp": {
     "lifts": 0,
     "opening": 1798808427611,
-    "trails": 1798809380279,
+    "trails": 1798810279098,
     "weather": 0,
     "webcams": 1798809348224
   },
   "trails": {
     "hazards": {
-      "Cabin Trail": true
+      "Cabin Trail": true,
+      "Slayton Pasture Trail": true,
+      "Sleigh Road (Upper)": true
     },
     "list": [
       {
@@ -62,7 +64,7 @@
       {
         "level": "blue",
         "name": "Slayton Pasture Trail",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "blue",
@@ -107,7 +109,7 @@
       {
         "level": "green",
         "name": "Sleigh Road (Upper)",
-        "status": "open"
+        "status": "hold"
       },
       {
         "level": "black",
@@ -205,11 +207,11 @@
         "status": "open"
       }
     ],
-    "reportedAt": "2027-01-01T12:59:54.000Z",
+    "reportedAt": "2027-01-01T13:15:04.000Z",
     "stats": {
       "closed": 16,
-      "hold": 1,
-      "open": 20,
+      "hold": 3,
+      "open": 18,
       "scheduled": 0
     }
   }
