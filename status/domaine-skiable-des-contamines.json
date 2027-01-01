@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2027-01-01T15:15:58Z",
+  "fetchedAt": "2027-01-01T15:30:18Z",
   "href": "https://www.lescontamines.net/ouverture.html",
   "id": "domaine-skiable-des-contamines",
   "lifts": {
     "stats": {
       "closed": 17,
       "hold": 0,
-      "open": 7,
+      "open": 4,
       "percentage": {
         "closed": 68,
         "hold": 0,
-        "open": 28,
-        "scheduled": 4
+        "open": 16,
+        "scheduled": 16
       },
-      "scheduled": 1
+      "scheduled": 4
     },
     "status": {
       "TC DE LA GORGE": "open",
@@ -22,11 +22,11 @@
       "TC DU SIGNAL": "closed",
       "TELEBABY": "closed",
       "TK DE LA GREVETTAZ": "closed",
-      "TK DE LA RUELLE": "open",
+      "TK DE LA RUELLE": "scheduled",
       "TK DE ROSELETTE": "closed",
       "TK DES FOYERES": "open",
       "TK DES LOYERS": "closed",
-      "TK DU CHOTON": "open",
+      "TK DU CHOTON": "scheduled",
       "TK DU MONUMENT": "closed",
       "TK DU PLAN": "closed",
       "TK DU SIGNAL": "scheduled",
@@ -36,7 +36,7 @@
       "TS AIGUILLE CROCHE": "closed",
       "TS DE JONCTION": "closed",
       "TSD BUCHE CROISEE": "closed",
-      "TSD DE MONTJOIE": "open",
+      "TSD DE MONTJOIE": "scheduled",
       "TSD DE NANT ROUGE": "closed",
       "TSD DES TIERCES": "closed",
       "TSD DU COL": "closed",
@@ -49,11 +49,11 @@
   ],
   "name": "Domaine Skiable des Contamines",
   "timestamp": {
-    "lifts": 1798815644191,
-    "opening": 1798812931716,
-    "trails": 1798815644191,
+    "lifts": 1798816576584,
+    "opening": 1798816564657,
+    "trails": 1798816576584,
     "weather": 0,
-    "webcams": 1798815634011
+    "webcams": 1798816564657
   },
   "trails": {
     "list": [
@@ -307,13 +307,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "LA CROIX",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "LE COL",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "bleue",
@@ -331,7 +331,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "BOUQUETINS",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -343,7 +343,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "LES PLANS",
-        "status": "open"
+        "status": "closed"
       },
       {
         "grade": "rouge",
@@ -355,14 +355,14 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "LES PRES",
-        "status": "scheduled"
+        "status": "closed"
       }
     ],
     "stats": {
-      "closed": 34,
+      "closed": 39,
       "hold": 0,
-      "open": 15,
-      "scheduled": 1
+      "open": 11,
+      "scheduled": 0
     }
   }
 }

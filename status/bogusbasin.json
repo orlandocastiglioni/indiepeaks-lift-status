@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T13:45:40Z",
+  "fetchedAt": "2027-01-01T15:30:18Z",
   "href": "https://bogusbasin.org/your-mountain/trails-grooming/",
   "id": "bogusbasin",
   "lifts": {
@@ -34,11 +34,11 @@
   ],
   "name": "Bogus Basin",
   "timestamp": {
-    "lifts": 1798810261397,
-    "opening": 1798808427603,
-    "trails": 1798810261397,
-    "weather": 1798805723037,
-    "webcams": 1798810249222
+    "lifts": 1798816578376,
+    "opening": 1798816564656,
+    "trails": 1798816578376,
+    "weather": 1798812939163,
+    "webcams": 1798816564656
   },
   "trails": {
     "list": [
@@ -65,7 +65,7 @@
       {
         "level": "blue",
         "name": "Shaker Ridge",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -509,18 +509,18 @@
       }
     ],
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 93,
+      "open": 92,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
+    "conditions": "Scattered Snow Showers",
     "date": "2027-01-01",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=43.764&lon=-116.104",
@@ -529,8 +529,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 21
+      "max": 29
     },
-    "text": "Mostly cloudy, with a low around 21. North northeast wind around 3 mph."
+    "text": "Scattered snow showers between 11am and 5pm, then widespread snow showers and patchy fog. Mostly cloudy, with a high near 29. East wind 3 to 7 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible."
   }
 }

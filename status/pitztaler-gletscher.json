@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2027-01-01T12:45:17Z",
+  "fetchedAt": "2027-01-01T15:30:18Z",
   "href": "https://www.pitztaler-gletscher.at/pistenplan-und-liftstatus",
   "id": "pitztaler-gletscher",
   "lifts": {
     "stats": {
-      "closed": 2,
+      "closed": 0,
       "hold": 0,
-      "open": 10,
+      "open": 12,
       "percentage": {
-        "closed": 16.6,
+        "closed": 0,
         "hold": 0,
-        "open": 83.3,
+        "open": 100,
         "scheduled": 0
       },
       "scheduled": 0
@@ -22,12 +22,12 @@
       "Grubenkopf": "open",
       "Hirschtal": "open",
       "Mittagskogel": "open",
-      "Mittelbergbahn": "closed",
+      "Mittelbergbahn": "open",
       "Muttenkopf": "open",
       "Rifflseebahn": "open",
       "Schlepplift Brunnenkogel": "open",
       "Sunna Alm Bahn": "open",
-      "Wildspitzbahn": "closed"
+      "Wildspitzbahn": "open"
     }
   },
   "ll": [
@@ -36,11 +36,11 @@
   ],
   "name": "Pitztaler Gletscher",
   "timestamp": {
-    "lifts": 1798806665568,
-    "opening": 1798804825179,
-    "trails": 1798806665568,
+    "lifts": 1798816574444,
+    "opening": 1798816564662,
+    "trails": 1798816574444,
     "weather": 0,
-    "webcams": 1798806656392
+    "webcams": 1798816564662
   },
   "trails": {
     "list": [
@@ -77,27 +77,27 @@
       {
         "level": "black",
         "name": "26 Wildspitz",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "28 Panorama",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "29 Downhill",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "33 Schweizer Weg",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
         "name": "34 Hoher Rain",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -107,7 +107,7 @@
       {
         "level": "blue",
         "name": "36 Mittelberg",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -196,9 +196,9 @@
       }
     ],
     "stats": {
-      "closed": 11,
+      "closed": 5,
       "hold": 0,
-      "open": 19,
+      "open": 25,
       "scheduled": 0
     }
   }
