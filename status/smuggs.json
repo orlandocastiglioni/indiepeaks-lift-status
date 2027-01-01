@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-31T21:45:53Z",
+  "fetchedAt": "2027-01-01T14:15:25Z",
   "href": "https://www.smuggs.com/conditions/winter-report/",
   "id": "smuggs",
   "lifts": {
     "stats": {
-      "closed": 3,
+      "closed": 4,
       "hold": 0,
-      "open": 5,
+      "open": 4,
       "percentage": {
-        "closed": 37.5,
+        "closed": 50,
         "hold": 0,
-        "open": 62.5,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
@@ -22,7 +22,7 @@
       "Morse Highlands Lift": "closed",
       "Sir Henry\u2019s Glider Lift": "open",
       "Sterling Lift": "open",
-      "Sterling T-Bar Lift": "open",
+      "Sterling T-Bar Lift": "closed",
       "Village Lift": "closed"
     }
   },
@@ -32,11 +32,11 @@
   ],
   "name": "Smugglers' Notch",
   "timestamp": {
-    "lifts": 1798752622213,
-    "opening": 1798749032108,
-    "trails": 1798752623335,
-    "weather": 1798748148831,
-    "webcams": 1798752615352
+    "lifts": 1798812017938,
+    "opening": 1798808427610,
+    "trails": 1798812019450,
+    "weather": 1798811156987,
+    "webcams": 1798812010999
   },
   "trails": {
     "list": [
@@ -464,11 +464,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-12-31",
+    "conditions": "Sunny",
+    "date": "2027-01-01",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basenone",
+      "icon-sun"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.589092&lon=-72.78833",
@@ -477,8 +477,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 22
+      "max": 28
     },
-    "text": "Mostly cloudy, with a high near 22. Northwest wind around 2 mph."
+    "text": "Sunny. High near 28, with temperatures falling to around 22 in the afternoon. North wind around 1 mph."
   }
 }

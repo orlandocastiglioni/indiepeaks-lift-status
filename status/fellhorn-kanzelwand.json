@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2027-01-01T13:15:40Z",
+  "fetchedAt": "2027-01-01T14:15:25Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "fellhorn-kanzelwand",
   "lifts": {
     "stats": {
-      "closed": 8,
+      "closed": 10,
       "hold": 0,
-      "open": 5,
+      "open": 3,
       "percentage": {
-        "closed": 61.5,
+        "closed": 76.9,
         "hold": 0,
-        "open": 38.4,
+        "open": 23,
         "scheduled": 0
       },
       "scheduled": 0
@@ -25,8 +25,8 @@
       "M\u00f6serbahn": "closed",
       "Scheidtobel": "closed",
       "Schwandlift": "closed",
-      "See-Eck Bahn": "open",
-      "Swisscord": "open",
+      "See-Eck Bahn": "closed",
+      "Swisscord": "closed",
       "Zweil\u00e4nderbahn": "closed",
       "Zwerenalpbahn": "closed"
     }
@@ -37,11 +37,11 @@
   ],
   "name": "Fellhorn / Kanzelwand (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798808447946,
+    "lifts": 1798812032438,
     "opening": 1798808427605,
-    "trails": 1798808447946,
+    "trails": 1798812032437,
     "weather": 0,
-    "webcams": 1798808427605
+    "webcams": 1798812010996
   },
   "trails": {
     "list": [
@@ -76,42 +76,6 @@
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Heubichl-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "M\u00f6ser-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Damenabfahrt",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Obere Geren-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Walsergund-Piste",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Standard-Piste",
-        "status": "open"
-      },
-      {
         "grade": "Piste Schwer",
         "level": "doubleBlack",
         "name": "Buckelpiste Haushang",
@@ -124,24 +88,6 @@
         "status": "open"
       },
       {
-        "grade": "Piste Schwer",
-        "level": "doubleBlack",
-        "name": "M\u00f6serroute",
-        "status": "open"
-      },
-      {
-        "grade": "Route Schwer",
-        "level": "doubleBlack",
-        "name": "Route Katzenkopf",
-        "status": "open"
-      },
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Bierenwangpiste",
-        "status": "open"
-      },
-      {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Faistenoy-Abfahrt",
@@ -150,7 +96,55 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
+        "name": "Heubichl-Piste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "M\u00f6ser-Piste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Damenabfahrt",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
         "name": "Katzenkopf-Piste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Obere Geren-Piste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Walsergund-Piste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Standard-Piste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Schwer",
+        "level": "doubleBlack",
+        "name": "M\u00f6serroute",
+        "status": "closed"
+      },
+      {
+        "grade": "Route Schwer",
+        "level": "doubleBlack",
+        "name": "Route Katzenkopf",
         "status": "closed"
       },
       {
@@ -163,6 +157,12 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Lifttrasse",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Bierenwangpiste",
         "status": "closed"
       },
       {
@@ -213,9 +213,9 @@
       }
     ],
     "stats": {
-      "closed": 9,
+      "closed": 18,
       "hold": 0,
-      "open": 18,
+      "open": 9,
       "scheduled": 1
     }
   }

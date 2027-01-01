@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-31T21:00:10Z",
+  "fetchedAt": "2027-01-01T14:15:25Z",
   "href": "https://whiteface.com/mountain/conditions/",
   "id": "whiteface",
   "lifts": {
     "stats": {
       "closed": 5,
-      "hold": 0,
-      "open": 7,
+      "hold": 1,
+      "open": 6,
       "percentage": {
         "closed": 41.6,
-        "hold": 0,
-        "open": 58.3,
+        "hold": 8.3,
+        "open": 50,
         "scheduled": 0
       },
       "scheduled": 0
@@ -25,7 +25,7 @@
       "Freeway": "closed",
       "Little Whiteface": "closed",
       "Lookout Mountain": "closed",
-      "Summit Quad": "open",
+      "Summit Quad": "hold",
       "The Notch": "open",
       "Warhorse": "open"
     }
@@ -36,11 +36,11 @@
   ],
   "name": "Whiteface",
   "timestamp": {
-    "lifts": 1798750258584,
-    "opening": 1798749032109,
-    "trails": 1798750258584,
-    "weather": 1798748149097,
-    "webcams": 1798749963002
+    "lifts": 1798812317262,
+    "opening": 1798808427612,
+    "trails": 1798812317262,
+    "weather": 1798811157004,
+    "webcams": 1798812011000
   },
   "trails": {
     "list": [
@@ -52,7 +52,7 @@
       {
         "level": "green",
         "name": "Boreen Loop",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -112,7 +112,7 @@
       {
         "level": "blue",
         "name": "Tom Cat",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -122,7 +122,7 @@
       {
         "level": "blue",
         "name": "Upper Valley",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -132,7 +132,7 @@
       {
         "level": "green",
         "name": "Wolf",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -152,17 +152,17 @@
       {
         "level": "green",
         "name": "Round-a-bout",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Wolf Run",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
         "name": "Bear",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "green",
@@ -267,7 +267,7 @@
       {
         "level": "blue",
         "name": "High Country Road",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -317,7 +317,7 @@
       {
         "level": "blue",
         "name": "Parkway Exit",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
@@ -327,7 +327,7 @@
       {
         "level": "blue",
         "name": "Tollhouse",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -482,7 +482,7 @@
       {
         "level": "black",
         "name": "Yellow Dot",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
@@ -546,15 +546,15 @@
       }
     ],
     "stats": {
-      "closed": 42,
+      "closed": 51,
       "hold": 0,
-      "open": 58,
+      "open": 49,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Partly Sunny",
-    "date": "2026-12-31",
+    "conditions": "Mostly Sunny",
+    "date": "2027-01-01",
     "icon": [
       "icon-cloud",
       "icon-sunny"
@@ -566,8 +566,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 29
+      "max": 30
     },
-    "text": "Partly sunny. High near 29, with temperatures falling to around 23 in the afternoon. West wind around 2 mph."
+    "text": "Mostly sunny, with a high near 30. North wind around 1 mph."
   }
 }
