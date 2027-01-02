@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2027-01-02T08:45:28Z",
+  "fetchedAt": "2027-01-02T09:00:48Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
       "closed": 12,
       "hold": 0,
-      "open": 16,
+      "open": 18,
       "percentage": {
         "closed": 34.2,
         "hold": 0,
-        "open": 45.7,
-        "scheduled": 20
+        "open": 51.4,
+        "scheduled": 14.2
       },
-      "scheduled": 7
+      "scheduled": 5
     },
     "status": {
       "Td4 choucas": "closed",
@@ -22,17 +22,17 @@
       "Td4 zore": "open",
       "Td6 brochaux": "open",
       "Td6 cases": "closed",
-      "Td6 chaux fleurie": "scheduled",
+      "Td6 chaux fleurie": "open",
       "Td6 fornet": "closed",
       "Td6 grandes combes": "closed",
       "Td6 lac-intrets": "closed",
       "Td6 lechere": "open",
       "Td6 proclou": "open",
-      "Td6 prolays": "scheduled",
+      "Td6 prolays": "open",
       "Td6 seraussaix": "open",
-      "Tk arare 2": "open",
+      "Tk arare 2": "scheduled",
       "Tk arare1": "scheduled",
-      "Tk barmettes": "scheduled",
+      "Tk barmettes": "open",
       "Tk baron": "closed",
       "Tk chapelle": "open",
       "Tk chavanette 1": "closed",
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798878627238,
-    "opening": 1798875039214,
-    "trails": 1798878627238,
+    "lifts": 1798879550407,
+    "opening": 1798879533863,
+    "trails": 1798879550407,
     "weather": 0,
-    "webcams": 1798878613256
+    "webcams": 1798879533863
   },
   "trails": {
     "list": [
@@ -131,7 +131,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Barmettes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -173,7 +173,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Grand plan",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -215,7 +215,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Chaux fleurie",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -243,7 +243,7 @@
       },
       {
         "name": "Snowpark stash",
-        "status": "closed"
+        "status": "open"
       },
       {
         "name": "Rando choco-peaux",
@@ -275,7 +275,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Alpage de seraussaix",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -287,7 +287,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Les gernes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -309,7 +309,7 @@
       },
       {
         "name": "Snowpark lil stash",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "verte",
@@ -343,13 +343,13 @@
       },
       {
         "name": "Snowpark chapelle",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Bleue d'arare",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 26,
+      "closed": 25,
       "hold": 0,
-      "open": 26,
-      "scheduled": 15
+      "open": 35,
+      "scheduled": 7
     }
   }
 }
