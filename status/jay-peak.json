@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2027-01-01T19:30:18Z",
+  "fetchedAt": "2027-01-02T12:15:56Z",
   "href": "https://jaypeakresort.com/skiing-riding/snow-report-maps/snow-report",
   "id": "jay-peak",
   "lifts": {
     "stats": {
-      "closed": 1,
+      "closed": 0,
       "hold": 0,
-      "open": 8,
+      "open": 9,
       "percentage": {
-        "closed": 11.1,
+        "closed": 0,
         "hold": 0,
-        "open": 88.8,
+        "open": 100,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Aerial Tram": "closed",
+      "Aerial Tram": "open",
       "Bonaventure Quad": "open",
       "Flyer Quad": "open",
       "Jet Triple": "open",
@@ -33,11 +33,11 @@
   ],
   "name": "Jay Peak",
   "timestamp": {
-    "lifts": 1798830967831,
-    "opening": 1798829117193,
-    "trails": 1798830967831,
-    "weather": 1798828242274,
-    "webcams": 1798830959562
+    "lifts": 1798891233084,
+    "opening": 1798888512664,
+    "trails": 1798891233084,
+    "weather": 1798889430181,
+    "webcams": 1798891225860
   },
   "trails": {
     "list": [
@@ -59,7 +59,7 @@
       {
         "level": "green",
         "name": "Interstate",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -234,7 +234,7 @@
       {
         "level": "blue",
         "name": "Vermonter",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -518,18 +518,18 @@
       }
     ],
     "stats": {
-      "closed": 56,
+      "closed": 54,
       "hold": 0,
-      "open": 39,
+      "open": 41,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Sunny",
-    "date": "2027-01-01",
+    "conditions": "Partly Cloudy",
+    "date": "2027-01-02",
     "icon": [
-      "basenone",
-      "icon-sun"
+      "basecloud",
+      "icon-frosty icon-night"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=44.928837&lon=-72.501701",
@@ -538,8 +538,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 23
+      "max": 10
     },
-    "text": "Sunny, with a high near 23. Northwest wind around 1 mph."
+    "text": "Partly cloudy, with a low around 10. North wind around 6 mph."
   }
 }

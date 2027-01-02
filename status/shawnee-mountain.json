@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2027-01-02T02:15:25Z",
+  "fetchedAt": "2027-01-02T12:15:56Z",
   "href": "https://shawneemt.com/snow-report/",
   "id": "shawnee-mountain",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 6,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
-        "closed": 100,
+        "closed": 66.6,
         "hold": 0,
-        "open": 0,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "B. Arrowhead - Quad": "closed",
-      "C. Tomahawk - Express": "closed",
+      "C. Tomahawk - Express": "open",
       "D. Tecumseh - Double": "closed",
       "E. Lookout - Double": "closed",
       "F. Bushkill - Double": "closed",
-      "G. Little Chief - Double": "closed",
-      "H. Little Chief - Carpet": "closed",
+      "G. Little Chief - Double": "open",
+      "H. Little Chief - Carpet": "open",
       "I. Learning Center - Carpet": "closed",
       "Skiwee Carpet": "closed"
     }
@@ -33,11 +33,11 @@
   ],
   "name": "Shawnee Mountain",
   "timestamp": {
-    "lifts": 1798855434557,
-    "opening": 1798853461129,
-    "trails": 1798855434557,
-    "weather": 1798850737241,
-    "webcams": 1798855232577
+    "lifts": 1798891424682,
+    "opening": 1798888512668,
+    "trails": 1798891424682,
+    "weather": 1798889431027,
+    "webcams": 1798891225863
   },
   "trails": {
     "list": [
@@ -200,11 +200,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy then Light Snow",
+    "conditions": "Light Snow then Partly Sunny",
     "date": "2027-01-02",
     "icon": [
-      "basecloud",
-      "icon-snowy"
+      "icon-cloud",
+      "icon-sunny"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=41.03688&lon=-75.078117",
@@ -213,8 +213,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 26
+      "max": 43
     },
-    "text": "Snow after midnight. Mostly cloudy, with a low around 26. South wind around 0 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible."
+    "text": "Snow before 11am. Partly sunny. High near 43, with temperatures falling to around 37 in the afternoon. North wind 5 to 10 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible."
   }
 }
