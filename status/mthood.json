@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2027-01-02T00:45:20Z",
+  "fetchedAt": "2027-01-02T01:00:10Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 6,
+      "open": 4,
       "percentage": {
         "closed": 9,
         "hold": 0,
-        "open": 54.5,
-        "scheduled": 36.3
+        "open": 36.3,
+        "scheduled": 54.5
       },
-      "scheduled": 4
+      "scheduled": 6
     },
     "status": {
       "Ballroom Carpet": "open",
@@ -22,9 +22,9 @@
       "Daisy": "scheduled",
       "Easy Rider": "open",
       "Heather": "scheduled",
-      "Hood River Express": "open",
+      "Hood River Express": "scheduled",
       "Mt. Hood Express": "open",
-      "Shooting Star Express": "open",
+      "Shooting Star Express": "scheduled",
       "Stadium Express": "scheduled",
       "Vista Express": "scheduled"
     }
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798849864513,
+    "lifts": 1798850736770,
     "opening": 1798849857421,
-    "trails": 1798849865577,
+    "trails": 1798850739433,
     "weather": 1798843559402,
-    "webcams": 1798849857421
+    "webcams": 1798850728376
   },
   "trails": {
     "list": [
@@ -121,22 +121,22 @@
       {
         "level": "doubleBlack",
         "name": "Elk/Endor",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
         "name": "Elk/Yoda",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "God's Wall",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
         "name": "Endor",
         "status": "scheduled"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "God's Wall",
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
@@ -146,36 +146,36 @@
       {
         "level": "doubleBlack",
         "name": "1/2 Moon Bowl",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
         "name": "Absolute Magnitude",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Heather Lift Line",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Jack's Woods",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Moon Bowl",
-        "status": "open"
-      },
-      {
-        "level": "doubleBlack",
-        "name": "Pluto",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "doubleBlack",
         "name": "Gold Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Heather Lift Line",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Jack's Woods",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Moon Bowl",
+        "status": "closed"
+      },
+      {
+        "level": "doubleBlack",
+        "name": "Pluto",
         "status": "closed"
       },
       {
@@ -205,9 +205,9 @@
       }
     ],
     "stats": {
-      "closed": 21,
+      "closed": 30,
       "hold": 0,
-      "open": 9,
+      "open": 0,
       "scheduled": 2
     }
   },
