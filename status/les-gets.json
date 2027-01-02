@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T09:30:13Z",
+  "fetchedAt": "2027-01-02T09:45:15Z",
   "href": "https://www.lesgets.com/live/",
   "id": "les-gets",
   "lifts": {
@@ -47,11 +47,11 @@
   ],
   "name": "Les Gets (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798881354816,
+    "lifts": 1798882227620,
     "opening": 1798879533867,
-    "trails": 1798881354816,
+    "trails": 1798882227620,
     "weather": 0,
-    "webcams": 1798880454595
+    "webcams": 1798882216060
   },
   "trails": {
     "list": [
@@ -113,7 +113,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Orchis",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "name": "Ski de fond chavannes",
@@ -217,7 +217,7 @@
         "grade": "noire",
         "level": "doubleBlack",
         "name": "Myrtilles",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -253,7 +253,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Arnica",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -433,10 +433,10 @@
       }
     ],
     "stats": {
-      "closed": 24,
+      "closed": 23,
       "hold": 0,
-      "open": 50,
-      "scheduled": 2
+      "open": 52,
+      "scheduled": 1
     }
   }
 }
