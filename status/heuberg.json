@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T08:00:08Z",
+  "fetchedAt": "2027-01-02T08:15:03Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "heuberg",
   "lifts": {
@@ -33,11 +33,11 @@
   ],
   "name": "Heuberg (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798875971092,
+    "lifts": 1798876834198,
     "opening": 1798875039218,
-    "trails": 1798875971092,
+    "trails": 1798876834197,
     "weather": 0,
-    "webcams": 1798875950372
+    "webcams": 1798876811460
   },
   "trails": {
     "list": [
@@ -50,13 +50,13 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
-        "name": "Heuberg-Abfahrt",
+        "name": "Heubergmulde-Piste",
         "status": "open"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Heubergmulde-Piste",
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Sch\u00f6ntal-Piste",
         "status": "open"
       },
       {
@@ -72,14 +72,8 @@
         "status": "open"
       },
       {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Sch\u00f6ntal-Piste",
-        "status": "scheduled"
-      },
-      {
         "name": "Skikulipiste",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "name": "Zaferna Waldabfahrt",
@@ -95,6 +89,12 @@
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Hubertus-Piste",
+        "status": "closed"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Heuberg-Abfahrt",
         "status": "closed"
       },
       {
@@ -129,10 +129,10 @@
       }
     ],
     "stats": {
-      "closed": 8,
+      "closed": 9,
       "hold": 0,
-      "open": 5,
-      "scheduled": 2
+      "open": 6,
+      "scheduled": 0
     }
   }
 }
