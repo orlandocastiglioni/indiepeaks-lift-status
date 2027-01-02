@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2027-01-02T08:15:03Z",
+  "fetchedAt": "2027-01-02T08:30:03Z",
   "href": "https://www.lesgets.com/live/",
   "id": "les-gets",
   "lifts": {
     "stats": {
       "closed": 2,
       "hold": 0,
-      "open": 8,
+      "open": 16,
       "percentage": {
         "closed": 8.6,
         "hold": 0,
-        "open": 34.7,
-        "scheduled": 56.5
+        "open": 69.5,
+        "scheduled": 21.7
       },
-      "scheduled": 13
+      "scheduled": 5
     },
     "status": {
       "Fil-neige ebauds": "scheduled",
@@ -21,24 +21,24 @@
       "Tapis platais": "scheduled",
       "Tc chavannes": "open",
       "Tc chery": "open",
-      "Telecorde mouille au ble": "scheduled",
+      "Telecorde mouille au ble": "open",
       "Tk boule de gomme": "closed",
       "Tk grand cry": "scheduled",
-      "Tk mouille au roi": "scheduled",
+      "Tk mouille au roi": "open",
       "Tk stade": "closed",
-      "Tk tete des crets": "scheduled",
+      "Tk tete des crets": "open",
       "Tk turche": "open",
       "Tk vieux chene": "open",
-      "Ts chery nord": "scheduled",
+      "Ts chery nord": "open",
       "Ts croix": "open",
-      "Ts folliets du golf": "scheduled",
-      "Ts planeys": "scheduled",
+      "Ts folliets du golf": "open",
+      "Ts planeys": "open",
       "Tsd chavannes express": "open",
-      "Tsd nauchets express": "scheduled",
+      "Tsd nauchets express": "open",
       "Tsd perrieres express": "open",
       "Tsd ranfoilly express": "scheduled",
       "Tsd rosta express": "scheduled",
-      "Tsf pointe": "scheduled"
+      "Tsf pointe": "open"
     }
   },
   "ll": [
@@ -47,11 +47,11 @@
   ],
   "name": "Les Gets (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798876825457,
+    "lifts": 1798877727052,
     "opening": 1798875049012,
-    "trails": 1798876825457,
+    "trails": 1798877727052,
     "weather": 0,
-    "webcams": 1798876811460
+    "webcams": 1798877712255
   },
   "trails": {
     "list": [
@@ -89,13 +89,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Fougere",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Gentiane",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -211,7 +211,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Melezes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "noire",
@@ -241,7 +241,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Violette",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -435,8 +435,8 @@
     "stats": {
       "closed": 24,
       "hold": 0,
-      "open": 24,
-      "scheduled": 28
+      "open": 28,
+      "scheduled": 24
     }
   }
 }
