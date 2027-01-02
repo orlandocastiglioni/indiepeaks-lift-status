@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2027-01-02T07:45:42Z",
+  "fetchedAt": "2027-01-02T08:00:08Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "walmendingerhorn",
   "lifts": {
     "stats": {
-      "closed": 0,
+      "closed": 1,
       "hold": 0,
-      "open": 6,
+      "open": 5,
       "percentage": {
-        "closed": 0,
+        "closed": 16.6,
         "hold": 0,
-        "open": 100,
+        "open": 83.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
-      "Doppelsessellift Walmendingerhorn": "open",
+      "Doppelsessellift Walmendingerhorn": "closed",
       "Jedermannlift": "open",
       "Mooslift": "open",
       "Muttelberg": "open",
@@ -30,18 +30,30 @@
   ],
   "name": "Walmendingerhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798875060310,
+    "lifts": 1798875971092,
     "opening": 1798875059790,
-    "trails": 1798875060310,
+    "trails": 1798875971092,
     "weather": 0,
-    "webcams": 1798875059790
+    "webcams": 1798875950375
   },
   "trails": {
     "list": [
       {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Jedermannpiste",
+        "status": "open"
+      },
+      {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Walmendingerhorn-Abfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Talabfahrt Walmendingerhorn",
         "status": "open"
       },
       {
@@ -85,18 +97,6 @@
         "status": "open"
       },
       {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Jedermannpiste",
-        "status": "scheduled"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Talabfahrt Walmendingerhorn",
-        "status": "closed"
-      },
-      {
         "grade": "Route",
         "level": "black",
         "name": "Route L\u00fcchlemulde",
@@ -126,10 +126,10 @@
       }
     ],
     "stats": {
-      "closed": 7,
+      "closed": 6,
       "hold": 0,
-      "open": 9,
-      "scheduled": 1
+      "open": 11,
+      "scheduled": 0
     }
   }
 }
