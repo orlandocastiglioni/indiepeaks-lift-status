@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2027-01-02T01:00:10Z",
+  "fetchedAt": "2027-01-02T06:00:53Z",
   "href": "https://www.skihood.com/mountain-report",
   "id": "mthood",
   "lifts": {
     "stats": {
       "closed": 1,
       "hold": 0,
-      "open": 4,
+      "open": 0,
       "percentage": {
         "closed": 9,
         "hold": 0,
-        "open": 36.3,
-        "scheduled": 54.5
+        "open": 0,
+        "scheduled": 90.9
       },
-      "scheduled": 6
+      "scheduled": 10
     },
     "status": {
-      "Ballroom Carpet": "open",
-      "Buttercup": "open",
+      "Ballroom Carpet": "scheduled",
+      "Buttercup": "scheduled",
       "Cascade Express": "closed",
       "Daisy": "scheduled",
-      "Easy Rider": "open",
+      "Easy Rider": "scheduled",
       "Heather": "scheduled",
       "Hood River Express": "scheduled",
-      "Mt. Hood Express": "open",
+      "Mt. Hood Express": "scheduled",
       "Shooting Star Express": "scheduled",
       "Stadium Express": "scheduled",
       "Vista Express": "scheduled"
@@ -35,11 +35,11 @@
   ],
   "name": "Mount Hood",
   "timestamp": {
-    "lifts": 1798850736770,
-    "opening": 1798849857421,
-    "trails": 1798850739433,
-    "weather": 1798843559402,
-    "webcams": 1798850728376
+    "lifts": 1798868720905,
+    "opening": 1798866072074,
+    "trails": 1798868722437,
+    "weather": 1798866079461,
+    "webcams": 1798868713966
   },
   "trails": {
     "list": [
@@ -212,11 +212,11 @@
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2027-01-01",
+    "conditions": "Mostly Cloudy then Patchy Fog",
+    "date": "2027-01-02",
     "icon": [
-      "icon-cloud",
-      "icon-sunny"
+      "basenone",
+      "icon-mist"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=45.331936&lon=-121.665688",
@@ -225,8 +225,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 29
+      "max": 16
     },
-    "text": "Mostly cloudy. High near 29, with temperatures falling to around 24 in the afternoon. North northeast wind around 3 mph."
+    "text": "Patchy fog between 1am and 2am. Mostly cloudy. Low around 16, with temperatures rising to around 18 overnight. Northwest wind around 2 mph."
   }
 }
