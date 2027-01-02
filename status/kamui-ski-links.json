@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2027-01-02T00:00:18Z",
+  "fetchedAt": "2027-01-02T02:30:18Z",
   "href": "https://www.kamui-skilinks.com/today/",
   "id": "kamui-ski-links",
   "lifts": {
     "stats": {
-      "closed": 0,
-      "hold": 3,
+      "closed": 2,
+      "hold": 1,
       "open": 3,
       "percentage": {
-        "closed": 0,
-        "hold": 50,
+        "closed": 33.3,
+        "hold": 16.6,
         "open": 50,
         "scheduled": 0
       },
@@ -19,9 +19,9 @@
       "\u30ab\u30e0\u30a4\u30b4\u30f3\u30c9\u30e9": "hold",
       "\u7b2c1\u30ea\u30d5\u30c8": "open",
       "\u7b2c2\u30ea\u30d5\u30c8": "open",
-      "\u7b2c3\u30ea\u30d5\u30c8": "hold",
+      "\u7b2c3\u30ea\u30d5\u30c8": "closed",
       "\u7b2c4\u30ea\u30d5\u30c8": "open",
-      "\u7b2c5\u30ea\u30d5\u30c8": "hold"
+      "\u7b2c5\u30ea\u30d5\u30c8": "closed"
     }
   },
   "ll": [
@@ -30,11 +30,11 @@
   ],
   "name": "Kamui Ski Links",
   "timestamp": {
-    "lifts": 1798847177323,
-    "opening": 1798846244400,
-    "trails": 1798847177323,
+    "lifts": 1798856144191,
+    "opening": 1798853461125,
+    "trails": 1798856144191,
     "weather": 0,
-    "webcams": 1798847164552
+    "webcams": 1798856133228
   },
   "trails": {
     "list": [
@@ -116,12 +116,12 @@
       {
         "level": "blue",
         "name": "\u30b9\u30e9\u30ed\u30fc\u30e0\u30d0\u30fc\u30f3",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "blue",
         "name": "\u6797\u9053",
-        "status": "open"
+        "status": "closed"
       },
       {
         "level": "black",
@@ -170,9 +170,9 @@
       }
     ],
     "stats": {
-      "closed": 11,
+      "closed": 13,
       "hold": 0,
-      "open": 15,
+      "open": 13,
       "scheduled": 0
     }
   }
