@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T03:45:20Z",
+  "fetchedAt": "2027-01-02T07:45:42Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "walmendingerhorn",
   "lifts": {
@@ -30,20 +30,14 @@
   ],
   "name": "Walmendingerhorn (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798860667929,
-    "opening": 1798857935009,
-    "trails": 1798860667929,
+    "lifts": 1798875060310,
+    "opening": 1798875059790,
+    "trails": 1798875060310,
     "weather": 0,
-    "webcams": 1798860647430
+    "webcams": 1798875059790
   },
   "trails": {
     "list": [
-      {
-        "grade": "Piste Leicht",
-        "level": "blue",
-        "name": "Jedermannpiste",
-        "status": "open"
-      },
       {
         "grade": "Piste Mittel",
         "level": "black",
@@ -53,7 +47,25 @@
       {
         "grade": "Piste Mittel",
         "level": "black",
+        "name": "Doppelsessellift-Abfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
         "name": "Muttelberg-Abfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Route Schwer",
+        "level": "doubleBlack",
+        "name": "Route Muttelberg",
+        "status": "open"
+      },
+      {
+        "grade": "Route Schwer",
+        "level": "doubleBlack",
+        "name": "Route Steilhang",
         "status": "open"
       },
       {
@@ -73,27 +85,15 @@
         "status": "open"
       },
       {
+        "grade": "Piste Leicht",
+        "level": "blue",
+        "name": "Jedermannpiste",
+        "status": "scheduled"
+      },
+      {
         "grade": "Piste Mittel",
         "level": "black",
         "name": "Talabfahrt Walmendingerhorn",
-        "status": "closed"
-      },
-      {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Doppelsessellift-Abfahrt",
-        "status": "closed"
-      },
-      {
-        "grade": "Route Schwer",
-        "level": "doubleBlack",
-        "name": "Route Muttelberg",
-        "status": "closed"
-      },
-      {
-        "grade": "Route Schwer",
-        "level": "doubleBlack",
-        "name": "Route Steilhang",
         "status": "closed"
       },
       {
@@ -126,10 +126,10 @@
       }
     ],
     "stats": {
-      "closed": 10,
+      "closed": 7,
       "hold": 0,
-      "open": 7,
-      "scheduled": 0
+      "open": 9,
+      "scheduled": 1
     }
   }
 }
