@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:00:18Z",
+  "fetchedAt": "2027-01-02T07:15:10Z",
   "href": "https://ski.washigatake.jp/condition/",
   "id": "washigatake",
   "lifts": {
@@ -30,11 +30,11 @@
   ],
   "name": "Washigatake",
   "timestamp": {
-    "lifts": 1798847175568,
-    "opening": 1798845322176,
-    "trails": 1798847175568,
+    "lifts": 1798873228513,
+    "opening": 1798870545215,
+    "trails": 1798873228513,
     "weather": 0,
-    "webcams": 1798847164556
+    "webcams": 1798873217918
   },
   "trails": {
     "list": [
@@ -69,13 +69,28 @@
         "status": "open"
       },
       {
+        "level": "green",
+        "name": "\u30ce\u30fc\u30b9\u30a6\u30a7\u30a4\u30b3\u30fc\u30b9",
+        "status": "open"
+      },
+      {
         "level": "blue",
         "name": "\u30d6\u30ca\u5e73\u30b3\u30fc\u30b9",
         "status": "open"
       },
       {
         "level": "blue",
+        "name": "\u30d6\u30ca\u5e73\u30b3\u30fc\u30b9\u4e0b\u90e8",
+        "status": "hold"
+      },
+      {
+        "level": "blue",
         "name": "\u30e9\u30d3\u30c3\u30c8\u30b3\u30fc\u30b9\u4e0a\u90e8",
+        "status": "open"
+      },
+      {
+        "level": "blue",
+        "name": "\u30de\u30b8\u30ab\u30eb\u30b3\u30fc\u30b9",
         "status": "open"
       },
       {
@@ -87,12 +102,22 @@
         "level": "blue",
         "name": "\u6797\u9593\u30b3\u30fc\u30b9",
         "status": "hold"
+      },
+      {
+        "level": "black",
+        "name": "\u30ce\u30fc\u30b9\u30d0\u30fc\u30f3\u30b3\u30fc\u30b9\u4e0a\u90e8",
+        "status": "open"
+      },
+      {
+        "level": "black",
+        "name": "\u30d1\u30e9\u30ec\u30eb\u30b3\u30fc\u30b9\u4e0a\u90e8",
+        "status": "open"
       }
     ],
     "stats": {
       "closed": 0,
-      "hold": 2,
-      "open": 8,
+      "hold": 3,
+      "open": 12,
       "scheduled": 0
     }
   }
