@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-11-07T09:15:44Z",
+  "fetchedAt": "2027-01-02T01:30:55Z",
   "href": "https://shawneemt.com/snow-report/",
   "id": "shawnee-mountain",
   "lifts": {
     "stats": {
-      "closed": 9,
+      "closed": 6,
       "hold": 0,
-      "open": 0,
+      "open": 3,
       "percentage": {
-        "closed": 100,
+        "closed": 66.6,
         "hold": 0,
-        "open": 0,
+        "open": 33.3,
         "scheduled": 0
       },
       "scheduled": 0
     },
     "status": {
       "B. Arrowhead - Quad": "closed",
-      "C. Tomahawk - Express": "closed",
+      "C. Tomahawk - Express": "open",
       "D. Tecumseh - Double": "closed",
       "E. Lookout - Double": "closed",
       "F. Bushkill - Double": "closed",
-      "G. Little Chief - Double": "closed",
-      "H. Little Chief - Carpet": "closed",
+      "G. Little Chief - Double": "open",
+      "H. Little Chief - Carpet": "open",
       "I. Learning Center - Carpet": "closed",
       "Skiwee Carpet": "closed"
     }
@@ -33,28 +33,28 @@
   ],
   "name": "Shawnee Mountain",
   "timestamp": {
-    "lifts": 1794042137209,
-    "opening": 1794042034833,
-    "trails": 1794042090066,
-    "weather": 1794042104132,
-    "webcams": 1794042103512
+    "lifts": 1798852735176,
+    "opening": 1798849857423,
+    "trails": 1798852735176,
+    "weather": 1798850737241,
+    "webcams": 1798852540543
   },
   "trails": {
     "list": [
       {
         "level": "green",
         "name": "Blue Mountain",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Meadows",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Greenhouse Slope",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -64,7 +64,7 @@
       {
         "level": "green",
         "name": "Hiawatha",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
@@ -94,17 +94,17 @@
       {
         "level": "green",
         "name": "Little Chief",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Upper Pennsylvania",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "green",
         "name": "Lower Pennsylvania",
-        "status": "closed"
+        "status": "open"
       },
       {
         "level": "blue",
@@ -193,18 +193,18 @@
       }
     ],
     "stats": {
-      "closed": 30,
+      "closed": 23,
       "hold": 0,
-      "open": 0,
+      "open": 7,
       "scheduled": 0
     }
   },
   "weather": {
-    "conditions": "Mostly Cloudy",
-    "date": "2026-11-07",
+    "conditions": "Mostly Cloudy then Light Snow",
+    "date": "2027-01-02",
     "icon": [
-      "icon-cloud",
-      "icon-night"
+      "basecloud",
+      "icon-snowy"
     ],
     "notice": {
       "href": "https://forecast.weather.gov/MapClick.php?lat=41.03688&lon=-75.078117",
@@ -213,8 +213,8 @@
       "width": 72
     },
     "temperature": {
-      "max": 48
+      "max": 26
     },
-    "text": "Mostly cloudy, with a low around 48. West wind around 0 mph."
+    "text": "Snow after midnight. Mostly cloudy, with a low around 26. South wind around 0 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible."
   }
 }
