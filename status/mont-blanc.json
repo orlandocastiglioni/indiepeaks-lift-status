@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2027-01-01T21:45:48Z",
+  "fetchedAt": "2027-01-02T10:45:19Z",
   "href": "https://skimontblanc.com/en/infos-et-conditions-montagne/",
   "id": "mont-blanc",
   "lifts": {
-    "reportedAt": "2027-01-01T21:18:00.000Z",
+    "reportedAt": "2027-01-02T10:30:00.000Z",
     "stats": {
-      "closed": 7,
+      "closed": 3,
       "hold": 0,
       "open": 0,
       "percentage": {
-        "closed": 100,
+        "closed": 42.8,
         "hold": 0,
         "open": 0,
-        "scheduled": 0
+        "scheduled": 57.1
       },
-      "scheduled": 0
+      "scheduled": 4
     },
     "status": {
-      "Quad Blanc | Mont Blanc": "closed",
-      "Quad Faustin | Mont Faustin": "closed",
+      "Quad Blanc | Mont Blanc": "scheduled",
+      "Quad Faustin | Mont Faustin": "scheduled",
       "Quad Nord | Mont Blanc Nord": "closed",
-      "Tapis Blanc | Mont Blanc": "closed",
+      "Tapis Blanc | Mont Blanc": "scheduled",
       "Tapis Faustin | Mont Faustin": "closed",
-      "Triple Blanc | Mont Blanc": "closed",
+      "Triple Blanc | Mont Blanc": "scheduled",
       "Triple Faustin | Mont Faustin": "closed"
     }
   },
@@ -32,23 +32,27 @@
   ],
   "name": "Ski Mont Blanc",
   "timestamp": {
-    "lifts": 1798839066142,
-    "opening": 1798837235947,
-    "trails": 1798839066142,
+    "lifts": 1798885858145,
+    "opening": 1798884057983,
+    "trails": 1798885858145,
     "weather": 0,
-    "webcams": 1798839047945
+    "webcams": 1798885839756
   },
   "trails": {
     "list": [
       {
+        "name": "Chalet Principal",
+        "status": "scheduled"
+      },
+      {
         "level": "green",
         "name": "1 - Yodel",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "green",
         "name": "12 - Cigale",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "green",
@@ -58,17 +62,17 @@
       {
         "level": "green",
         "name": "42 - Grand-Maman",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "blue",
         "name": "6 - Robert",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "blue",
         "name": "2 - Boulevard",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "blue",
@@ -78,12 +82,12 @@
       {
         "level": "blue",
         "name": "9 - Slalom G\u00e9ant",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "blue",
         "name": "10 - G\u00e9ant Sp\u00e9cial",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "blue",
@@ -112,7 +116,7 @@
       {
         "level": "black",
         "name": "7 - Mambo",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "black",
@@ -152,7 +156,7 @@
       {
         "level": "green",
         "name": "22 - Suisse",
-        "status": "closed"
+        "status": "scheduled"
       },
       {
         "level": "green",
@@ -290,12 +294,12 @@
         "status": "closed"
       }
     ],
-    "reportedAt": "2027-01-01T21:18:00.000Z",
+    "reportedAt": "2027-01-02T10:30:00.000Z",
     "stats": {
-      "closed": 50,
+      "closed": 41,
       "hold": 0,
       "open": 0,
-      "scheduled": 0
+      "scheduled": 10
     }
   }
 }
