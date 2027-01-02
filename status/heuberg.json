@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T09:00:48Z",
+  "fetchedAt": "2027-01-02T09:30:13Z",
   "href": "https://www.ok-bergbahnen.com/info-service/anlagen-pistenstatus/",
   "id": "heuberg",
   "lifts": {
@@ -33,11 +33,11 @@
   ],
   "name": "Heuberg (Oberstdorf Kleinwalsertal)",
   "timestamp": {
-    "lifts": 1798879556944,
+    "lifts": 1798881361190,
     "opening": 1798879533866,
-    "trails": 1798879556943,
+    "trails": 1798881361190,
     "weather": 0,
-    "webcams": 1798879533866
+    "webcams": 1798880454595
   },
   "trails": {
     "list": [
@@ -45,6 +45,12 @@
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Parsenn-Abfahrt",
+        "status": "open"
+      },
+      {
+        "grade": "Piste Mittel",
+        "level": "black",
+        "name": "Heuberg-Abfahrt",
         "status": "open"
       },
       {
@@ -92,12 +98,6 @@
         "status": "closed"
       },
       {
-        "grade": "Piste Mittel",
-        "level": "black",
-        "name": "Heuberg-Abfahrt",
-        "status": "closed"
-      },
-      {
         "grade": "Piste Leicht",
         "level": "blue",
         "name": "Burmi-Abfahrt",
@@ -129,9 +129,9 @@
       }
     ],
     "stats": {
-      "closed": 9,
+      "closed": 8,
       "hold": 0,
-      "open": 6,
+      "open": 7,
       "scheduled": 0
     }
   }
