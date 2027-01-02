@@ -1,47 +1,47 @@
 {
-  "fetchedAt": "2027-01-02T08:30:03Z",
+  "fetchedAt": "2027-01-02T08:45:28Z",
   "href": "https://www.portesdusoleil.com/en-hiver/pistes-et-remontees-mecaniques/avoriaz1800/",
   "id": "avoriaz",
   "lifts": {
     "stats": {
-      "closed": 11,
+      "closed": 12,
       "hold": 0,
-      "open": 7,
+      "open": 16,
       "percentage": {
-        "closed": 31.4,
+        "closed": 34.2,
         "hold": 0,
-        "open": 20,
-        "scheduled": 48.5
+        "open": 45.7,
+        "scheduled": 20
       },
-      "scheduled": 17
+      "scheduled": 7
     },
     "status": {
       "Td4 choucas": "closed",
-      "Td4 lindarets": "scheduled",
+      "Td4 lindarets": "open",
       "Td4 mossettes": "closed",
       "Td4 zore": "open",
-      "Td6 brochaux": "scheduled",
+      "Td6 brochaux": "open",
       "Td6 cases": "closed",
       "Td6 chaux fleurie": "scheduled",
       "Td6 fornet": "closed",
       "Td6 grandes combes": "closed",
       "Td6 lac-intrets": "closed",
-      "Td6 lechere": "scheduled",
+      "Td6 lechere": "open",
       "Td6 proclou": "open",
       "Td6 prolays": "scheduled",
-      "Td6 seraussaix": "scheduled",
-      "Tk arare 2": "scheduled",
+      "Td6 seraussaix": "open",
+      "Tk arare 2": "open",
       "Tk arare1": "scheduled",
       "Tk barmettes": "scheduled",
-      "Tk baron": "scheduled",
-      "Tk chapelle": "scheduled",
+      "Tk baron": "closed",
+      "Tk chapelle": "open",
       "Tk chavanette 1": "closed",
       "Tk chavanette 2": "closed",
       "Tk des trashers": "scheduled",
-      "Tk dromonts 1": "scheduled",
+      "Tk dromonts 1": "open",
       "Tk dromonts 2": "scheduled",
       "Tk ecoles 1": "scheduled",
-      "Tk ecoles 2": "scheduled",
+      "Tk ecoles 2": "open",
       "Tk prodains": "closed",
       "Tlc ardent": "open",
       "Tlc super": "open",
@@ -49,7 +49,7 @@
       "Ts3 cubore montriond": "closed",
       "Ts3 cubore morzine": "closed",
       "Ts3 plateau": "open",
-      "Ts6 tour": "scheduled",
+      "Ts6 tour": "open",
       "Tsd stade": "open"
     }
   },
@@ -59,11 +59,11 @@
   ],
   "name": "Avoriaz (Portes du Soleil)",
   "timestamp": {
-    "lifts": 1798877728742,
+    "lifts": 1798878627238,
     "opening": 1798875039214,
-    "trails": 1798877728742,
+    "trails": 1798878627238,
     "weather": 0,
-    "webcams": 1798877712252
+    "webcams": 1798878613256
   },
   "trails": {
     "list": [
@@ -137,7 +137,7 @@
         "grade": "verte",
         "level": "green",
         "name": "Lecherette",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -149,13 +149,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Blue velvet",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Cascade",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -179,13 +179,13 @@
         "grade": "bleue",
         "level": "blue",
         "name": "La crete",
-        "status": "closed"
+        "status": "open"
       },
       {
         "grade": "bleue",
         "level": "blue",
         "name": "Parchets",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -197,7 +197,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Stade francois dides",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -227,7 +227,7 @@
         "grade": "rouge",
         "level": "black",
         "name": "Tannes",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "rouge",
@@ -243,7 +243,7 @@
       },
       {
         "name": "Snowpark stash",
-        "status": "scheduled"
+        "status": "closed"
       },
       {
         "name": "Rando choco-peaux",
@@ -367,7 +367,7 @@
         "grade": "bleue",
         "level": "blue",
         "name": "Stade d'arare",
-        "status": "scheduled"
+        "status": "open"
       },
       {
         "grade": "bleue",
@@ -455,10 +455,10 @@
       }
     ],
     "stats": {
-      "closed": 27,
+      "closed": 26,
       "hold": 0,
-      "open": 18,
-      "scheduled": 22
+      "open": 26,
+      "scheduled": 15
     }
   }
 }
